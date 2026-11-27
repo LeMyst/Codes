@@ -1,6 +1,6 @@
 # Article R312-11
 
-I. - Sous réserve des dispositions des I bis à I quinquies, la longueur des véhicules et ensembles de véhicules mesurée en comprenant les superstructures amovibles et les pièces de cargaison normalisées telles que les conteneurs et caisses mobiles, et toutes saillies comprises dans une section longitudinale quelconque, ne doit pas dépasser les valeurs suivantes, sauf dans les cas et conditions où des saillies excédant ce gabarit sont explicitement autorisées par arrêté du ministre chargé des transports :
+I. - Sous réserve des dispositions des I bis à I sexies, la longueur des véhicules et ensembles de véhicules mesurée en comprenant les superstructures amovibles et les pièces de cargaison normalisées telles que les conteneurs et caisses mobiles, et toutes saillies comprises dans une section longitudinale quelconque, ne doit pas dépasser les valeurs suivantes, sauf dans les cas et conditions où des saillies excédant ce gabarit sont explicitement autorisées par arrêté du ministre chargé des transports :
 
 1° Cyclomoteur, motocyclette, tricycle à moteur et quadricycle à moteur autre que le quadricycle léger de la sous-catégorie L6e-B et le quadricycle lourd de la sous-catégorie L7e-C : 4 mètres ;
 
@@ -48,9 +48,11 @@ I quater.-Les longueurs maximales des véhicules de catégorie M2, M3, N2, N3, O
 
 I quinquies.-La longueur maximale fixée au a du 3° du I peut ne pas tenir compte du dispositif d'attelage :
 
--pour les véhicules remorqués de catégorie O ayant fait l'objet d'une réception européenne et mis en circulation pour la première fois avant le 1er novembre 2014 ;
+- pour les véhicules remorqués de catégorie O ayant fait l'objet d'une réception européenne et mis en circulation pour la première fois avant le 1er novembre 2014 ;
 
--pour les véhicules remorqués de catégorie O ayant fait l'objet d'une réception nationale et mis en circulation pour la première fois avant l'entrée en vigueur du présent décret.
+- pour les véhicules remorqués de catégorie O ayant fait l'objet d'une réception nationale et mis en circulation pour la première fois avant l'entrée en vigueur du présent décret.
+
+I sexies. - La longueur maximale fixée au 5° du I peut être dépassée, dans la limite de 90 centimètres, pour des véhicules articulés affectés au transport de marchandises comportant un véhicule tracteur à émission nulle, afin de permettre l'équipement en technologies concourant à l'absence d'émission. Ce dépassement est autorisé sur le territoire national pendant une période d'essai d'une durée maximum de 5 ans, reconductible une fois dans la limite de 10 ans. Ce dépassement n'entraîne pas d'augmentation de la longueur de chargement. Ces véhicules articulés en mouvement doivent pouvoir s'inscrire dans une couronne circulaire d'un rayon extérieur de 12,50 mètres et d'un rayon intérieur de 5,30 mètres.
 
 II. - Les dispositions du présent article ne sont pas applicables aux véhicules à traction animale.
 

@@ -1,4 +1,4 @@
-# Chapitre Ier : Objet du contrôle et fonctionnaires de contrôle
+# Chapitre Ier : Objet du contrôle et agents de contrôle
 
 - [Article R6361-1](Article%20R6361-1.md)
 - [Article R6361-2](Article%20R6361-2.md)

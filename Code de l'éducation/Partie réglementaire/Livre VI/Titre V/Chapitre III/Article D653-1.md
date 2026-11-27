@@ -20,7 +20,7 @@ Les dispositions relatives aux formations dispensées dans les grands établisse
 
 9° Le décret n° 92-25 du 9 janvier 1992relatif à l'organisation de l'Ecole nationale supérieure des sciences de l'information et des bibliothèques ;
 
-9-1° Le décret n° 2015-1176 du 24 septembre 2015relatif à l'organisation et au régime administratif et financier de l'Ecole polytechnique ;
+9-1° La section 1 du chapitre V du titre VII du livre VI du présent code, relative aux formations à l'Ecole polytechnique ; ;
 
 10° Le décret n° 2005-1444 du 245 novembre 2005 relatif à l'Ecole pratique des hautes études ;
 

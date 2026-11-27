@@ -1,10 +1,8 @@
 # Article D161-2-17
 
-Pour l'application des règles issues de l'article L. 161-22, les organismes gestionnaires des régimes mentionnés au premier alinéa de l'article D. 161-2-5 mettent en oeuvre des procédures de contrôle a posteriori.
+Pour l'application des dispositions du B du III de l'article L. 161-22 aux assurés mentionnés au II de l'article D. 161-2-16, le ministre chargé de la sécurité sociale arrête la liste des pièces justificatives permettant d'attester de la reprise ou de la poursuite de l'exercice de chacune des activités mentionnées aux articles R. 161-19 et R. 161-19-1.
 
-Le contrôle a posteriori est réalisé par l'organisme qui sert la pension au titre du dernier régime d'affiliation relevant du premier alinéa de l'article D. 161-2-5. En cas d'affiliation simultanée à plusieurs régimes relevant de ces dispositions, l'organisme compétent est celui qui sert la pension rémunérant la plus longue durée d'assurance et de périodes reconnues équivalentes au sens des articles R. 351-3 et R. 351-4.
-
-Dans le cadre d'un contrôle a posteriori, les règles définies à l'article D. 161-2-15 et au III et au second alinéa du V de l'article D. 161-2-16 sont mises en oeuvre pour chaque échéance de pension antérieure au contrôle.
+L'assuré communique les pièces justificatives au régime auquel il est affilié au titre de l'exercice de l'une de ces activités. Ce régime informe la caisse mentionnée au premier alinéa de l'article D. 161-2-9 et l'assuré du résultat du contrôle de ces pièces.
 
 NOTA:
-Conformément aux dispositions de l'article 3 du décret n° 2017-416 du 27 mars 2017, ces dispositions entrent en vigueur le 1er avril 2017 et s'appliquent aux activités exercées à compter de cette date.
+Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1<sup>er</sup> janvier 2027.

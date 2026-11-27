@@ -12,13 +12,19 @@ Où :
 
 - les valeurs “Tmin”et “Tdelta”sont définies dans les conditions fixées au III ;
 
-- le “salaire minimum calculé pour un an” correspond au montant annuel brut applicable au 1<sup>er</sup> janvier 2026 du salaire minimum de croissance prévu par l'article L. 3231-2 du code du travail ;
+- - sous réserve de l'application des dispositions du II bis, le “salaire minimum calculé pour un an” correspond au montant annuel brut applicable au 1<sup>er</sup> janvier 2026 du salaire minimum de croissance prévu par l'article L. 3231-2 du code du travail ;
 
 - la “rémunération annuelle brute” correspond au montant annuel de la rémunération définie selon les modalités prévues au III de l'article L. 241-13 ;
 
 - la valeur P est fixée à 1,75.
 
 Le résultat obtenu par application de cette formule est arrondi à quatre décimales, au dix millième le plus proche. Il est pris en compte pour les valeurs maximales mentionnées au III s'il est supérieur à celles-ci.
+
+II bis. - Dans les entreprises relevant d'une ou de plusieurs branches, et le cas échéant implantées dans le champ territorial, figurant sur la liste fixée par l'arrêté mentionné au IV de l'article D. 241-6, et pour lesquelles aucun accord d'entreprise ni aucune décision unilatérale de l'employeur n'a prévu, entre le 1<sup>er</sup> janvier de l'année civile précédente et le 31 octobre de l'année en cours, que les salaires minimaux soient supérieurs au salaire minimum de croissance en vigueur au 1<sup>er</sup> janvier de l'année civile précédente, le salaire minimum calculé pour un an mentionné au II est égal au montant du salaire minimum mentionné au III bis de l'article L. 241-13 tel que fixé par l'arrêté prévu à cet article, pour une durée de travail égale à la durée légale. Si l'entreprise relève de plusieurs branches, le montant à retenir est égal au plus élevé des montants fixés par l'arrêté applicable à chacune de ces branches.
+
+Par dérogation, lorsque l'entreprise adhérente à une organisation professionnelle d'employeurs reconnue représentative au niveau professionnel fait valoir une recommandation patronale émise par cette organisation entre le 1<sup>er</sup> janvier de l'année civile précédente et le 31 octobre de l'année en cours, fixant un salaire minimum supérieur au montant du salaire minimum de croissance en vigueur au 1<sup>er</sup> janvier de l'année civile précédente, ou lorsque l'entreprise relève de plusieurs branches dont au moins une ne figure pas sur la liste fixée par l'arrêté mentionné à l'alinéa précédent, le salaire minimum calculé pour un an à retenir demeure celui défini au II.
+
+Les dispositions du présent II bis ne s'appliquent pas à une entreprise qui ne relève d'aucun accord collectif de branche conclu au niveau national ou territorial en vigueur avant le 31 décembre de la dernière année civile.
 
 III. - Pour les revenus d'activité dus par les employeurs redevables de la contribution mentionnée à l'article L. 813-4 du code de la construction et de l'habitat au taux prévu au 1° de l'article L. 813-5 du même code :
 
@@ -59,4 +65,4 @@ VI. - A.- Le montant de la réduction prévue à l'article L. 241-13 est imputé
 B. - Par exception au A, pour les employeurs des salariés mentionnés au dernier alinéa du VII de l'article L. 241-13, le montant de la réduction est imputé en totalité sur les cotisations recouvrées par l'organisme de recouvrement habilité par l'Etat en application de l'article L. 133-9.
 
 NOTA:
-Conformément à l'article 2 du décret n° 2026-509 du 12 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le lendemain de sa publication au Journal officiel et s'appliquent au calcul de la réduction prévue à l'article L. 241-13 du code de la sécurité sociale au titre de l'année 2026.
+Conformément au II de l'article 3 du décret n° 2026-1037 du 6 novembre 2026, ces dispositions, dans leur rédaction issue du II de l'article 1er du décret précité, entrent en vigueur le lendemain de la publication dudit décret, à savoir le 11 novembre 2026, et s'appliquent aux cotisations et contributions dues au titre des périodes d'emploi courant à compter du 1er janvier 2027.

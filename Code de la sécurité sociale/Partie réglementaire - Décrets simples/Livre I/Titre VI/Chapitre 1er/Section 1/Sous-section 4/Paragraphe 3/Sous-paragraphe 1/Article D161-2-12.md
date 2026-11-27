@@ -1,12 +1,12 @@
 # Article D161-2-12
 
-Les activités relevant des régimes mentionnés au premier alinéa de l'article D. 161-2-5 antérieures à la date d'effet de la pension qui doivent être prises en considération pour la mise en œuvre des trois premiers alinéas de l'article L. 161-22 sont celles exercées au cours des six mois précédant la date d'effet de la pension.
+Outre les revenus de remplacement mentionnés au sixième alinéa du A du III de l'article L. 161-22, sont pris en considération, pour l'application du 1° et du 2° du A du III du même article :
 
-En cas de reprise, postérieurement à la date d'effet de la pension, soit d'une activité salariée pour le compte de l'employeur dont relevait l'assuré avant cette date, soit de l'activité non salariée, donnant lieu à affiliation au régime général, qu'exerçait l'assuré pour le compte de la même entreprise avant cette date, la situation de l'intéressé au regard du délai fixé à l'alinéa précédent et du délai de six mois postérieur à la date d'effet de la pension fixé au deuxième alinéa de l'article L. 161-22 est appréciée compte tenu :
+1° Les prestations maladies en espèces prévues aux articles L. 622-1 et L. 622-2, ainsi que toutes les prestations ayant le même objet prévu à l'article L. 644-2 au titre du régime d'assurance invalidité-décès ;
 
-1° En cas d'exercice d'une activité salariée antérieurement à la date d'effet de la pension : de la date d'effet de la fin du contrat de travail en vigueur antérieurement à la date d'effet de la pension et, selon la nature de l'activité reprise, soit de la date d'effet du nouveau contrat de travail conclu postérieurement à la date d'effet de la pension avec le même employeur, soit de la date d'effet du début de l'activité non salariée exercée postérieurement à la date d'effet de la pension pour le compte de la même entreprise ;
+2° Les indemnités journalières mentionnées à l'article L. 732-4 du code rural et de la pêche maritime ;
 
-2° En cas d'exercice d'une activité non salariée donnant lieu à affiliation au régime général antérieurement à la date d'effet de la pension : de la date d'effet de la cessation de cette activité et, d'autre part, selon la nature de l'activité reprise, soit de la date d'effet du contrat de travail conclu postérieurement à la date d'effet de la pension avec l'employeur de la même entreprise, soit de la date d'effet du début de l'activité non salariée exercée postérieurement à la date d'effet de la pension auprès de la même entreprise.
+3° Les prestations ayant le même objet versées par les régimes visés à l'article L. 711-1 ainsi que le régime spécial de retraite des clercs et employés de notaires.
 
 NOTA:
-Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
+Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1<sup>er</sup> janvier 2027.

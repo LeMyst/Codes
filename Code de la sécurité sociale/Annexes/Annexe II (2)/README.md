@@ -32,6 +32,7 @@
 - [Article Annexe II : Tableau n° 23](Article%20Annexe%20II%20Tableau%20n%C2%B0%2023.md)
 - [Article Annexe II : Tableau n° 24](Article%20Annexe%20II%20Tableau%20n%C2%B0%2024.md)
 - [Article Annexe II : Tableau n° 25](Article%20Annexe%20II%20Tableau%20n%C2%B0%2025.md)
+- [Article Annexe II : Tableau n° 25 ter](Article%20Annexe%20II%20Tableau%20n%C2%B0%2025%20ter.md)
 - [Article Annexe II : Tableau n° 26](Article%20Annexe%20II%20Tableau%20n%C2%B0%2026.md)
 - [Article Annexe II : Tableau n° 27](Article%20Annexe%20II%20Tableau%20n%C2%B0%2027.md)
 - [Article Annexe II : Tableau n° 28](Article%20Annexe%20II%20Tableau%20n%C2%B0%2028.md)

@@ -1,26 +1,22 @@
 # Article D161-2-16
 
-I.-Les dispositions du présent article sont applicables :
+I. - La caisse compétente mentionnée au E du III de l'article L. 161-22 est la caisse nationale mentionnée à l'article L 222-1.
 
-1° En cas de reprise, postérieurement à la date d'effet de la pension, d'une activité salariée pour le compte de l'employeur dont relevait l'assuré avant cette date ou de l'activité non salariée, donnant lieu à affiliation au régime général, qu'exerçait l'assuré pour le compte de la même entreprise avant cette date : à compter du premier jour du septième mois courant de la date d'effet de la pension ;
+II. - L'assuré mentionné au E du III de l'article L. 161-22 adresse à la caisse compétente mentionnée au I, dans le mois suivant la reprise ou la poursuite d'activité, une déclaration qui précise :
 
-2° En cas de reprise, postérieurement à la date d'effet de la pension, d'une activité salariée pour le compte d'un employeur autre que celui mentionné au 1° ou d'une activité non salariée, donnant lieu à affiliation au régime général, pour le compte d'une entreprise autre que celle mentionnée au 1° : à compter de la date d'effet de la pension.
+1° L'exercice, postérieurement à l'entrée en jouissance de sa pension, d'une activité relevant de l'article L. 611-1 ;
 
-Toutefois, les dispositions du présent article ne sont pas applicables aux assurés remplissant les conditions prévues aux quatrième, cinquième et sixième alinéas de l'article L. 161-22.
+2° La date de début de cette activité ;
 
-II.-Le montant de la réduction de chacune des pensions, prévue au troisième alinéa de l'article L. 161-22, est égal au montant du dépassement mentionné au même alinéa. Lorsque le montant de la réduction est supérieur au montant de la pension, cette dernière n'est pas servie.
+3° La nature de l'activité reprise ou poursuivie, en indiquant si celle-ci relève en tout ou partie des activités mentionnées aux articles R. 161-19 et R. 161-19-1, dans les conditions prévues par l‘article D. 161-2-17 ;
 
-III.-Sous réserve des dispositions du IV, selon que l'échéance de pension est mensuelle ou trimestrielle, la réduction s'applique à compter du mois civil ou du trimestre au cours duquel le montant des revenus d'activité tels que définis à l'article D. 161-2-10 et des pensions mentionnées à l'article D. 161-2-11 excède le plafond prévu au deuxième alinéa de l'article L. 161-22.
+Les régimes auprès desquels est affilié l'assuré mentionné au II assurent annuellement le contrôle du respect de l‘obligation déclarative mentionnée au même II.
 
-Elle cesse d'être appliquée à compter du mois civil ou du trimestre au cours duquel ces revenus et pensions sont à nouveau inférieurs au plafond mentionné au deuxième alinéa de l'article L. 161-22.
+Le présent II est également applicable aux assurés relevant des articles L. 722-1 et L. 781-9 du code rural et de la pêche maritime.
 
-Si la pension servie par l'organisme mentionné au premier alinéa de l'article D. 161-2-13 a une échéance mensuelle et si une ou plusieurs autres pensions de retraite concernées ont une échéance trimestrielle, le montant à prendre en considération est déterminé sur une base mensuelle. Si la pension servie par l'organisme mentionné au premier alinéa de l'article D. 161-2-13 a une échéance trimestrielle et si une ou plusieurs autres pensions de retraite concernées ont une échéance mensuelle, le montant à prendre en considération est déterminé sur une base trimestrielle.
+III. - L'assuré mentionné au II adresse à la caisse compétente mentionnée au I une déclaration qui précise la date de la cessation de l'activité reprise ou poursuivie dans le mois suivant l'arrêt de celle-ci.
 
-IV.-Lorsque la déclaration de l'assuré intervient dans le délai fixé au premier alinéa de l'article D. 161-2-13, les dispositions du premier alinéa du III prennent effet à compter du premier jour du mois ou du trimestre suivant celui au cours duquel l'organisme compétent notifie sa décision à l'assuré.
-
-V.-Pour apprécier la situation de l'assuré au regard de la règle de réduction de la pension prévue au troisième alinéa de l'article L. 161-22, sont pris en compte les revenus définis à l'article D. 161-2-10 et les pensions mentionnées à l'article D. 161-2-11 afférents à la période correspondant à la dernière échéance de la pension concernée par cette règle. Lorsqu'une ou plusieurs pensions à prendre en compte ont une échéance différente de celle de la pension faisant l'objet de la règle précitée, le montant à retenir est déterminé sur la base de l'échéance correspondant à cette dernière pension.
-
-L'assuré est tenu de signaler tout changement de ses revenus d'activité. Le nouveau montant de la pension prend effet dans ce cas au premier jour du mois ou du trimestre au cours duquel ces revenus ont changé.
+IV. - Les caisses gérant les régimes d'assurance vieillesse des assurés relevant de l'article L. 611-1 du présent code et des articles L. 722-1 et L. 781-9 du code rural et de la pêche maritime rappellent, lors de la liquidation de la pension, puis, chaque année civile, aux assurés l'obligation de déclaration en cas de reprise ou de poursuite d'activité ainsi que les règles prévues par l'article L. 161-22 du présent code.
 
 NOTA:
-Conformément aux dispositions de l'article 3 du décret n° 2017-416 du 27 mars 2017, ces dispositions entrent en vigueur le 1er avril 2017 et s'appliquent aux activités exercées à compter de cette date.
+Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1<sup>er</sup> janvier 2027.

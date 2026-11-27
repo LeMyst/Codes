@@ -1,8 +1,6 @@
 # Article R161-19-3
 
-La demande est adressée par l'assuré, au moyen d'un formulaire commun à tous les régimes mentionnés au premier alinéa de l'article L. 161-22-1-1 et conforme à un modèle fixé par arrêté des ministres chargés de la sécurité sociale, du budget et de l'agriculture, au régime de retraite de base dont il relève au titre de la nouvelle pension qu'il sollicite. La caisse destinataire de la demande est tenue, le cas échéant, de communiquer aux autres régimes dont relève l'assuré la copie de la demande ainsi que les pièces justificatives nécessaires à la liquidation des droits qui leur incombe.
-
-Il est délivré au requérant récépissé de sa demande et des pièces qui l'accompagnent.
+Les assurés mentionnés aux 1° à 5° de l'article L. 161-22-1-2, ayant atteint l'âge mentionné au 3° du A du III de l'article L. 161-22, qui acquièrent des droits supplémentaires leur donnant droit à la liquidation d'une nouvelle pension de vieillesse en application de l'article L. 161-22-1-1, n'acquièrent aucun droit dans un régime de retraite de base après cette liquidation. Si plusieurs pensions sont liquidées simultanément après la première liquidation, des droits sont acquis au titre de chacune de ces pensions.
 
 NOTA:
-Conformément au I de l'article 9 du décret n° 2023-751 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d'application prévues au II de l'article 9 dudit décret.
+Conformément à l'article 5 du décret n° 2026-1016 du 2 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur dans les conditions prévues au XI de l'article 102 de la loi n° 2025-1403 du 30 décembre 2025.

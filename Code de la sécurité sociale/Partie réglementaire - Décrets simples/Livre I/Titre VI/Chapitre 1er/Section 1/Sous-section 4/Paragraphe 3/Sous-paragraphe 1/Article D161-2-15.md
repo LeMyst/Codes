@@ -1,14 +1,8 @@
 # Article D161-2-15
 
-En cas de reprise, dans les six mois postérieurs à la date d'effet de la pension, d'une activité salariée pour le compte de l'employeur dont relevait l'assuré avant cette date ou de l'activité non salariée, donnant lieu à affiliation au régime général, qu'exerçait l'assuré pour le compte de la même entreprise avant cette date, la pension n'est pas due :
+La demande d'une nouvelle pension de vieillesse prévue au deuxième alinéa de l'article L. 161-22-1-1 est adressée par l'assuré, au moyen d'un formulaire commun à tous les régimes de base mentionnés au premier alinéa du même article et conforme à un modèle de formulaire homologué, au régime de retraite de base dont il relève au titre de la nouvelle pension qu'il sollicite. La caisse destinataire de la demande est tenue, le cas échéant, de communiquer aux autres régimes dont relève l'assuré la copie de la demande ainsi que les pièces justificatives nécessaires à la liquidation des droits qui leur incombe.
 
-1° Lorsqu'elle est à échéance mensuelle : pour la période comprise entre le premier jour du mois au cours duquel intervient la reprise de l'activité et le dernier jour du mois au cours duquel cesse l'activité et, au plus tard, le dernier jour du sixième mois courant à compter de la date d'effet de la pension ;
-
-2° Lorsqu'elle est à échéance trimestrielle : pour la période comprise entre le premier jour du trimestre au cours duquel intervient la reprise de l'activité et le dernier jour du trimestre au cours duquel cesse l'activité et, au plus tard, le dernier jour du sixième mois courant à compter de la date d'effet de la pension.
-
-Les dispositions ci-dessus sont également applicables lorsque l'assuré n'a pas cessé son activité à la date d'effet de sa pension. Dans ce cas, l'application de ces dispositions court à compter de la date d'effet de la pension.
-
-Les dispositions du présent article ne sont pas applicables aux assurés remplissant, lors de la reprise d'activité, les conditions prévues aux quatrième, cinquième et sixième alinéas de l'article L. 161-22.
+Il est délivré à l'assuré un récépissé de sa demande et des pièces qui l'accompagnent.
 
 NOTA:
-Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
+Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1<sup>er</sup> janvier 2027.

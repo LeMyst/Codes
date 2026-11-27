@@ -1,6 +1,7 @@
 # Chapitre 1 : Personnes rattachées au régime général pour certains risques ou charges
 
 - [Section 1 : Bénéficiaires du complément familial, de la prestation d'accueil du jeune enfant](Section%201/README.md)
+- [Section 2 : Parents d'enfants malades ou en situation de handicap-Aidants de personnes en situation de handicap ou en perte d'autonomie](Section%202/README.md)
 - [Section 3 : Etudiants](Section%203/README.md)
 - [Section 5 : Invalides de guerre](Section%205/README.md)
 - [Section 6 : Sapeurs-pompiers communaux non professionnels](Section%206/README.md)

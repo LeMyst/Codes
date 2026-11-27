@@ -2,5 +2,4 @@
 
 La caisse primaire d'assurance maladie ou la caisse d'assurance retraite et de la santé au travail notifie à l'intéressé sa décision portant attribution d'une pension ou rente.
 
-NOTA:
-Se reporter aux modalités d’application prévues au II de l’article 2 du décret n° 2025-1409 du 31 décembre 2025.
+Les caisses débitrices peuvent opérer d'office et sans formalité les retenues sur les arrérages des pensions, rentes et avantages accessoires pour le recouvrement des sommes payées indûment aux titulaires. Les sommes retenues ne peuvent excéder la fraction saisissable, telle qu'elle résulte de l'application de l'article L. 355-2.

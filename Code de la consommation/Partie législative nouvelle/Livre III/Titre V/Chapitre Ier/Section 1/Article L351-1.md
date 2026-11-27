@@ -4,7 +4,9 @@ Sont applicables dans les îles Wallis et Futuna, les dispositions de l'article 
 
 | ARTICLES APPLICABLES | DANS LEUR RÉDACTION |
 | -- | -- |
-| L. 311-1 | Résultant de la loi n° 2017-203 du 21 février 2017 |
+| L. 311-1 | Résultant de l'ordonnance n° 2025-880 du 3 septembre 2025 |
 
 NOTA:
-Aux termes de l'article 9 de l'ordonnance n° 2017-269 du 2 mars 2017, les présentes dispositions entrent en vigueur à la date d'entrée en vigueur du décret portant dispositions relatives à l'outre-mer du code de la consommation et au plus tard le 1er juillet 2017.
+Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.

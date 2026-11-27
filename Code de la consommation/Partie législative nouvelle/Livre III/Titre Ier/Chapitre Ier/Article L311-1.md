@@ -12,7 +12,7 @@ Pour l'application des dispositions du présent titre, sont considérés comme :
 
 5° Intermédiaire de crédit, toute personne qui, dans le cadre de ses activités commerciales ou professionnelles habituelles et contre une rémunération ou un avantage économique, apporte son concours à la réalisation d'une opération mentionnée au présent titre, sans agir en qualité de prêteur ;
 
-6° Opération ou contrat de crédit, un contrat en vertu duquel un prêteur consent ou s'engage à consentir à l'emprunteur un crédit, relevant du champ d'application du présent titre, sous la forme d'un délai de paiement, d'un prêt, y compris sous forme de découvert ou de toute autre facilité de paiement similaire, à l'exception des contrats conclus en vue de la fourniture d'une prestation continue ou à exécution successive de services ou de biens de même nature et aux termes desquels l'emprunteur en règle le coût par paiements échelonnés pendant toute la durée de la fourniture ;
+6° Opération ou contrat de crédit, un contrat en vertu duquel un prêteur consent ou s'engage à consentir à l'emprunteur un crédit, relevant du champ d'application du présent titre, sous la forme d'un paiement différé, d'un prêt, y compris sous forme de découvert ou de toute autre facilité de paiement similaire, à l'exception des contrats conclus en vue de la fourniture d'une prestation continue ou à exécution successive de services ou de biens de même nature et aux termes desquels l'emprunteur en règle le coût par paiements échelonnés pendant toute la durée de la fourniture ;
 
 7° Coût total du crédit pour l'emprunteur, tous les coûts, y compris les intérêts, les frais, les taxes, les commissions ou rémunérations de toute nature, directs ou indirects, supportés par l'emprunteur et connus du prêteur à la date d'émission de l'offre de crédit ou de l'avenant au contrat de crédit, ou dont le montant peut être déterminé à ces mêmes dates, et qui constituent une condition pour obtenir le crédit ou pour l'obtenir aux conditions annoncées. Ce coût ne comprend pas les frais liés à l'acquisition des immeubles mentionnés au 1° de l'article L. 313-1 tels que les taxes y afférentes ou les frais d'acte notarié, ni les frais à la charge de l'emprunteur en cas de non-respect de l'une de ses obligations prévues dans le contrat de crédit.
 
@@ -34,7 +34,15 @@ L'ensemble de ces coûts est défini à l'article L. 314-1 relatif au taux annue
 
 15° Service accessoire, un service proposé à l'emprunteur en rapport avec un contrat de crédit entrant dans le champ du présent titre ;
 
-16° Crédit relais, un crédit d'une durée limitée destiné à faire l'avance partielle ou totale, et temporaire du produit de la vente d'un bien immobilier pour en acquérir un autre avant la vente du premier bien.
+16° Crédit relais, un crédit d'une durée limitée destiné à faire l'avance partielle ou totale, et temporaire du produit de la vente d'un bien immobilier pour en acquérir un autre avant la vente du premier bien ;
+
+17° Services de conseil, la fourniture à l'emprunteur de recommandations personnalisées en ce qui concerne un ou plusieurs contrats de crédit et qui constitue une activité distincte de l'octroi de crédit et de l'activité d'intermédiation ;
+
+18° Services de conseil aux personnes endettées, une aide personnalisée, de nature technique, juridique ou psychologique en faveur d'emprunteurs qui ont ou pourraient avoir des difficultés à respecter leurs engagements financiers, apportée par des professionnels indépendants qui ne sont pas des prêteurs, des intermédiaires de crédit, des acheteurs de crédits ou des gestionnaires de crédits au sens des 3° et 4° de l'article L. 54-11-1 du code monétaire et financier ;
+
+19° Remboursement anticipé, l'acquittement, intégral ou partiel, par l'emprunteur des obligations qui lui incombent en vertu d'un contrat de crédit, avant la date convenue pour son terme.
 
 NOTA:
-Conformément à l'article 9 de la loi n° 2017-203 du 21 février 2017, les prêteurs disposent d'un délai de trois mois à compter de la promulgation de ladite loi pour se mettre en conformité avec le 7° du présent article dont le même 7°, dans sa rédaction antérieure à la même loi, leur demeure applicable jusqu'à cette mise en conformité.
+Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.

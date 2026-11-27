@@ -6,10 +6,15 @@ Les personnels concernés sont les personnes physiques qui travaillent pour le p
 
 Tout vendeur personne physique, salarié ou non d'un prêteur, ne peut, en aucun cas, être rémunéré en fonction du taux du crédit ou du type de crédit qu'il a fait contracter.
 
-Pour les opérations de crédit mentionnées à l'article L. 313-1, la politique de rémunération du personnel responsable de l'évaluation de la solvabilité est élaborée, dans la mesure nécessaire compte tenu de la taille, de l'organisation interne et de la nature, de l'étendue et de la complexité des activités du prêteur, dans le respect des principes énoncés à l'article L. 511-71 du code monétaire et financier.
+Pour les opérations de crédit relevant des chapitres II et III du présent livre, la politique de rémunération du personnel responsable de l'évaluation de la solvabilité est élaborée, dans la mesure nécessaire compte tenu de la taille, de l'organisation interne et de la nature, de l'étendue et de la complexité des activités du prêteur, dans le respect des principes énoncés à l'article L. 511-71 du code monétaire et financier.
 
 Les prêteurs veillent à ce que la politique de rémunération permette et promeuve une gestion du risque saine et comporte des mesures visant à éviter les conflits d'intérêts.
 
 Cette politique de rémunération ne dépend pas du nombre ou de la proportion des demandes acceptées.
 
-La politique de rémunération du personnel fournissant un service de conseil mentionné aux articles L. 313-13 et L. 313-14 ne porte pas atteinte à sa capacité de servir au mieux les intérêts de l'emprunteur et ne dépend pas exclusivement des objectifs de vente.
+La politique de rémunération du personnel fournissant des services de conseil mentionnés aux articles L. 312-15-1, L. 312-15-2, L. 313-13 et L. 313-14 ne porte pas atteinte à sa capacité de servir au mieux les intérêts de l'emprunteur et ne dépend pas des objectifs de vente.
+
+NOTA:
+Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.

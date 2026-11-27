@@ -2,13 +2,11 @@
 
 Pour l'application dans les îles Wallis et Futuna de l'article L. 351-3 :
 
-1° Au 3° de l'article L. 312-4, le montant : “ 200 € ” est remplacé par le montant : “ 24 000 francs CFP ” et le montant : “ 75 000 € ” est remplacé par le montant : “ 8 950 000 francs CFP ” ;
+1° Au II de l'article L. 312-4-1 le montant : " 200 € " est remplacé par le montant : " 24 000 francs CFP " et le montant : " 75 000 € " est remplacé par le montant : " 8 950 000 francs CFP " ;
 
-2° Aux 2° et 3° de l'article L. 312-7, les mots : “ en euros ” sont remplacés par les mots : “ en francs CFP ” ;
-
-3° A l'article L. 312-20, le premier alinéa est ainsi rédigé :
-
-“ Pour la détermination des délais relatifs aux offres de crédit : ”.
+2° Aux 2° et 3° de l'article L. 312-7, les mots : " en euros " sont remplacés par les mots : " en francs CFP ".
 
 NOTA:
-Aux termes de l'article 9 de l'ordonnance n° 2017-269 du 2 mars 2017, les présentes dispositions entrent en vigueur à la date d'entrée en vigueur du décret portant dispositions relatives à l'outre-mer du code de la consommation et au plus tard le 1er juillet 2017.
+Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.

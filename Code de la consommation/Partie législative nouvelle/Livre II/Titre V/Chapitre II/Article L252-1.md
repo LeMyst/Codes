@@ -6,14 +6,15 @@ I.- Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptati
 | -- | -- |
 | L. 222-1 | Résultant de l'ordonnance n° 2026-2 du 5 janvier 2026 |
 | L. 222-2 à L. 222-4 | Résultant de l'ordonnance n° 2016-301 du 14 mars 2016 |
-| L. 222-5 à L. 222-5-2 | Résultant de l'ordonnance n° 2026-2 du 5 janvier 2026 |
-| L. 222-6 | Résultant de l'ordonnance n° 2016-301 du 14 mars 2016 |
+| L. 222-5 et L. 222-5-2 | Résultant de l'ordonnance n° 2026-2 du 5 janvier 2026 |
+| L. 222-6 | Résultant de l'ordonnance n° 2025-880 du 3 septembre 2025 |
 | L. 222-7 | Résultant de la loi n° 2017-203 du 21 février 2017 |
 | L. 222-8 et L. 222-9 | Résultant de l'ordonnance n° 2026-2 du 5 janvier 2026 |
-| L. 222-10 et L. 222-11 | Résultant de l'ordonnance n° 2016-301 du 14 mars 2016 |
+| L. 222-10 | Résultant de l'ordonnance n° 2016-301 du 14 mars 2016 |
 | L. 222-12 | Résultant de l'ordonnance n° 2026-2 du 5 janvier 2026 |
-| L. 222-13 et L. 222-14 | Résultant de l'ordonnance n° 2016-301 du 14 mars 2016 |
+| L. 222-13 | Résultant de l'ordonnance n° 2016-301 du 14 mars 2016 |
 | L. 222-15 | Résultant de l'ordonnance n° 2026-2 du 5 janvier 2026 |
+| L. 222-15-1 | Résultant de l'ordonnance n° 2025-880 du 3 septembre 2025 |
 | L. 222-16 | Résultant de l'ordonnance n° 2016-301 du 14 mars 2016 |
 | L. 222-16-1 et L. 222-16-2 | Résultant de l'ordonnance n° 2024-936 du 15 octobre 2024 |
 | L. 222-18 | Résultant de l'ordonnance n° 2016-301 du 14 mars 2016 |
@@ -24,6 +25,4 @@ II.- Pour l'application des articles L. 222-9, L. 222-16-1 et L 222-16-2 dans le
 III. - Pour l'application de l'article L. 222-12, la seconde phrase du premier alinéa de l'article L. 222-7 n'est pas applicable.
 
 NOTA:
-Conformément au I de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 19 juin 2026.
-
-Conformément au II de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, les contrats en cours au 19 juin 2026 restent régis par les dispositions pertinentes du code des assurances, du code de la consommation, du code monétaire et financier, du code de la mutualité et du code de la sécurité sociale dans leur rédaction antérieure à l'entrée en vigueur de l'ordonnance précitée.
+Conformément au b de l'article 24 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant du b précité, entrent en vigueur à compter du 20 novembre 2026.

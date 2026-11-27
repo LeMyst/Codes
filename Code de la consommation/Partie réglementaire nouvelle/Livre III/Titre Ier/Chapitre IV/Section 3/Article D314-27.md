@@ -1,6 +1,6 @@
 # Article D314-27
 
-La formation mentionnée à l'article L. 314-25 permet, au minimum, d'acquérir au titre du programme préétabli mentionné à l'article L. 6353-1 du code du travail :
+Pour les crédits visés au chapitre II du présent titre, les prêteurs, les intermédiaires et les personnes définies au 1° de l'article R. 519-2 du code monétaire et financier veillent à ce que leurs personnels définis à l'article D. 314-22 assistent à une formation permettant, au minimum, d'acquérir :
 
 1° Les connaissances nécessaires à la distribution de crédits à la consommation :
 
@@ -12,7 +12,7 @@ c) Les modalités de garantie des crédits et les conditions de fonctionnement d
 
 2° La connaissance, pour les différentes formes de crédit à la consommation que la personne en formation est susceptible de commercialiser, des droits et obligations de l'emprunteur et du conjoint non co-emprunteur, en particulier :
 
-a) Entre la formation d'un contrat de crédit et le moment où il devient parfait, notamment en vertu des articles L. 312-18 à L. 312-27 ; L. 312-50 à L. 312-54 et L. 312-62 ;
+a) Entre la formation d'un contrat de crédit et le moment où il devient parfait, notamment en vertu des articles L. 312-18 à L. 312-27 ; L. 312-46 à L. 312-54 et L. 312-62 ;
 
 b) Au cours de l'exécution du contrat de crédit, notamment en vertu des articles L. 312-31 à L. 312-40 et des articles L. 312-68 à L. 312-83 ;
 
@@ -38,4 +38,11 @@ b) Les explications et les avertissements qui peuvent être données à un empru
 
 c) Une présentation des grands principes des procédures de traitement du surendettement, et notamment du risque auquel s'expose le prêteur en cas de surendettement de l'emprunteur, en particulier la possibilité pour les commissions de surendettement d'annuler en tout ou partie les dettes contractées par ce dernier ;
 
-5° La connaissance des infractions et manquements relatifs au non-respect des règles figurant au chapitre II du titre Ier du livre III du présent code et de leurs sanctions.
+d) Les explications qui peuvent être données à un emprunteur sur la possibilité de recourir à des services de conseil aux personnes endettées mentionnés à l'article L. 312-35-2 ;
+
+5° La connaissance des infractions et manquements relatifs au non-respect des règles figurant au chapitre II du titre Ier du livre III du présent code et de leurs sanctions ;
+
+6° L'employeur de ces personnes tient à disposition, à des fins de contrôle, l'attestation de formation établie par un des prêteurs dont les crédits sont proposés ou par un organisme de formation enregistré.
+
+NOTA:
+Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.

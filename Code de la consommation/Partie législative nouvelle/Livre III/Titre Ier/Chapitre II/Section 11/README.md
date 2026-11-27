@@ -1,9 +1,5 @@
 # Section 11 : Opérations de découvert en compte
 
-- [Article L312-84](Article%20L312-84.md)
-- [Article L312-85](Article%20L312-85.md)
-- [Article L312-86](Article%20L312-86.md)
-- [Article L312-87](Article%20L312-87.md)
 - [Article L312-88](Article%20L312-88.md)
 - [Article L312-89](Article%20L312-89.md)
 - [Article L312-90](Article%20L312-90.md)

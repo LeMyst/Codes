@@ -2,7 +2,7 @@
 
 Les informations mentionnées à l'article L. 312-31-1 comportent :
 
-1° Une description claire des modifications proposées et, le cas échéant, de la nécessité d'obtenir le consentement de l'emprunteur ; cette description précise aussi, le cas échéant, si ces modifications résultent d'un changement de la réglementation en vigueur ;
+1° Une description claire des modifications proposées et, le cas échéant, de la nécessité d'obtenir le consentement de l'emprunteur par tout moyen, sur support papier ou sur un autre support durable ; cette description précise aussi, le cas échéant, si ces modifications résultent d'un changement de la réglementation en vigueur ;
 
 2° Le calendrier de mise en œuvre des modifications mentionnées au 1° ;
 
@@ -13,6 +13,6 @@ Les informations mentionnées à l'article L. 312-31-1 comportent :
 5° Le nom et l'adresse du ou des médiateurs compétents ainsi que les modalités pratiques pour les saisir.
 
 NOTA:
-Conformément à l’article 8 du décret n° 2023-1211 du 20 décembre 2023, ces dispositions entrent en vigueur le 30 décembre 2023.
+Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue de l'article 9 du décret précité, entrent en vigueur le 20 novembre 2026.
 
-Toutefois, les personnes mentionnées au II de l'article 8 de l'ordonnance n° 2023-1139 du 6 décembre 2023 restent soumises aux dispositions qui leur étaient applicables avant la date d'entrée en vigueur du présent décret jusqu'à ce qu'elles aient obtenu leur agrément et au plus tard jusqu'au 29 juin 2024.
+Conformément à la seconde phrase du II de l'article 30 du décret précité, ces dispositions, dans leur rédaction issue de l'article 9 du décret précité, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.

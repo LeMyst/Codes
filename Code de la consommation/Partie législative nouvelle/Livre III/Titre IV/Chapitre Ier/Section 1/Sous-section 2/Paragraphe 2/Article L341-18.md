@@ -1,4 +1,8 @@
 # Article L341-18
 
-Les personnes physiques coupables des délits punis aux articles L. 341-12 à L. 341-17 encourent également à titre de peines complémentaires l'interdiction, suivant les modalités prévues à l'article 131-27 du code pénal, soit d'exercer une fonction publique ou d'exercer l'activité professionnelle ou sociale dans l'exercice ou à l'occasion de l'exercice de laquelle l'infraction a été commise, soit d'exercer une profession commerciale ou industrielle, de diriger, d'administrer, de gérer ou de contrôler à un titre quelconque, directement ou indirectement, pour leur propre compte ou pour le compte d'autrui, une entreprise commerciale ou industrielle ou une société commerciale.\
-Ces interdictions d'exercice ne peuvent excéder une durée de cinq ans. Elles peuvent être prononcées cumulativement.
+Le fait pour le vendeur ou le prestataire de services de ne pas rembourser les sommes dues à l'acheteur en cas de résolution du contrat de vente ou de prestation de services, en méconnaissance des dispositions de l'article L. 312-53, est passible d'une amende administrative dont le montant ne peut excéder 300 000 euros pour une personne physique et 1 500 000 euros pour une personne morale.
+
+NOTA:
+Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.

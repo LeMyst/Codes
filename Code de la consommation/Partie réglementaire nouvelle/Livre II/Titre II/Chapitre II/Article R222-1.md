@@ -16,7 +16,7 @@ Le fournisseur informe le consommateur de toute limitation de la durée pendant 
 
 3° Le contrat à distance : le fournisseur informe le consommateur de l'existence du droit de rétractation mentionné à l'article L. 222-7, de sa durée, des conséquences pécuniaires éventuelles de sa mise en œuvre, ainsi que de l'adresse à laquelle le consommateur doit notifier sa décision. En cas d'absence d'un tel droit, le fournisseur en informe le consommateur ainsi que des conséquences de cette absence.
 
-Pour les contrats pour lesquels s'applique le délai de rétractation mentionné à l'article L. 222-7, le fournisseur informe le consommateur du fait que, sauf accord exprès de ce dernier, le contrat ne peut commencer à être exécuté qu'à l'expiration du délai de rétractation. Pour les contrats de crédit à la consommation prévus au chapitre II du titre Ier du livre III, le fournisseur informe le consommateur du fait que, même avec son accord, le contrat ne peut commencer à être exécuté durant les sept premiers jours, sauf s'agissant des contrats de crédit affecté, qui ne peuvent commencer à être exécutés durant les trois premiers jours.
+Pour les contrats pour lesquels s'applique le délai de rétractation mentionné à l'article L. 222-7, le fournisseur informe le consommateur du fait que, sauf accord exprès de ce dernier, le contrat ne peut commencer à être exécuté qu'à l'expiration du délai de rétractation.
 
 Pour les contrats de crédit immobilier mentionnés à l'article L. 313-1, le fournisseur informe le consommateur du fait que, même avec son accord, le contrat ne peut être conclu durant les dix premiers jours suivant la réception par le consommateur de l'offre de crédit.
 
@@ -29,6 +29,6 @@ Le consommateur est informé de la langue ou des langues qui seront utilisées e
 4° Les recours : le fournisseur informe le consommateur de la loi applicable aux relations précontractuelles et au contrat ainsi que de l'existence de toute clause concernant le choix d'une juridiction. Il l'informe de l'existence ou de l'absence de procédures extrajudiciaires de réclamation et de recours accessibles et, si de telles procédures existent, de leurs modalités d'exercice. Le consommateur est également informé de l'existence de fonds de garantie ou d'autres mécanismes d'indemnisation, tels que les mécanismes d'indemnisation des déposants, des investisseurs et des cautions, respectivement mentionnés aux articles L. 312-4, L. 313-50 et L. 322-1 du code monétaire et financier.
 
 NOTA:
-Conformément au I de l'article 20 du décret n° 2026-3 du 5 janvier 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 19 juin 2026.
+Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
 
-Conformément au II du même article, les contrats en cours au 19 juin 2026 restent régis par les dispositions pertinentes du code des assurances, du code de la consommation, du code monétaire et financier, du code de la mutualité et du code de la sécurité sociale, dans leur rédaction antérieure à l'entrée en vigueur du présent décret.
+Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.

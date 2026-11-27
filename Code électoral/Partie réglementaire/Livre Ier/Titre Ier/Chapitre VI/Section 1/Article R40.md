@@ -2,7 +2,7 @@
 
 Les électeurs sont répartis par arrêté du préfet en autant de bureaux de vote que l'exigent les circonstances locales et le nombre des électeurs.
 
-Tout arrêté modifiant le périmètre des bureaux de vote doit être notifié au maire avant le 31 août de chaque année. Il entre en vigueur le premier janvier suivant.
+Tout arrêté modifiant le périmètre des bureaux de vote doit être notifié au maire avant le 31 octobre de chaque année. Il entre en vigueur le premier janvier suivant.
 
 Toutefois, cet arrêté peut être modifié pour tenir compte des changements intervenus dans les limites des circonscriptions administratives ou des circonscriptions prévues par l'article L. 124.
 

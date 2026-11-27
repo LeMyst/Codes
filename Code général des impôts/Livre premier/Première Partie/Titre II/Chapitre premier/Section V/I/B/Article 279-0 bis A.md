@@ -41,6 +41,6 @@ B. - En application du 4° du I du présent article, la proportion du nombre des
 NOTA:
 Conformément au 27° de l’article 9, à l'article 15 et à l’article 49 de l’ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, à l’exception de celles mentionnées à la première colonne du tableau de l’article 15, sont abrogées à compter du 1<sup>er</sup> janvier 2027.
 
-Conformément à la première colonne de l’article 15 de l’ordonnance précitée, les dispositions du 3° du I et du II du présent article sont maintenues en vigueur jusqu'à leur reprise par les mesures réglementaires mentionnées aux 3° et 4° de l'article L. 221-66 du code des impositions sur les biens et services figurant dans la deuxième colonne du tableau précité.
+Conformément à la première colonne de l’article 15 de l’ordonnance précitée, les dispositions du 3° du I et du II du présent article sont maintenues en vigueur jusqu'à leur reprise par les mesures réglementaires mentionnées aux 3° et 4° de l'article L. 231-66 du code des impositions sur les biens et services figurant dans la deuxième colonne du tableau précité.
 
 Conformément à l'article 98 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent à compter du 1er janvier 2021.

@@ -8,7 +8,9 @@ Elle mène des actions de sensibilisation et de prévention auprès de tous les 
 
 2° Une mission d'encouragement au développement de l'offre légale et d'observation de l'utilisation licite et illicite des œuvres et des objets protégés par un droit d'auteur, un droit voisin ou un droit mentionné au même I sur les réseaux de communications électroniques utilisés pour la fourniture de services de communication au public en ligne ;
 
-3° Une mission de régulation et de veille dans le domaine des mesures techniques de protection et d'identification des œuvres et des objets protégés.
+3° Une mission de régulation et de veille dans le domaine des mesures techniques de protection et d'identification des œuvres et des objets protégés ;
+
+4° Une mission relative à l'exercice du droit voisin des éditeurs de presse et des agences de presse dans les conditions mentionnées aux articles L. 218-4-1 à L. 218-4-5 du présent code.
 
 Au titre de ces missions, l'autorité prend toute mesure, notamment par l'adoption de recommandations, de guides de bonnes pratiques, de modèles et de clauses types ainsi que de codes de conduite visant à favoriser, d'une part, l'information du public sur l'existence des moyens de sécurisation mentionnés à l'article L. 331-20 du présent code et, d'autre part, la signature d'accords volontaires susceptibles de contribuer à remédier aux atteintes au droit d'auteur et aux droits voisins ou aux droits mentionnés au I de l'article L. 333-10 du code du sport sur les réseaux de communications électroniques utilisés pour la fourniture de services de communication au public en ligne.
 

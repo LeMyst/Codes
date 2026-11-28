@@ -14,6 +14,8 @@ Les articles L. 122-5, L. 122-5-3, L. 122-5-4, L. 122-5-5, L. 122-6-1, L. 134-3,
 
 Les articles L. 211-3 et L. 211-8 sont applicables dans leur rédaction résultant de l'ordonnance n° 2021-1518 du 24 novembre 2021.
 
+Les articles L. 218-1, L. 218-4 à L. 218-5 et L. 331-12 sont applicables dans leur rédaction résultant de la loi n° 2026-1086 du 26 novembre 2026 visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse.
+
 L'article L. 219-2 est applicable dans sa rédaction résultant de la loi n° 2024-449 du 21 mai 2024 visant à sécuriser et à réguler l'espace numérique.
 
 Les articles L. 324-8-1, L. 324-8-2, L. 324-8-3, L. 324-8-4, L. 324-8-5, L. 324-8-6, L. 331-8 et L. 331-31 sont applicables dans leur rédaction résultant de l'ordonnance n° 2021-1518 du 24 novembre 2021.
@@ -173,13 +175,14 @@ a) Les dispositions du titre Ier mentionnées dans la colonne de gauche du table
 | Article L. 716-13 | Loi n° 2007-1544 du 29 octobre 2007 |
 | Articles L. 717-1 à L. 717-7 | Ordonnance n° 2019-1169 du 13 novembre 2019 |
 
-Les règles applicables en métropole en vertu du règlement (UE) 2017/1001 du 14 juin 2017 sont applicables dans les îles Wallis et Futuna à l'exception du paragraphe 4 de l'article 9 et de l'article15 de ce règlement.\
+Les règles applicables en métropole en vertu du règlement (UE) 2017/1001 du 14 juin 2017 sont applicables dans les îles Wallis et Futuna à l'exception du paragraphe 4 de l'article 9 et de l'article15 de ce règlement.
+
 Pour leur application dans les îles Wallis et Futuna, les articles L. 713-4 et L. 717-1 sont ainsi rédigés :
 
-Art. L. 713-4.-Le droit conféré par la marque ne permet pas à son titulaire d'interdire l'usage de celle-ci pour des produits qui ont été mis dans le commerce dans l'Union européenne, dans l'Espace économique européen ou dans les îles Wallis, sous cette marque par le titulaire ou avec son consentement.\
+"Art. L. 713-4.-Le droit conféré par la marque ne permet pas à son titulaire d'interdire l'usage de celle-ci pour des produits qui ont été mis dans le commerce dans l'Union européenne, dans l'Espace économique européen ou dans les îles Wallis, sous cette marque par le titulaire ou avec son consentement.\
 Toutefois, faculté reste alors ouverte au titulaire de la marque de s'opposer à tout nouvel acte de commercialisation s'il justifie de motifs légitimes, tenant notamment à la modification ou à l'altération, ultérieurement intervenue, de l'état des produits.
 
 Art. L. 717-1.-I.-Constitue une contrefaçon engageant la responsabilité civile de son auteur la violation des interdictions prévues aux articles 9, à l'exception de son quatrième paragraphe, 10 et 13 du règlement mentionné au I.\
 II.-Une marque de l'Union européenne ne permet pas à son titulaire d'interdire l'usage de celle-ci pour des produits qui ont été mis sur le marché dans l'Espace économique européen ou dans les îles Wallis et Futuna, sous cette marque par le titulaire ou avec son consentement, sauf lorsque des motifs légitimes justifient que le titulaire s'oppose à la commercialisation ultérieure des produits, notamment lorsque l'état des produits est modifié ou altéré après leur mise dans le commerce.\
 III.-Constitue une contrefaçon engageant la responsabilité civile de son auteur la violation des interdictions prévues au I et II.\
-b) Les dispositions du titre II.
+b) Les dispositions du titre II."

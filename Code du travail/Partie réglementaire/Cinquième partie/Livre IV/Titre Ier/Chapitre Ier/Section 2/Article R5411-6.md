@@ -4,7 +4,7 @@ Les changements affectant la situation au regard de l'inscription ou du classeme
 
 1° L'exercice de toute activité professionnelle, même occasionnelle ou réduite et quelle que soit sa durée ;
 
-2° Toute période d'indisponibilité due à une maladie, une maternité, à un accident de travail, une incorporation dans le cadre du service national ou une incarcération ;
+2° Toute période d'indisponibilité due à une maladie, une maternité, une paternité, une adoption, à un accident de travail, une incorporation dans le cadre du service national ou une incarcération ;
 
 3° La participation à une action de formation, rémunérée ou non ;
 

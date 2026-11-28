@@ -10,9 +10,4 @@ Est réputée immédiatement disponible pour occuper un emploi, au sens de l'art
 
 4° Est en congé de maladie ou en incapacité temporaire de travail, pour une durée n'excédant pas quinze jours ;
 
-5° Est incarcérée pour une durée n'excédant pas quinze jours ;
-
-6° Bénéficie d'un congé de paternité.
-
-NOTA:
-Conformément au I de l'article 6 du décret n° 2024-1242 du 30 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025, sous réserve des dispositions des II à V dudit article.
+5° Est incarcérée pour une durée n'excédant pas quinze jours.

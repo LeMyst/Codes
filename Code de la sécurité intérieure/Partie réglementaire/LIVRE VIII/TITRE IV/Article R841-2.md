@@ -50,4 +50,6 @@ Relèvent des dispositions de l'article L. 841-2 du présent code les traitement
 
 24° Décret autorisant la mise en œuvre par la direction générale de la sécurité extérieure d'un traitement automatisé de données à caractère personnel dénommé "PERS-CM" ;
 
-25° Décret portant création d'un traitement automatisé de données à caractère personnel dénommé "Automatisation de la consultation centralisée de renseignements et de données du ministère de la défense" (ACCReD MINDEF).
+25° Décret portant création d'un traitement automatisé de données à caractère personnel dénommé "Automatisation de la consultation centralisée de renseignements et de données du ministère de la défense" (ACCReD MINDEF) ;
+
+26° Décret du 26 novembre 2026 portant autorisation de traitements de données à caractère personnel relatifs au renseignement sur la criminalité organisée.

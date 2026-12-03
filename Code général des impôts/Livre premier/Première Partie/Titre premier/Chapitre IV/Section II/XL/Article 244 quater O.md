@@ -40,7 +40,7 @@ III. – Les entreprises pouvant bénéficier du crédit d'impôt sont :
 
 2° Les entreprises industrielles des secteurs de l'horlogerie, de la bijouterie, de la joaillerie, de l'orfèvrerie, de la lunetterie, des arts de la table, du jouet, de la facture instrumentale et de l'ameublement ; les nomenclatures des activités et des produits concernés sont définies par arrêté du ministre chargé de l'industrie ;
 
-3° Les entreprises portant le label " Entreprise du patrimoine vivant " au sens de l'article 23 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises.
+3° Les entreprises portant le label "Entreprise du patrimoine vivant" au sens de l'article 23 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises.
 
 IV. – Quelle que soit la date de clôture des exercices et quelle que soit leur durée, le crédit d'impôt est calculé par année civile.
 
@@ -50,7 +50,7 @@ VI. – Les mêmes dépenses ne peuvent entrer à la fois dans la base de calcul
 
 VI bis. – Le bénéfice du crédit d'impôt est subordonné au respect du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
-Pour l'application du premier alinéa, les sociétés de personnes et les groupements mentionnés aux articles 8,238 bis L, 239 quater, 239 quater A, 239 quater B et 239 quater C qui ne sont pas soumis à l'impôt sur les sociétés doivent également respecter le règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 précité. Le crédit d'impôt peut être utilisé par les associés de ces sociétés ou les membres de ces groupements proportionnellement à leurs droits dans ces sociétés ou groupements s'ils satisfont aux conditions d'application de ce même règlement et sous réserve qu'il s'agisse de redevables soumis à l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
+Pour l'application du premier alinéa, les sociétés de personnes et les groupements mentionnés aux articles 8, 238 bis L, 239 quater, 239 quater A, 239 quater B et 239 quater C qui ne sont pas soumis à l'impôt sur les sociétés doivent également respecter le règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 précité. Le crédit d'impôt peut être utilisé par les associés de ces sociétés ou les membres de ces groupements proportionnellement à leurs droits dans ces sociétés ou groupements s'ils satisfont aux conditions d'application de ce même règlement et sous réserve qu'il s'agisse de redevables soumis à l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
 
 VII. – (Abrogé).
 

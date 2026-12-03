@@ -15,4 +15,4 @@ II. – Les sociétés de capital-risque joignent à leur déclaration de résul
 III. – Un décret en Conseil d'Etat fixe les modalités d'application des obligations déclaratives mentionnées aux I et II.
 
 NOTA:
-Modification effectuée en conséquence de l'article 145-IV-1° de la loi n° 2015-990 du 6 août 2015
+Modification effectuée en conséquence de l'article 145-IV-1° de la loi n° 2015-990 du 6 août 2015.

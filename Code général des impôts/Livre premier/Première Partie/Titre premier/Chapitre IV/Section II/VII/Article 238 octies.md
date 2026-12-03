@@ -24,4 +24,4 @@ III. - (Périmé).
 
 (4) Annexe II, art. 168.
 
-(5) Annexe II, art. 166,167 et 169.
+(5) Annexe II, art. 166, 167 et 169.

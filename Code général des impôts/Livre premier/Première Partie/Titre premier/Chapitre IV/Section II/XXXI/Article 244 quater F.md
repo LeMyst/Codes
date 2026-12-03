@@ -16,7 +16,7 @@ d) Des dépenses visant à indemniser les salariés de l'entreprise qui ont dû 
 
 II. – Les subventions publiques reçues par les entreprises à raison des dépenses ouvrant droit au crédit d'impôt sont déduites des bases de calcul de ce crédit.
 
-III. – Le crédit d'impôt est plafonné pour chaque entreprise y compris les sociétés de personnes, à 500 000 €. Ce plafond s'apprécie en prenant en compte la fraction du crédit d'impôt correspondant aux parts des associés de sociétés de personnes mentionnées aux articles 8,238 bis L, 239 ter et 239 quater A, et aux droits des membres de groupements mentionnés aux articles 238 ter, 239 quater, 239 quater B, 239 quater C et 239 quinquies.
+III. – Le crédit d'impôt est plafonné pour chaque entreprise y compris les sociétés de personnes, à 500 000 €. Ce plafond s'apprécie en prenant en compte la fraction du crédit d'impôt correspondant aux parts des associés de sociétés de personnes mentionnées aux articles 8, 238 bis L, 239 ter et 239 quater A, et aux droits des membres de groupements mentionnés aux articles 238 ter, 239 quater, 239 quater B, 239 quater C et 239 quinquies.
 
 Lorsque ces sociétés ou groupements ne sont pas soumis à l'impôt sur les sociétés, le crédit d'impôt peut être utilisé par les associés proportionnellement à leurs droits dans ces sociétés ou ces groupements, à condition qu'il s'agisse de redevables de l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
 

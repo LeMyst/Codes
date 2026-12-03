@@ -8,7 +8,7 @@ Pour être éligibles au crédit d'impôt, les rémunérations versées aux sala
 
 III. – Le taux du crédit d'impôt est fixé à 9 %.
 
-IV. – Le crédit d'impôt calculé par les sociétés de personnes mentionnées aux articles 8,238 bis L, 239 ter et 239 quater A ou les groupements mentionnés aux articles 238 ter, 239 quater, 239 quater B, 239 quater C, 239 quater D et 239 quinquies qui ne sont pas soumis à l'impôt sur les sociétés peut être utilisé par leurs associés proportionnellement à leurs droits dans ces sociétés ou groupements, à condition qu'il s'agisse de redevables de l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
+IV. – Le crédit d'impôt calculé par les sociétés de personnes mentionnées aux articles 8, 238 bis L, 239 ter et 239 quater A ou les groupements mentionnés aux articles 238 ter, 239 quater, 239 quater B, 239 quater C, 239 quater D et 239 quinquies qui ne sont pas soumis à l'impôt sur les sociétés peut être utilisé par leurs associés proportionnellement à leurs droits dans ces sociétés ou groupements, à condition qu'il s'agisse de redevables de l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
 
 V. – Les organismes chargés du recouvrement des cotisations de sécurité sociale dues pour l'emploi des personnes mentionnées au I sont habilités à recevoir, dans le cadre des déclarations auxquelles sont tenues les entreprises auprès d'eux, et à vérifier, dans le cadre des contrôles qu'ils effectuent, les données relatives aux rémunérations donnant lieu au crédit d'impôt. Ces éléments relatifs au calcul du crédit d'impôt sont transmis à l'administration fiscale.
 

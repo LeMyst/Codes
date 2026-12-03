@@ -24,7 +24,7 @@ I. - Le conseil d'administration délibère sur :
 
 11° La conclusion d'emprunts, dont le terme ne peut être supérieur à douze mois, à partir d'un seuil défini par le règlement du conseil ;
 
-12° Les marchés et autres contrats comportant, de la part de l'établissement, un engagement financier dont la valeur excède un seuil défini par le règlement du conseil ou pris au titre du 4° et du 14° de l'article L. 6123-5 ;
+12° Les marchés et autres contrats qui comportent, de la part de l'établissement, un engagement financier supérieur à un seuil défini par le règlement intérieur du conseil, à l'exception du marché mentionné à l'article L. 6111-6, ainsi que ceux qui sont passés au titre du 14° de l'article L. 6123-5 ;
 
 13° L'acquisition ou l'aliénation des biens immobiliers ;
 
@@ -42,7 +42,9 @@ I. - Le conseil d'administration délibère sur :
 
 20° Le règlement du conseil d'administration, les règlements intérieurs de la commission en charge de la certification professionnelle prévue à l'article L. 6113-6 et de la commission mentionnée à l'article L. 6123-7-1, et la charte déontologique applicable aux membres du conseil d'administration, des commissions mentionnées aux articles L. 6113-6 et L. 6123-7-1 et des commissions spécialisées mentionnées au 21° du présent I, ainsi qu'au personnel de l'établissement ;
 
-21° La création de commissions spécialisées au sein de l'établissement et leurs règlements intérieurs.
+21° La création de commissions spécialisées au sein de l'établissement et leurs règlements intérieurs ;
+
+22° Les orientations stratégiques du service de conseil en évolution professionnelle mentionné au 4° de l'article L. 6123-5, fondées sur les recommandations formulées par la commission mentionnée à l'article L. 6123-7-1.
 
 II. - Le conseil d'administration est tenu informé :
 
@@ -63,3 +65,7 @@ II. - Le conseil d'administration est tenu informé :
 8° Des baux et locations d'immeubles ;
 
 9° De l'état d'avancement du schéma pluriannuel de stratégie immobilière, du schéma directeur des systèmes d'information et du plan d'actions achats ;
+
+10° Des décisions d'attribution du marché mentionné à l'article L. 6111-6 ;
+
+11° Du bilan de la mise en œuvre du conseil en évolution professionnelle mentionné au 4° de l'article L. 6123-5.

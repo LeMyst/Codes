@@ -14,7 +14,7 @@ Le directeur général :
 
 6° Préside les instances de dialogue social de l'établissement ;
 
-7° Négocie et conclut les conventions et marchés se rapportant aux missions de l'établissement dans les limites fixées, le cas échéant, par le conseil d'administration ;
+7° Négocie et conclut les conventions et marchés se rapportant aux missions de l'établissement dans les limites fixées, le cas échéant, par le conseil d'administration. Dans le respect des orientations stratégiques arrêtées par le conseil d'administration en application du 22° du I de l'article R. 6123-8, il conduit la procédure de passation du marché public mentionné à l'article L. 6111-6 et conclut ce marché ;
 
 8° Représente l'établissement en justice et dans les actes de la vie civile dans les conditions prévues le cas échéant par le conseil d'administration ;
 
@@ -24,6 +24,12 @@ Le directeur général :
 
 11° (Abrogé) ;
 
-12° Rend compte de sa gestion au conseil d'administration et au ministre chargé de la formation professionnelle. Il rend également compte de sa gestion devant le Parlement en application de l'article L. 6123-8.
+12° Rend compte de sa gestion au conseil d'administration et au ministre chargé de la formation professionnelle. Il rend également compte de sa gestion devant le Parlement en application de l'article L. 6123-8 ;
+
+13° Informe la commission chargée du conseil en évolution professionnelle prévue à l'article L. 6123-7-1 des conditions de mise en œuvre, du suivi et de l'évaluation du conseil en évolution professionnelle délivré par les opérateurs sélectionnés par France compétences mentionnés à l'article L. 6111-6.
 
 Il peut déléguer sa signature aux personnels placés sous son autorité.
+
+Lorsqu'il se trouve dans une situation de conflit d'intérêts au titre d'une attribution mentionnée au présent article, le directeur général en informe sans délai le président du conseil d'administration.
+
+Le directeur général est alors suppléé par un directeur général adjoint ou, à défaut, par un agent exerçant des fonctions de direction au sein de l'établissement.

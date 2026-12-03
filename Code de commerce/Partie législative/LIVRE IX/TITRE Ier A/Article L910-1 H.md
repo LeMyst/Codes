@@ -4,5 +4,4 @@ Sauf disposition législative contraire, les administrations de l'Etat et les é
 
 Les observatoires recueillent les données nécessaires à l'exercice de leurs missions auprès de l'établissement mentionné à l'article L. 621-1 du code rural et de la pêche maritime et du service statistique public.
 
-NOTA:
-Conformément à l'article 23 IV de la loi n° 2012-1270 du 20 novembre 2012, le présent article entre en vigueur à la date de publication du décret prévu à l'article L. 910-1 J du code de commerce (Décret n° 2013-608 du 9 juillet 2013).
+L'observatoire peut saisir les agents de la concurrence, de la consommation et de la répression des fraudes aux fins de vérification des informations qui lui sont transmises. Ces agents peuvent faire usage dans ce cadre des pouvoirs mentionnés au titre V du livre IV du présent code.

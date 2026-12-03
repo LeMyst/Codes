@@ -20,13 +20,10 @@ III.-Lorsque au moins une des parties à la concentration exerce tout ou partie 
 
 -le chiffre d'affaires total mondial hors taxes de l'ensemble des entreprises ou groupes de personnes physiques ou morales parties à la concentration est supérieur à 75 millions d'euros ;
 
--le chiffre d'affaires total hors taxes réalisé individuellement dans au moins un des départements ou collectivités territoriales concernés par deux au moins des entreprises ou groupes de personnes physiques ou morales concernés est supérieur à 15 millions d'euros, ou à 5 millions d'euros dans le secteur du commerce de détail sans qu'il soit nécessaire que ce seuil soit atteint par l'ensemble des entreprises concernées dans le même département ou la même collectivité territoriale ;
+-le chiffre d'affaires total hors taxes réalisé individuellement dans au moins un des départements ou collectivités territoriales concernés par deux au moins des entreprises ou groupes de personnes physiques ou morales concernés est supérieur à 15 millions d'euros, ou à 3 millions d'euros dans le secteur du commerce de détail sans qu'il soit nécessaire que ce seuil soit atteint par l'ensemble des entreprises concernées dans le même département ou la même collectivité territoriale ;
 
 -l'opération n'entre pas dans le champ d'application du règlement (CE) n° 139/2004 du Conseil, du 20 janvier 2004, précité.
 
 IV.-Une opération de concentration visée aux I, II ou III entrant dans le champ du règlement (CE) n° 139/2004 du Conseil, du 20 janvier 2004, précité qui a fait l'objet d'un renvoi total ou partiel à l'Autorité de la concurrence est soumise, dans la limite de ce renvoi, aux dispositions du présent titre.
 
 V.-Les chiffres d'affaires visés aux I, II et III sont calculés selon les modalités définies par l'article 5 du règlement (CE) n° 139/2004 du Conseil, du 20 janvier 2004, précité.
-
-NOTA:
-Conformément au II de l'article 24 de la loi n° 2026-403 du 26 mai 2026, ces dispositions, dans leur rédaction résultant du I du même article, entrent en vigueur le premier jour du quatrième mois suivant celui de la publication de ladite loi et s'appliquent aux opérations de concentration notifiées à l'Autorité de la concurrence à compter de ce même jour.

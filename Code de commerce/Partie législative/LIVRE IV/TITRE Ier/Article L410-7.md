@@ -1,0 +1,9 @@
+# Article L410-7
+
+I. - A titre expérimental, pour une durée de cinq ans et six mois à compter de la promulgation de la loi n° 2026-1097 du 27 novembre 2026 visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer, dans les collectivités relevant de l'article 73 de la Constitution et dans les collectivités d'outre-mer de Saint-Barthélemy, de Saint-Martin, de Saint-Pierre-et-Miquelon et de Wallis-et-Futuna, les services de coopération commerciale propres à favoriser la commercialisation des produits ou des services du fournisseur qui ne font pas l'objet de contreparties commerciales ou financières à l'égard du distributeur ainsi que les avantages de toute nature autres que les remises, les bonifications et les ristournes consentis par tout fournisseur aux distributeurs ne peuvent excéder, par année civile, un taux du chiffre d'affaires hors taxes de ces produits, déterminé par arrêté conjoint pris par les ministres chargés de la consommation et des outre-mer, qui ne peut excéder 10 % du chiffre d'affaires hors taxes par ligne de produits.
+
+II. - Les remises, les bonifications, les ristournes et les avantages publicitaires, commerciaux et financiers assimilés de toute nature obtenus au titre des marges arrière par un distributeur auprès du fournisseur et faisant l'objet de la convention écrite définie à l'article L. 441-3 du présent code doivent être mentionnés sur les factures d'achat, lorsqu'ils sont de principe acquis et de montants chiffrables, même si leur versement est différé.
+
+III. - Les infractions au présent article sont passibles d'une amende administrative dont le montant ne peut excéder 75 000 euros pour une personne physique et 375 000 euros pour une personne morale. Ces infractions sont constatées et poursuivies dans les conditions prévues au titre V du présent livre.
+
+Les modalités d'application du présent article sont précisées par décret.

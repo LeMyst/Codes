@@ -24,7 +24,7 @@ A défaut de désignation d'une entité redevable dans les conditions prévues a
 
 Les entités d'investissement et les entités d'investissement d'assurance mentionnées à l'article 223 WT ainsi que les véhicules de titrisation sont exonérés de l'impôt national complémentaire si aucune entité constitutive du groupe autre qu'une entité d'investissement, qu'une entité d'investissement d'assurance ou qu'un véhicule de titrisation n'est située en France.
 
-V. - Lorsqu'un impôt complémentaire additionnel est appliqué conformément à la sous-section 3 de la section IV à des entités constitutives mentionnées au I du présent article, cet impôt est dû par chaque entité constitutive pour la part qui lui revient conformément aux règles d'affectation prévues au IV du présent article . Cet impôt est considéré comme un impôt national complémentaire pour l'application de l'article 223 WH bis et du premier alinéa de l'article 223 WB bis.
+V. - Lorsqu'un impôt complémentaire additionnel est appliqué conformément à la sous-section 3 de la section IV à des entités constitutives mentionnées au I du présent article, cet impôt est dû par chaque entité constitutive pour la part qui lui revient conformément aux règles d'affectation prévues au IV du présent article. Cet impôt est considéré comme un impôt national complémentaire pour l'application de l'article 223 WH bis et du premier alinéa de l'article 223 WB bis.
 
 VI. - Les coentreprises et leurs filiales au sens de l'article 223 WO sont redevables de l'impôt national complémentaire comme s'il s'agissait d'entités constitutives d'un groupe d'entreprises multinationales ou d'un groupe national distinct. L'impôt national complémentaire est déterminé dans les conditions prévues à l'article 223 WO ter.
 

@@ -1,0 +1,7 @@
+# Article L114-3
+
+Lors de la journée de mobilisation, les Français reçoivent une formation qui comporte une sensibilisation aux activités militaires et présente l'organisation et les principes généraux de la défense nationale, les enjeux liés aux menaces hybrides, à la manipulation de l'information et aux ingérences étrangères, les possibilités d'engagement comme militaire d'active ou de réserve dans les forces armées et les formations rattachées, les formes de volontariat, dont l'engagement en tant qu'appelé du service national, ainsi que les périodes militaires d'initiation ou de perfectionnement à la défense nationale. Ils sont sensibilisés aux droits et devoirs liés à la citoyenneté, aux enjeux du renforcement de la cohésion nationale et de la mixité sociale ainsi qu'aux activités mémorielles.
+
+A cette occasion, ils remplissent un questionnaire destiné à apprécier leur disponibilité, leur motivation et leurs aptitudes pour servir au sein des forces armées et des formations rattachées, en particulier en tant qu'appelé du service national au sens de l'article L. 4132-11-1 du code de la défense. Par dérogation au I de l'article 6 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés et sous réserve de leur accord, ils communiquent également des informations relatives à leur engagement associatif et à leur état de santé.
+
+Lors de la journée de mobilisation sont également organisés des tests d'évaluation des apprentissages fondamentaux de la langue française.

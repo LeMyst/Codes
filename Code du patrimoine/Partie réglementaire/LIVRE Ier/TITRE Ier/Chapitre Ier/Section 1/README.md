@@ -1,0 +1,16 @@
+# Section 1 : Délivrance des certificats d'exportation des biens culturels
+
+- [Article R111-4](Article%20R111-4.md)
+- [Article R111-5](Article%20R111-5.md)
+- [Article R111-6](Article%20R111-6.md)
+- [Article R111-7](Article%20R111-7.md)
+- [Article R111-8](Article%20R111-8.md)
+- [Article R111-9](Article%20R111-9.md)
+- [Article R111-10](Article%20R111-10.md)
+- [Article R111-11](Article%20R111-11.md)
+- [Article R111-12](Article%20R111-12.md)
+- [Article R111-12-1](Article%20R111-12-1.md)
+- [Article R111-12-2](Article%20R111-12-2.md)
+- [Article R111-12-3](Article%20R111-12-3.md)
+- [Article R111-12-4](Article%20R111-12-4.md)
+- [Article R111-12-5](Article%20R111-12-5.md)

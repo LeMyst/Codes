@@ -1,0 +1,15 @@
+# Sous-section 1 : Dispositions générales
+
+- [Paragraphe 1 : Organisation des services d'archives](Paragraphe%201/README.md)
+- [Paragraphe 2 : Collecte et conservation des archives publiques](Paragraphe%202/README.md)
+- [Paragraphe 3 : Dépôt d'archives publiques courantes et intermédiaires auprès de personnes agréées](Paragraphe%203/README.md)
+- [Paragraphe 4 : Sanction administrative prévue à l'article L. 214-10](Paragraphe%204/README.md)
+- [Article R212-1](Article%20R212-1.md)
+- [Article R212-2](Article%20R212-2.md)
+- [Article R212-3](Article%20R212-3.md)
+- [Article R212-4](Article%20R212-4.md)
+- [Article R212-4-1](Article%20R212-4-1.md)
+- [Article R212-5](Article%20R212-5.md)
+- [Article R212-6](Article%20R212-6.md)
+- [Article R212-7](Article%20R212-7.md)
+- [Article R212-7-1](Article%20R212-7-1.md)

@@ -1,0 +1,5 @@
+# Article Annexe à l'article A132-9-6
+
+| ANNÉE | NOMBRE<br>de demandes par les bénéficiaires potentiels qui ont permis à l'assureur de connaître le décès<br>(article L. 132-9-2) | MONTANT<br>global et nombre de contrats dont l'assuré a été identifié comme décédé<br>(article L. 132-9-2) | MONTANT<br>des capitaux réglés/ nombre de contrats réglés<br>(article L. 132-9-2) | NOMBRE<br>d'assurés identifiés comme décédés et nombre de contrats ayant un assuré identifié comme décédé<br>à la suite des consultations au titre de l'article L. 132-9-3 | MONTANT<br>des capitaux à régler dans l'année/ nombre de contrats à régler<br>à la suite des consultations au titre de l'article L. 132-9-3 | MONTANT DES CAPITAUX<br>réglés/ nombre contrats réglés<br>à la suite des consultations au titre de l'article L. 132-9-3 |
+| -- | -- | -- | -- | -- | -- | -- |
+| N | Nombre de demandes | Montant en euros et nombre de contrats | Montant en euros et nombre de contrats | Nombre de décès confirmés d'assurés et nombre de contrats | Montant en euros et nombre de contrats | Montant en euros et nombre de contrats |

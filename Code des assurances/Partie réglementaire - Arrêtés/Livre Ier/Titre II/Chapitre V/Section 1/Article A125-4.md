@@ -1,0 +1,8 @@
+# Article A125-4
+
+Le montant de la rétribution allouée aux personnes habilitées à présenter des opérations d'assurance ne peut, en ce qui concerne la garantie contre les risques de catastrophes naturelles, excéder 5 % du montant de la prime ou cotisation, nette de tous accessoires et taxes afférents à cette garantie.
+
+Toutefois, cette rétribution n'exclut pas l'attribution d'une commission de gestion, calculée en fonction des travaux effectivement réalisés pour l'instruction ou le règlement de chaque dossier de sinistre.
+
+NOTA:
+Conformément à l’article 2 de l’arrêté du 3 juillet 2024 (NOR : ECOT2417012A), ces dispositions entrent en vigueur le 1er janvier 2025. Elles sont applicables aux primes et cotisations additionnelles dues au titre des contrats prenant effet ou renouvelés à compter du 1er janvier 2025.

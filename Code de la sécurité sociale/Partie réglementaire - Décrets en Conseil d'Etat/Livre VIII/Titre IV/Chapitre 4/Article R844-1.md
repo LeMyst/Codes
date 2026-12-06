@@ -6,7 +6,7 @@ I.- Ont le caractère de revenus professionnels ou en tiennent lieu en applicati
 
 2° Les revenus tirés de stages de formation professionnelle ;
 
-3° La rémunération perçue dans le cadre d'un volontariat dans les armées mentionné à l' article L. 4132-11 du code de la défense ;
+3° La rémunération perçue dans le cadre d'un volontariat dans les armées mentionné à l'article L. 4132-11 du code de la défense ;
 
 4° L'aide légale ou conventionnelle aux salariés en chômage partiel ;
 
@@ -16,11 +16,11 @@ I.- Ont le caractère de revenus professionnels ou en tiennent lieu en applicati
 
 7° La rémunération garantie perçue par les travailleurs handicapés admis dans un établissement ou un service d'aide par le travail ;
 
-8° La rémunération perçue dans le cadre d'une action ayant pour objet l'adaptation à la vie active, prévue à l' article R. 345-3 du code de l'action sociale et des familles ;
+8° La rémunération perçue dans le cadre d'une action ayant pour objet l'adaptation à la vie active, prévue à l'article R. 345-3 du code de l'action sociale et des familles ;
 
 9° (Abrogé)
 
-10° Les sommes perçues au titre de leur participation à un travail destiné à leur insertion sociale par les personnes accueillies dans les organismes d'accueil communautaire et d'activités solidaires mentionnés à l' article L. 265-1 du code de l'action sociale et des familles .
+10° Les sommes perçues au titre de leur participation à un travail destiné à leur insertion sociale par les personnes accueillies dans les organismes d'accueil communautaire et d'activités solidaires mentionnés à l'article L. 265-1 du code de l'action sociale et des familles.
 
 II.-Les revenus professionnels mentionnés au I, à l'exception des revenus tirés d'une activité non salariée mentionnés au 1° du I et définis aux articles R. 845-1 et R. 845-2, sont pris en compte pour un montant égal à la différence entre :
 

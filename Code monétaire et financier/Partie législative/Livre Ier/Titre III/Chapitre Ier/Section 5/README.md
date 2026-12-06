@@ -1,0 +1,15 @@
+# Section 5 : Présentation et paiement
+
+- [Article L131-31](Article%20L131-31.md)
+- [Article L131-32](Article%20L131-32.md)
+- [Article L131-33](Article%20L131-33.md)
+- [Article L131-34](Article%20L131-34.md)
+- [Article L131-35](Article%20L131-35.md)
+- [Article L131-36](Article%20L131-36.md)
+- [Article L131-37](Article%20L131-37.md)
+- [Article L131-38](Article%20L131-38.md)
+- [Article L131-39](Article%20L131-39.md)
+- [Article L131-40](Article%20L131-40.md)
+- [Article L131-41](Article%20L131-41.md)
+- [Article L131-42](Article%20L131-42.md)
+- [Article L131-43](Article%20L131-43.md)

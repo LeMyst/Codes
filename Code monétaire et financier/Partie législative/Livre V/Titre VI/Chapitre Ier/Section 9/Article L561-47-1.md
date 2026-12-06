@@ -1,0 +1,5 @@
+# Article L561-47-1
+
+Les personnes mentionnées à l'article L. 561-2 et, dans la mesure où cela s'inscrit dans l'exercice normal de leurs contrôles, les autorités mentionnées au I de l'article L. 561-36, signalent au greffier du tribunal de commerce toute divergence qu'elles constatent entre les informations relatives aux bénéficiaires effectifs mentionnées à l'article L. 561-46 et les informations sur les bénéficiaires effectifs dont elles disposent, y compris l'absence d'enregistrement de ces informations.
+
+Dans ces cas, le greffier met en demeure la société ou l'entité immatriculée de régulariser son dossier par l'intermédiaire de l'organisme unique mentionné à l'article L. 123-33 du code de commerce. Si la société ou l'entité n'a pas déféré à cette mise en demeure dans un délai de trois mois à compter de sa réception, le greffier procède à la radiation d'office de l'intéressée du registre du commerce et des sociétés. Toute radiation d'office effectuée en application du présent article est portée à la connaissance du teneur du registre national des entreprises et du ministère public

@@ -1,0 +1,11 @@
+# Article L612-31
+
+L'Autorité de contrôle prudentiel et de résolution peut mettre en demeure toute personne soumise à son contrôle de prendre, dans un délai déterminé, toutes mesures destinées à sa mise en conformité avec les obligations au respect desquelles l'Autorité de contrôle prudentiel et de résolution a pour mission de veiller. Elle peut également lui enjoindre, d'une part, de mettre fin à tout manquement à l'une de ces obligations dans un délai qu'elle fixe et, d'autre part, de s'abstenir de le réitérer.
+
+Sans préjudice des sanctions éventuellement applicables, elle peut assortir la mise en demeure prononcée d'une astreinte.
+
+Lorsque la mise en demeure porte sur le respect d'une disposition du règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013 concernant les exigences prudentielles applicables aux établissements de crédit et aux entreprises d'investissement et modifiant le règlement (UE) n° 648/2012, d'une disposition du titre Ier ou du titre III du livre V du présent code ou des dispositions réglementaires prises pour leur application et que leur responsabilité directe et personnelle est établie, cette mise en demeure sous astreinte peut également être prononcée à l'encontre des personnes qui assurent la direction effective de l'activité de l'entreprise au sens des articles L. 511-13 ou L. 532-2, des membres du conseil d'administration, du conseil de surveillance et du directoire ou de tout autre organe exerçant des fonctions équivalentes, des membres du personnel dont les activités professionnelles ont une incidence significative sur le profil de risque de l'établissement et des titulaires de postes clés des entreprises d'investissement de classe 1 bis ainsi que des personnes mentionnées aux 1°, 4°, 9°, 10° et 13° du A du I de l'article L. 612-2.
+
+Le collège de supervision de l'Autorité de contrôle prudentiel et de résolution fixe le montant et la date d'effet de l'astreinte.
+
+Un décret en Conseil d'Etat fixe les conditions d'application du présent article, notamment le montant journalier maximal et les modalités de liquidation de l'astreinte en cas d'inexécution totale ou partielle ou de retard d'exécution de la mise en demeure.

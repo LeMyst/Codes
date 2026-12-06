@@ -1,0 +1,15 @@
+# Sous-paragraphe 3 : Règles particulières relatives aux fonds de placement immobilier
+
+- [Article L214-71](Article%20L214-71.md)
+- [Article L214-72](Article%20L214-72.md)
+- [Article L214-73](Article%20L214-73.md)
+- [Article L214-74](Article%20L214-74.md)
+- [Article L214-75](Article%20L214-75.md)
+- [Article L214-76](Article%20L214-76.md)
+- [Article L214-77](Article%20L214-77.md)
+- [Article L214-78](Article%20L214-78.md)
+- [Article L214-79](Article%20L214-79.md)
+- [Article L214-80](Article%20L214-80.md)
+- [Article L214-81](Article%20L214-81.md)
+- [Article L214-83](Article%20L214-83.md)
+- [Article L214-84](Article%20L214-84.md)

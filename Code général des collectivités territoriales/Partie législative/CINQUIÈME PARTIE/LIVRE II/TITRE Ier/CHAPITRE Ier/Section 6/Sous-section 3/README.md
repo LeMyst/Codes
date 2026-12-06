@@ -1,0 +1,17 @@
+# Sous-section 3 : Démocratisation et transparence.
+
+- [Article L5211-36](Article%20L5211-36.md)
+- [Article L5211-36-1](Article%20L5211-36-1.md)
+- [Article L5211-36-2](Article%20L5211-36-2.md)
+- [Article L5211-36-3](Article%20L5211-36-3.md)
+- [Article L5211-36-4](Article%20L5211-36-4.md)
+- [Article L5211-36-5](Article%20L5211-36-5.md)
+- [Article L5211-36-6](Article%20L5211-36-6.md)
+- [Article L5211-36-7](Article%20L5211-36-7.md)
+- [Article L5211-36-8](Article%20L5211-36-8.md)
+- [Article L5211-37](Article%20L5211-37.md)
+- [Article L5211-39](Article%20L5211-39.md)
+- [Article L5211-39-1](Article%20L5211-39-1.md)
+- [Article L5211-39-2](Article%20L5211-39-2.md)
+- [Article L5211-40-1](Article%20L5211-40-1.md)
+- [Article L5211-40-2](Article%20L5211-40-2.md)

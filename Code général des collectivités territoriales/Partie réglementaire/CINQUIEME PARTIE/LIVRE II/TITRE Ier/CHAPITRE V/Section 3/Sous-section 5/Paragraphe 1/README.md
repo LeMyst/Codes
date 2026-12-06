@@ -1,0 +1,17 @@
+# Paragraphe 1 : Dispositions générales (R).
+
+- [Article R5215-3](Article%20R5215-3.md)
+- [Article R5215-4](Article%20R5215-4.md)
+- [Article R5215-5](Article%20R5215-5.md)
+- [Article R5215-6](Article%20R5215-6.md)
+- [Article R5215-7](Article%20R5215-7.md)
+- [Article R5215-8](Article%20R5215-8.md)
+- [Article R5215-9](Article%20R5215-9.md)
+- [Article R5215-10](Article%20R5215-10.md)
+- [Article R5215-11](Article%20R5215-11.md)
+- [Article R5215-12](Article%20R5215-12.md)
+- [Article R5215-13](Article%20R5215-13.md)
+- [Article R5215-14](Article%20R5215-14.md)
+- [Article R5215-15](Article%20R5215-15.md)
+- [Article R5215-16](Article%20R5215-16.md)
+- [Article R5215-17](Article%20R5215-17.md)

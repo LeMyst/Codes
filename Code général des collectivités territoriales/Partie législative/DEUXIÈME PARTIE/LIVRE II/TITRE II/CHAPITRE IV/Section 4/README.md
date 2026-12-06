@@ -1,0 +1,15 @@
+# Section 4 : Halles, marchés et poids publics
+
+- [Article L2224-18](Article%20L2224-18.md)
+- [Article L2224-18-1](Article%20L2224-18-1.md)
+- [Article L2224-19](Article%20L2224-19.md)
+- [Article L2224-20](Article%20L2224-20.md)
+- [Article L2224-21](Article%20L2224-21.md)
+- [Article L2224-22](Article%20L2224-22.md)
+- [Article L2224-23](Article%20L2224-23.md)
+- [Article L2224-24](Article%20L2224-24.md)
+- [Article L2224-25](Article%20L2224-25.md)
+- [Article L2224-26](Article%20L2224-26.md)
+- [Article L2224-27](Article%20L2224-27.md)
+- [Article L2224-28](Article%20L2224-28.md)
+- [Article L2224-29](Article%20L2224-29.md)

@@ -1,0 +1,8 @@
+# Article L4422-19
+
+Le conseil exécutif est composé d'un président assisté de dix conseillers exécutifs.
+
+Pour l'application de l'ensemble des dispositions instituant les incompatibilités entre certains mandats électoraux ou fonctions électives, les fonctions de président du conseil exécutif de Corse sont assimilées à celles de président d'un conseil régional.
+
+NOTA:
+Les dispositions introduites par loi 2002-92 2002-01-22 art. 56 I entrent en vigueur lors du prochain renouvellement de l'Assemblée de Corse suivant la publication de la présente loi.

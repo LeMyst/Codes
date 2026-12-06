@@ -1,0 +1,10 @@
+# Article L2121-9
+
+Le maire peut réunir le conseil municipal chaque fois qu'il le juge utile.
+
+Il est tenu de le convoquer dans un délai maximal de trente jours quand la demande motivée lui en est faite par le représentant de l'Etat dans le département ou par le tiers au moins des membres du conseil municipal en exercice dans les communes de 1 000 habitants et plus et par la majorité des membres du conseil municipal dans les communes de moins de 1 000 habitants.
+
+En cas d'urgence, le représentant de l'Etat dans le département peut abréger ce délai.
+
+NOTA:
+Ces dispositions s'appliquent à compter du prochain renouvellement général des conseils municipaux suivant la publication de la loi n° 2015-991 du 7 août 2015.

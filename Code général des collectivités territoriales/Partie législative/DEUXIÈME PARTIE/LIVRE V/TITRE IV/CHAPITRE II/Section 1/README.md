@@ -1,0 +1,15 @@
+# Section 1 : Police
+
+- [Article L2542-1](Article%20L2542-1.md)
+- [Article L2542-2](Article%20L2542-2.md)
+- [Article L2542-3](Article%20L2542-3.md)
+- [Article L2542-4](Article%20L2542-4.md)
+- [Article L2542-5](Article%20L2542-5.md)
+- [Article L2542-6](Article%20L2542-6.md)
+- [Article L2542-7](Article%20L2542-7.md)
+- [Article L2542-8](Article%20L2542-8.md)
+- [Article L2542-9](Article%20L2542-9.md)
+- [Article L2542-10](Article%20L2542-10.md)
+- [Article L2542-11](Article%20L2542-11.md)
+- [Article L2542-12](Article%20L2542-12.md)
+- [Article L2542-13](Article%20L2542-13.md)

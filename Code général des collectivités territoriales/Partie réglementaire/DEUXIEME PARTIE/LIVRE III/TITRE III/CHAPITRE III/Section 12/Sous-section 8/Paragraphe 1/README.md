@@ -1,0 +1,15 @@
+# Paragraphe 1 : Organisation et fonctionnement
+
+- [Article R2333-120-20](Article%20R2333-120-20.md)
+- [Article R2333-120-20 bis](Article%20R2333-120-20%20bis.md)
+- [Article R2333-120-21](Article%20R2333-120-21.md)
+- [Article R2333-120-21 bis](Article%20R2333-120-21%20bis.md)
+- [Article R2333-120-22](Article%20R2333-120-22.md)
+- [Article R2333-120-23](Article%20R2333-120-23.md)
+- [Article R2333-120-24](Article%20R2333-120-24.md)
+- [Article R2333-120-25](Article%20R2333-120-25.md)
+- [Article R2333-120-26](Article%20R2333-120-26.md)
+- [Article R2333-120-27](Article%20R2333-120-27.md)
+- [Article R2333-120-28](Article%20R2333-120-28.md)
+- [Article R2333-120-28 bis](Article%20R2333-120-28%20bis.md)
+- [Article R2333-120-28 ter](Article%20R2333-120-28%20ter.md)

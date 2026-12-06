@@ -1,0 +1,16 @@
+# Article L7223-1
+
+L'assemblée de Martinique élit son président lors de la réunion de droit qui suit chaque renouvellement.
+
+Pour cette élection, elle est présidée par son doyen d'âge, le plus jeune membre faisant fonction de secrétaire. Cette élection ne donne lieu à aucun débat.
+
+L'assemblée de Martinique ne peut dans ce cas délibérer que si les deux tiers de ses membres sont présents. Si cette condition n'est pas remplie, la réunion se tient de plein droit trois jours plus tard. La réunion peut alors avoir lieu sans condition de quorum.
+
+Le président est élu à la majorité absolue des membres pour la durée du mandat des conseillers à l'assemblée de Martinique. Si cette élection n'est pas acquise après les deux premiers tours de scrutin, il est procédé à un troisième tour de scrutin et l'élection a lieu à la majorité relative des membres. En cas d'égalité des voix, l'élection est acquise au bénéfice de l'âge.
+
+NOTA:
+Conformément à l'article 21 de la loi n° 2011-884 du 27 juillet 2011 modifié par le III de l'article 10 de la loi n° 2015-29 du 16 janvier 2015, la présente loi entre en vigueur :
+
+1° En ce qui concerne les dispositions applicables à la Guyane, à compter de la première réunion de l'assemblée de Guyane suivant sa première élection en décembre 2015, concomitamment au renouvellement des conseils régionaux ;
+
+2° En ce qui concerne les dispositions applicables à la Martinique, à compter de la première réunion de l'assemblée de Martinique suivant sa première élection en décembre 2015, concomitamment au renouvellement des conseils régionaux.

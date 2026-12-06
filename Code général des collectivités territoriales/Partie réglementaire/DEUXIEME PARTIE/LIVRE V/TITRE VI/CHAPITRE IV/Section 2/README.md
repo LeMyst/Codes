@@ -1,0 +1,15 @@
+# Section 2 : Dispositions relatives à la dotation spéciale de construction et d'équipement des établissements scolaires
+
+- [Article D2564-6](Article%20D2564-6.md)
+- [Article D2564-7](Article%20D2564-7.md)
+- [Article D2564-8](Article%20D2564-8.md)
+- [Article D2564-9](Article%20D2564-9.md)
+- [Article D2564-10](Article%20D2564-10.md)
+- [Article D2564-11](Article%20D2564-11.md)
+- [Article D2564-12](Article%20D2564-12.md)
+- [Article D2564-13](Article%20D2564-13.md)
+- [Article D2564-14](Article%20D2564-14.md)
+- [Article D2564-15](Article%20D2564-15.md)
+- [Article D2564-16](Article%20D2564-16.md)
+- [Article D2564-17](Article%20D2564-17.md)
+- [Article D2564-18](Article%20D2564-18.md)

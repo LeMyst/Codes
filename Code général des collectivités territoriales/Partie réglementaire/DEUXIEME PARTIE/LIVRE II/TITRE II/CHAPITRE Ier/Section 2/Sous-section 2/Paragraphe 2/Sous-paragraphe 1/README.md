@@ -1,0 +1,10 @@
+# Sous-paragraphe 1 : Dispositions générales (R)
+
+- [Article R2221-35](Article%20R2221-35.md)
+- [Article R2221-35-1](Article%20R2221-35-1.md)
+- [Article R2221-36](Article%20R2221-36.md)
+- [Article R2221-37](Article%20R2221-37.md)
+- [Article R2221-38](Article%20R2221-38.md)
+- [Article R2221-39](Article%20R2221-39.md)
+- [Article R2221-40](Article%20R2221-40.md)
+- [Article R2221-42](Article%20R2221-42.md)

@@ -1,0 +1,3 @@
+# Article R1511-5
+
+Afin de favoriser la création ou l'extension d'activités économiques dans les zones d'aide à l'investissement des petites et moyennes entreprises et dans les zones d'aide à finalité régionale définies par le décret pris pour l'application du paragraphe XIII de l'article 87 de la loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006, les collectivités territoriales ou leurs groupements peuvent, seuls ou conjointement, accorder, sous réserve des dispositions du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aide compatibles avec le marché intérieur en application des articles 107 et 108 du traité, les aides mentionnées à l'article L. 1511-3.

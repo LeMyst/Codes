@@ -1,0 +1,8 @@
+# Article L2221-11
+
+Les produits des régies dotées de la seule autonomie financière, y compris les taxes ainsi que les charges, font l'objet d'un budget spécial annexé au budget de la commune voté par le conseil municipal.
+
+Toutefois, l'établissement d'un budget annexe, pour les services de distribution d'eau potable et d'assainissement gérés sous la forme d'une régie simple ou directe, est facultatif pour les communes de moins de 500 habitants, dès lors qu'elles produisent, en annexe au budget et au compte financier unique, un état sommaire présentant, article par article, les montants de recettes et de dépenses affectés à ces services.
+
+NOTA:
+Conformément à l'article 12 de l'ordonnance n° 2025-526 du 12 juin 2025, les dispositions de ladite ordonnance s'appliquent à compter de l'exercice budgétaire 2026.

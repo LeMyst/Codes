@@ -1,0 +1,3 @@
+# TITRE VII : DISPOSITIONS DIVERSES
+
+- [CHAPITRE UNIQUE : Modalités des transferts de compétences](CHAPITRE%20UNIQUE/README.md)

@@ -1,0 +1,3 @@
+# Article L5214-16-2
+
+Quand elle exerce au moins l'une des trois compétences définies aux 1°, 2° et 4° du II de l'article L. 5214-16 ou l'organisation des transports publics de personnes au sens du code des transports, la communauté de communes peut organiser un service public de location de bicyclettes.

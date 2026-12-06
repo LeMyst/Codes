@@ -1,0 +1,12 @@
+# Article L2224-38
+
+I.-Les communes sont compétentes en matière de création et d'exploitation d'un réseau public de chaleur ou de froid. Cette activité constitue un service public industriel et commercial, géré selon les modalités définies à la section 1 du présent chapitre. Cette compétence peut être transférée par la commune à un établissement public dont elle fait partie. Cet établissement public peut faire assurer la maîtrise d'ouvrage de ce réseau par un autre établissement public.
+
+II.-Les collectivités territoriales chargées d'un service public de distribution de chaleur ou de froid réalisent un schéma directeur de leur réseau de chaleur ou de froid. Ce schéma directeur concourt à la réalisation de l'objectif d'une alimentation des réseaux de chaleur ou de froid à partir d'énergies renouvelables et de récupération. Il inclut une évaluation de la qualité du service fourni et des possibilités de densification et d'extension de ce réseau et d'interconnexion de ce dernier avec les autres réseaux situés à proximité, ainsi qu'une évaluation des possibilités de développement de la part des énergies renouvelables et de récupération dans l'approvisionnement du réseau, et une évaluation de l'opportunité de créer un service public de distribution de froid. Il est élaboré au plus tard cinq ans après la mise en service du réseau, et révisé tous les dix ans. Pour les réseaux mis en service entre le 1er janvier 2009 et le 31 décembre 2019, le schéma directeur mentionné au présent II est réalisé avant le 31 décembre 2021.
+
+Ce schéma directeur vaut plan d'amélioration de la performance énergétique du réseau de chaleur ou de froid s'il répond aux objectifs définis au I de l'article L. 711-6 du code de l'énergie. Le cas échéant, il est actualisé conformément au II du même article.
+
+III.-Les collectivités territoriales chargées d'un service public de distribution de chaleur ou de froid délimitent, conformément au chapitre II du titre Ier du livre VII du code de l'énergie, les zones de développement prioritaires des réseaux de chaleur et de froid classés au sein desquelles le raccordement est obligatoire. Un décret en Conseil d'Etat définit la zone de développement prioritaire qui s'applique en l'absence de telle décision.
+
+NOTA:
+Conformément à l’article 11 de l’ordonnance n° 2025-979 (NOR : ECOR2517022R), ces dispositions, dans leur rédaction résultant de l’article 6 de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> janvier 2026.

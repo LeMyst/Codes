@@ -1,0 +1,13 @@
+# Paragraphe 1 Diplôme national de thanatopracteurs (R)
+
+- [Article D2223-122](Article%20D2223-122.md)
+- [Article D2223-123](Article%20D2223-123.md)
+- [Article D2223-123-1](Article%20D2223-123-1.md)
+- [Article D2223-124](Article%20D2223-124.md)
+- [Article D2223-125](Article%20D2223-125.md)
+- [Article D2223-126](Article%20D2223-126.md)
+- [Article D2223-127](Article%20D2223-127.md)
+- [Article D2223-128](Article%20D2223-128.md)
+- [Article D2223-129](Article%20D2223-129.md)
+- [Article D2223-130](Article%20D2223-130.md)
+- [Article D2223-131](Article%20D2223-131.md)

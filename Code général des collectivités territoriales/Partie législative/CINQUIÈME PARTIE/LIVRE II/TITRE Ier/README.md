@@ -1,0 +1,17 @@
+# TITRE Ier : ÉTABLISSEMENTS PUBLICS DE COOPÉRATION INTERCOMMUNALE
+
+- [CHAPITRE Ier : Dispositions communes](CHAPITRE%20Ier/README.md)
+- [CHAPITRE II : Syndicat de communes](CHAPITRE%20II/README.md)
+- [CHAPITRE IV : Communauté de communes](CHAPITRE%20IV/README.md)
+- [CHAPITRE V : Communauté urbaine](CHAPITRE%20V/README.md)
+- [CHAPITRE VI : Communauté d'agglomération](CHAPITRE%20VI/README.md)
+- [CHAPITRE VII : Métropole](CHAPITRE%20VII/README.md)
+- [CHAPITRE VIII : Métropole d'Aix-Marseille-Provence](CHAPITRE%20VIII/README.md)
+- [CHAPITRE IX : La métropole du Grand Paris](CHAPITRE%20IX/README.md)
+- [Article L5210-1](Article%20L5210-1.md)
+- [Article L5210-1-1 A](Article%20L5210-1-1%20A.md)
+- [Article L5210-1-1](Article%20L5210-1-1.md)
+- [Article L5210-1-2](Article%20L5210-1-2.md)
+- [Article L5210-2](Article%20L5210-2.md)
+- [Article L5210-3](Article%20L5210-3.md)
+- [Article L5210-4](Article%20L5210-4.md)

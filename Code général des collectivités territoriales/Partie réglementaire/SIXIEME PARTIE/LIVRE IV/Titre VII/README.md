@@ -1,0 +1,3 @@
+# Titre VII : FINANCES DE LA COLLECTIVITÉ
+
+- [Article R6471-1](Article%20R6471-1.md)

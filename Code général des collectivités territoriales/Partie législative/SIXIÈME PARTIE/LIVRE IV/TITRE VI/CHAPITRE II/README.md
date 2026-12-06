@@ -1,0 +1,17 @@
+# CHAPITRE II : Compétences du président du conseil territorial
+
+- [Article LO6462-1](Article%20LO6462-1.md)
+- [Article LO6462-2](Article%20LO6462-2.md)
+- [Article LO6462-3](Article%20LO6462-3.md)
+- [Article LO6462-4](Article%20LO6462-4.md)
+- [Article LO6462-5](Article%20LO6462-5.md)
+- [Article LO6462-6](Article%20LO6462-6.md)
+- [Article LO6462-7](Article%20LO6462-7.md)
+- [Article LO6462-8](Article%20LO6462-8.md)
+- [Article LO6462-9](Article%20LO6462-9.md)
+- [Article LO6462-10](Article%20LO6462-10.md)
+- [Article LO6462-11](Article%20LO6462-11.md)
+- [Article LO6462-12](Article%20LO6462-12.md)
+- [Article LO6462-13](Article%20LO6462-13.md)
+- [Article LO6462-14](Article%20LO6462-14.md)
+- [Article LO6462-15](Article%20LO6462-15.md)

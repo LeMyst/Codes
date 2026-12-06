@@ -1,0 +1,16 @@
+# Section 2 : Création, au sein d'une commune nouvelle, de communes déléguées
+
+- [Article L2113-10](Article%20L2113-10.md)
+- [Article L2113-11](Article%20L2113-11.md)
+- [Article L2113-11-1](Article%20L2113-11-1.md)
+- [Article L2113-12](Article%20L2113-12.md)
+- [Article L2113-12-1](Article%20L2113-12-1.md)
+- [Article L2113-12-2](Article%20L2113-12-2.md)
+- [Article L2113-13](Article%20L2113-13.md)
+- [Article L2113-14](Article%20L2113-14.md)
+- [Article L2113-15](Article%20L2113-15.md)
+- [Article L2113-16](Article%20L2113-16.md)
+- [Article L2113-17](Article%20L2113-17.md)
+- [Article L2113-17-1](Article%20L2113-17-1.md)
+- [Article L2113-18](Article%20L2113-18.md)
+- [Article L2113-19](Article%20L2113-19.md)

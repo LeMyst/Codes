@@ -1,0 +1,15 @@
+# Sous-Paragraphe 3 : La validation des acquis de l'expérience
+
+- [Article A212-41](Article%20A212-41.md)
+- [Article A212-42](Article%20A212-42.md)
+- [Article A212-42-1](Article%20A212-42-1.md)
+- [Article A212-42-2](Article%20A212-42-2.md)
+- [Article A212-42-3](Article%20A212-42-3.md)
+- [Article A212-42-4](Article%20A212-42-4.md)
+- [Article A212-42-5](Article%20A212-42-5.md)
+- [Article A212-43](Article%20A212-43.md)
+- [Article A212-43-1](Article%20A212-43-1.md)
+- [Article A212-43-2](Article%20A212-43-2.md)
+- [Article A212-43-3](Article%20A212-43-3.md)
+- [Article A212-43-4](Article%20A212-43-4.md)
+- [Article A212-43-5](Article%20A212-43-5.md)

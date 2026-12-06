@@ -1,0 +1,16 @@
+# Sous-section 3 : Régime budgétaire et comptable
+
+- [Article R232-27](Article%20R232-27.md)
+- [Article R232-28](Article%20R232-28.md)
+- [Article R232-29](Article%20R232-29.md)
+- [Article R232-30](Article%20R232-30.md)
+- [Article R232-31](Article%20R232-31.md)
+- [Article R232-32](Article%20R232-32.md)
+- [Article R232-33](Article%20R232-33.md)
+- [Article R232-34](Article%20R232-34.md)
+- [Article R232-35](Article%20R232-35.md)
+- [Article R232-36](Article%20R232-36.md)
+- [Article R232-37](Article%20R232-37.md)
+- [Article R232-38](Article%20R232-38.md)
+- [Article R232-39](Article%20R232-39.md)
+- [Article R232-40](Article%20R232-40.md)

@@ -1,0 +1,16 @@
+# Paragraphe 2 : Organisation et fonctionnement
+
+- [Article D211-38](Article%20D211-38.md)
+- [Article D211-39](Article%20D211-39.md)
+- [Article D211-40](Article%20D211-40.md)
+- [Article D211-41](Article%20D211-41.md)
+- [Article D211-42](Article%20D211-42.md)
+- [Article D211-43](Article%20D211-43.md)
+- [Article D211-44](Article%20D211-44.md)
+- [Article D211-45](Article%20D211-45.md)
+- [Article D211-46](Article%20D211-46.md)
+- [Article D211-47](Article%20D211-47.md)
+- [Article D211-48](Article%20D211-48.md)
+- [Article D211-49](Article%20D211-49.md)
+- [Article D211-50](Article%20D211-50.md)
+- [Article D211-51](Article%20D211-51.md)

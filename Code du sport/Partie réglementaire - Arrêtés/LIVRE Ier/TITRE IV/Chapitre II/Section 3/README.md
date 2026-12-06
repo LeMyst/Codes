@@ -1,0 +1,15 @@
+# Section 3 : La commission professionnelle consultative des métiers du sport et de l'animation
+
+- [Article A142-20](Article%20A142-20.md)
+- [Article A142-21](Article%20A142-21.md)
+- [Article A142-22](Article%20A142-22.md)
+- [Article A142-23](Article%20A142-23.md)
+- [Article A142-24](Article%20A142-24.md)
+- [Article A142-25](Article%20A142-25.md)
+- [Article A142-26](Article%20A142-26.md)
+- [Article A142-27](Article%20A142-27.md)
+- [Article A142-28](Article%20A142-28.md)
+- [Article A142-29](Article%20A142-29.md)
+- [Article A142-30](Article%20A142-30.md)
+- [Article A142-31](Article%20A142-31.md)
+- [Article A142-32](Article%20A142-32.md)

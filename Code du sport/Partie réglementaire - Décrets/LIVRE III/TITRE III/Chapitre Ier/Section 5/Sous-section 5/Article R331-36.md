@@ -1,0 +1,10 @@
+# Article R331-36
+
+La personne physique ou morale qui demande l'homologation d'un circuit supporte les frais d'étude et de visite nécessaires à l'instruction du dossier.
+
+NOTA:
+Décret n° 2009-621 du 6 juin 2009 article 1 : Les dispositions réglementaires instituant les commissions administratives à caractère consultatif dont la liste est annexée au présent décret sont prorogées pour une durée de cinq ans (Commission nationale d'examen des circuits de vitesse).
+
+Conformément à l'article 1 du décret n° 2014-597 du 6 juin 2014, la Commission nationale d'examen des circuits de vitesse est renouvelée jusqu'au 8 juin 2015.
+
+Conformément à l'annexe du décret n° 2015-628 du 5 juin 2015, la Commission nationale d'examen des circuits de vitesse est renouvelée pour une durée de cinq ans à compter du 8 juin 2015 (8 juin 2020).

@@ -1,0 +1,9 @@
+# Article L333-3
+
+Afin de garantir l'intérêt général et les principes d'unité et de solidarité entre les activités à caractère professionnel et les activités à caractère amateur, les produits de la commercialisation par la ligue ou, le cas échéant, par la société commerciale créée en application des articles L. 333-1 ou L. 333-2-1 des droits d'exploitation des sociétés sont répartis entre la fédération, la ligue, les sociétés sportives et, le cas échéant, la société commerciale.
+
+La part de ces produits destinée à la fédération et celle destinée à la ligue sont fixées par la convention passée entre la fédération et la ligue professionnelle correspondante.
+
+Lorsque la fédération a créé une société commerciale et qu'elle n'a pas subdélégué l'organisation des compétitions professionnelles à une ligue professionnelle au sens de l'article L. 131-14, la convention entre la société commerciale et la fédération mentionnée à l'article L. 333-2-1 fixe la répartition des produits mentionnés au premier alinéa du présent article. Cette convention prévoit également un principe de solidarité entre les sociétés sportives évoluant à des niveaux de compétition différents.
+
+Les produits revenant aux sociétés sportives leur sont redistribués selon un principe de mutualisation, en tenant compte de critères arrêtés par la fédération ou, le cas échéant, par la ligue ou la société commerciale créée en application de l'article L. 333-2-1 et fondés notamment sur la solidarité existant entre les sociétés sportives, sur leurs actions en faveur du développement du sport professionnel féminin, ainsi que sur leurs performances sportives et leur notoriété. La fédération fixe un écart maximal de distribution des produits audiovisuels entre les sociétés sportives participant à une même compétition. Cet écart est au maximum d'un à trois.

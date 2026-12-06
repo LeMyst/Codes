@@ -1,0 +1,15 @@
+# Sous-section 2 : Les autorisations d'usage à des fins thérapeutiques
+
+- [Article D232-72](Article%20D232-72.md)
+- [Article D232-72-1](Article%20D232-72-1.md)
+- [Article D232-73](Article%20D232-73.md)
+- [Article D232-73-1](Article%20D232-73-1.md)
+- [Article R232-74](Article%20R232-74.md)
+- [Article D232-75](Article%20D232-75.md)
+- [Article D232-76](Article%20D232-76.md)
+- [Article D232-77](Article%20D232-77.md)
+- [Article D232-78](Article%20D232-78.md)
+- [Article R232-82](Article%20R232-82.md)
+- [Article D232-83](Article%20D232-83.md)
+- [Article D232-84](Article%20D232-84.md)
+- [Article D232-84-1](Article%20D232-84-1.md)

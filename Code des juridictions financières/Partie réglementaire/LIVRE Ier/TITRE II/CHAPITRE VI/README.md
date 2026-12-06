@@ -1,0 +1,5 @@
+# CHAPITRE VI : Conseillers maîtres en service extraordinaire
+
+- [Article R126-1](Article%20R126-1.md)
+- [Article R126-3](Article%20R126-3.md)
+- [Article R126-4](Article%20R126-4.md)

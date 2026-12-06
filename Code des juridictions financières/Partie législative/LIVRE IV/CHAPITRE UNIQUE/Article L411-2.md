@@ -1,0 +1,6 @@
+# Article L411-2
+
+Le Conseil des prélèvements obligatoires remet chaque année au Président de la République et au Parlement un rapport rendant compte de l'exécution de ses travaux. Le compte rendu des débats et les contributions personnelles de ses membres peuvent être joints au rapport.
+
+NOTA:
+Conformément au I de l’article 29 de l’ordonnance n° 2022-408 du 23 mars 2022, ces dispositions sont applicables à compter du 1<sup>er</sup> janvier 2023.

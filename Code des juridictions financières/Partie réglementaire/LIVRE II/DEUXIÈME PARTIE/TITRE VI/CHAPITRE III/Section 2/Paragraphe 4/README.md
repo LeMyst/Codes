@@ -1,0 +1,15 @@
+# Paragraphe 4 : Dépense obligatoire
+
+- [Article R263-34](Article%20R263-34.md)
+- [Article R263-35](Article%20R263-35.md)
+- [Article R263-36](Article%20R263-36.md)
+- [Article R263-37](Article%20R263-37.md)
+- [Article R263-38](Article%20R263-38.md)
+- [Article R263-39](Article%20R263-39.md)
+- [Article R263-40](Article%20R263-40.md)
+- [Article R263-41](Article%20R263-41.md)
+- [Article R263-42](Article%20R263-42.md)
+- [Article R263-43](Article%20R263-43.md)
+- [Article R263-44](Article%20R263-44.md)
+- [Article R263-45](Article%20R263-45.md)
+- [Article R263-46](Article%20R263-46.md)

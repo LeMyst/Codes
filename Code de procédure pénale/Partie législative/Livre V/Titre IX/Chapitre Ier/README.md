@@ -1,0 +1,17 @@
+# Chapitre Ier : Dispositions applicables aux personnes physiques
+
+- [Article 785](Article%20785.md)
+- [Article 786](Article%20786.md)
+- [Article 787](Article%20787.md)
+- [Article 788](Article%20788.md)
+- [Article 789](Article%20789.md)
+- [Article 790](Article%20790.md)
+- [Article 791](Article%20791.md)
+- [Article 792](Article%20792.md)
+- [Article 793](Article%20793.md)
+- [Article 794](Article%20794.md)
+- [Article 795](Article%20795.md)
+- [Article 796](Article%20796.md)
+- [Article 797](Article%20797.md)
+- [Article 798](Article%20798.md)
+- [Article 798-1](Article%20798-1.md)

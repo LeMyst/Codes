@@ -1,0 +1,16 @@
+# Paragraphe 4 : De la constitution de sûretés
+
+- [Article R24](Article%20R24.md)
+- [Article R24-1](Article%20R24-1.md)
+- [Article R24-2](Article%20R24-2.md)
+- [Article R24-3](Article%20R24-3.md)
+- [Article R24-4](Article%20R24-4.md)
+- [Article R24-5](Article%20R24-5.md)
+- [Article R24-6](Article%20R24-6.md)
+- [Article R24-7](Article%20R24-7.md)
+- [Article R24-8](Article%20R24-8.md)
+- [Article R24-9](Article%20R24-9.md)
+- [Article R24-10](Article%20R24-10.md)
+- [Article R24-11](Article%20R24-11.md)
+- [Article R24-12](Article%20R24-12.md)
+- [Article R24-13](Article%20R24-13.md)

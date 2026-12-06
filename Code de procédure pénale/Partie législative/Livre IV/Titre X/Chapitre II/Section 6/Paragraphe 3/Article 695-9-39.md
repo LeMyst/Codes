@@ -1,0 +1,5 @@
+# Article 695-9-39
+
+Lorsque les informations détenues par les services et unités mentionnés à l'article 695-9-31 ou par le point de contact unique mentionné à l'article 695-9-31-1 leur ont été transmises par un Etat membre sur le fondement des dispositions de la directive (UE) 2023/977 du Parlement européen et du Conseil du 10 mai 2023 précitée, elles ne peuvent être transmises à un autre Etat membre ou à Europol qu'avec l'accord de l'Etat qui les avait transmises et dans les conditions fixées par lui.
+
+Lorsque les informations détenues par ces mêmes services ou unités ou par le point de contact unique mentionné à l'article 695-9-31-1 avaient été transmises à la France par un Etat membre sur un autre fondement que la directive (UE) 2023/977 du Parlement européen et du Conseil du 10 mai 2023 précitée ou par un Etat tiers, elles ne peuvent être transmises à un autre Etat membre ou à Europol qu'avec l'accord de l'Etat qui les avait transmises et dans les conditions fixées par lui chaque fois que la France y est tenue par ses engagements internationaux.

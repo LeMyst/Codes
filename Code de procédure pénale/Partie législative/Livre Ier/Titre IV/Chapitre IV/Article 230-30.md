@@ -1,0 +1,5 @@
+# Article 230-30
+
+Lorsque, au cours d'une autopsie judiciaire, des prélèvements de l'intégralité d'un organe ont été réalisés et que leur conservation n'est plus nécessaire à la manifestation de la vérité, l'autorité judiciaire compétente ordonne, sous réserve des contraintes de santé publique, leur restitution aux proches du défunt ayant qualité pour pourvoir aux funérailles qui en font la demande, en vue d'une inhumation ou d'une crémation.
+
+La demande mentionnée au premier alinéa est présentée dans un délai de six mois à compter de la date à laquelle l'information prévue à l'article 230-28 a été communiquée. A défaut d'une telle demande dans le délai requis, le procureur de la République, le juge d'instruction ou, sous leur contrôle, l'officier de police judiciaire effectue les diligences utiles afin de connaître la volonté des proches du défunt. En cas de renonciation ou si les diligences effectuées n'ont pas permis de recueillir la volonté des proches du défunt, l'autorité judiciaire ordonne la destruction des prélèvements.

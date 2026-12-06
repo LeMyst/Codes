@@ -1,0 +1,8 @@
+# Article D55
+
+Conformément aux dispositions de l'article 715, le juge d'instruction, le président de la chambre d'instruction et le président de la cour d'assises, ainsi que le procureur de la République et le procureur général, peuvent donner tous les ordres nécessaires soit pour l'instruction, soit pour le jugement, qui devront être exécutés dans les maisons d'arrêt ou, le cas échéant, les établissements pénitentiaires spécialisés pour mineurs.
+
+Compte rendu doit leur être adressé d'urgence des difficultés auxquelles pourrait donner lieu l'exécution desdits ordres.
+
+NOTA:
+Conformément à l’article 7 du décret n° 2021-683 du 27 mai 2021, ces dispositions entrent en vigueur à la date fixée par l'article 9 de l'ordonnance n° 2019-950 du 11 septembre 2019, soit le 30 septembre 2021.

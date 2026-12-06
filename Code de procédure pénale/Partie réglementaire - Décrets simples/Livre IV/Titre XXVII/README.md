@@ -1,0 +1,16 @@
+# Titre XXVII : De la poursuite, de l'instruction et du jugement des infractions commises par des majeurs protégés
+
+- [Article D47-14](Article%20D47-14.md)
+- [Article D47-14-1](Article%20D47-14-1.md)
+- [Article D47-15](Article%20D47-15.md)
+- [Article D47-16](Article%20D47-16.md)
+- [Article D47-17](Article%20D47-17.md)
+- [Article D47-18](Article%20D47-18.md)
+- [Article D47-19](Article%20D47-19.md)
+- [Article D47-20](Article%20D47-20.md)
+- [Article D47-21](Article%20D47-21.md)
+- [Article D47-22](Article%20D47-22.md)
+- [Article D47-23](Article%20D47-23.md)
+- [Article D47-24](Article%20D47-24.md)
+- [Article D47-25](Article%20D47-25.md)
+- [Article D47-26](Article%20D47-26.md)

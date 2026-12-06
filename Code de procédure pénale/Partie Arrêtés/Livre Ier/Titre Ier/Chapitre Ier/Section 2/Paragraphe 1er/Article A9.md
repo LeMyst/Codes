@@ -1,0 +1,8 @@
+# Article A9
+
+Dans le mois qui suit l'examen, le président réunit le jury pour l'établissement des normes de correction et pour la répartition des copies entre les correcteurs. L'anonymat des copies est assuré par le recours à un procédé technique adapté.
+
+Le président du jury fixe la date à laquelle les copies doivent parvenir corrigées au secrétariat de la commission.
+
+NOTA:
+Arrêté du 13 décembre 2016, article 12 : Ces dispositions ne sont pas applicables à l'examen technique d'officier de police judiciaire organisé au titre de l'année 2016.

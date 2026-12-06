@@ -1,0 +1,16 @@
+# Paragraphe 3 : Décision sur la reconnaissance et l'exécution et recours.
+
+- [Article 728-42](Article%20728-42.md)
+- [Article 728-43](Article%20728-43.md)
+- [Article 728-44](Article%20728-44.md)
+- [Article 728-45](Article%20728-45.md)
+- [Article 728-46](Article%20728-46.md)
+- [Article 728-47](Article%20728-47.md)
+- [Article 728-48](Article%20728-48.md)
+- [Article 728-49](Article%20728-49.md)
+- [Article 728-50](Article%20728-50.md)
+- [Article 728-51](Article%20728-51.md)
+- [Article 728-52](Article%20728-52.md)
+- [Article 728-53](Article%20728-53.md)
+- [Article 728-54](Article%20728-54.md)
+- [Article 728-55](Article%20728-55.md)

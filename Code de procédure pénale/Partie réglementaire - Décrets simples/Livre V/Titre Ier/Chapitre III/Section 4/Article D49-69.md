@@ -1,0 +1,6 @@
+# Article D49-69
+
+Même hors le cas prévu par les articles 712-16-1 et 712-16-2 et D. 49-68, la victime peut être avisée par le juge de l'application des peines de toute décision prévoyant son indemnisation dans le cadre d'un sursis probatoire, d'un sursis avec obligation d'accomplir un travail d'intérêt général, d'un suivi socio-judiciaire ou d'une mesure d'aménagement de peine, et du fait qu'elle peut informer ce magistrat en cas de violation par le condamné de ses obligations.
+
+NOTA:
+Conformément au premier alinéa de l’article 7 du décret n° 2020-81 du 3 février 2020, les présentes dispositions entrent en vigueur le 24 mars 2020 pour les condamnations prononcées à compter de cette date, y compris si elles concernent des infractions commises avant cette date.

@@ -1,0 +1,17 @@
+# Chapitre Ier : Du juge d'instruction : juridiction d'instruction du premier degré
+
+- [Section 1 : Dispositions générales](Section%201/README.md)
+- [Section 2 : De la constitution de partie civile et de ses effets](Section%202/README.md)
+- [Section 2 bis : De la première comparution](Section%202%20bis/README.md)
+- [Section 2 ter : Du permis de communiquer](Section%202%20ter/README.md)
+- [Section 3 : Des interceptions de correspondances émises par la voie de télécommunication](Section%203/README.md)
+- [Section 4](Section%204/README.md)
+- [Section 5 : Des interrogatoires, confrontations et reconstitutions](Section%205/README.md)
+- [Section 6](Section%206/README.md)
+- [Section 7 : Du contrôle judiciaire, de l'assignation à résidence avec surveillance électronique et de la détention provisoire](Section%207/README.md)
+- [Section 8 : Des commissions rogatoires](Section%208/README.md)
+- [Section 9 : De l'expertise](Section%209/README.md)
+- [Section 10 : Des nullités de l'information](Section%2010/README.md)
+- [Section 11 : Des ordonnances de règlement](Section%2011/README.md)
+- [Section 12 : De l'appel des ordonnances du juge d'instruction ou du juge des libertés et de la détention](Section%2012/README.md)
+- [Section 13 : De la reprise de l'information sur charges nouvelles](Section%2013/README.md)

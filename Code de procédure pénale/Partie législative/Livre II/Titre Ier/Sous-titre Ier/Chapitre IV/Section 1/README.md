@@ -1,0 +1,18 @@
+# Section 1 : Des actes obligatoires
+
+- [Article 269](Article%20269.md)
+- [Article 269-1](Article%20269-1.md)
+- [Article 270](Article%20270.md)
+- [Article 271](Article%20271.md)
+- [Article 272](Article%20272.md)
+- [Article 272-1](Article%20272-1.md)
+- [Article 273](Article%20273.md)
+- [Article 274](Article%20274.md)
+- [Article 275](Article%20275.md)
+- [Article 276](Article%20276.md)
+- [Article 276-1](Article%20276-1.md)
+- [Article 277](Article%20277.md)
+- [Article 278](Article%20278.md)
+- [Article 279](Article%20279.md)
+- [Article 281](Article%20281.md)
+- [Article 282](Article%20282.md)

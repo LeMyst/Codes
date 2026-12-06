@@ -1,0 +1,18 @@
+# Paragraphe 3 : De la convocation par procès-verbal, de la comparution immédiate et de la comparution différée
+
+- [Article 393](Article%20393.md)
+- [Article 393-1](Article%20393-1.md)
+- [Article 394](Article%20394.md)
+- [Article 395](Article%20395.md)
+- [Article 396](Article%20396.md)
+- [Article 397](Article%20397.md)
+- [Article 397-1](Article%20397-1.md)
+- [Article 397-1-1](Article%20397-1-1.md)
+- [Article 397-2](Article%20397-2.md)
+- [Article 397-2-1](Article%20397-2-1.md)
+- [Article 397-3](Article%20397-3.md)
+- [Article 397-3-1](Article%20397-3-1.md)
+- [Article 397-4](Article%20397-4.md)
+- [Article 397-5](Article%20397-5.md)
+- [Article 397-6](Article%20397-6.md)
+- [Article 397-7](Article%20397-7.md)

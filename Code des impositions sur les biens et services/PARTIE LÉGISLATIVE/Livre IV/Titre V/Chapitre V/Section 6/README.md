@@ -1,0 +1,15 @@
+# Section 6 : Taxe sur l'utilisation des bandes « 700 MHz » et « 800 MHz » du spectre radioélectrique
+
+- [Article L455-44](Article%20L455-44.md)
+- [Article L455-45](Article%20L455-45.md)
+- [Article L455-46](Article%20L455-46.md)
+- [Article L455-47](Article%20L455-47.md)
+- [Article L455-48](Article%20L455-48.md)
+- [Article L455-49](Article%20L455-49.md)
+- [Article L455-50](Article%20L455-50.md)
+- [Article L455-51](Article%20L455-51.md)
+- [Article L455-52](Article%20L455-52.md)
+- [Article L455-53](Article%20L455-53.md)
+- [Article L455-54](Article%20L455-54.md)
+- [Article L455-55](Article%20L455-55.md)
+- [Article L455-56](Article%20L455-56.md)

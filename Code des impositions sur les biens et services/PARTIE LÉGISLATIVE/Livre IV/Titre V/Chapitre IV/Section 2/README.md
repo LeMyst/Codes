@@ -1,0 +1,15 @@
+# Section 2 : Taxe sur la publicité diffusée au moyen de services d'accès à des contenus audiovisuels à la demande
+
+- [Article L454-16](Article%20L454-16.md)
+- [Article L454-17](Article%20L454-17.md)
+- [Article L454-18](Article%20L454-18.md)
+- [Article L454-19](Article%20L454-19.md)
+- [Article L454-20](Article%20L454-20.md)
+- [Article L454-21](Article%20L454-21.md)
+- [Article L454-22](Article%20L454-22.md)
+- [Article L454-23](Article%20L454-23.md)
+- [Article L454-24](Article%20L454-24.md)
+- [Article L454-25](Article%20L454-25.md)
+- [Article L454-26](Article%20L454-26.md)
+- [Article L454-27](Article%20L454-27.md)
+- [Article L454-28](Article%20L454-28.md)

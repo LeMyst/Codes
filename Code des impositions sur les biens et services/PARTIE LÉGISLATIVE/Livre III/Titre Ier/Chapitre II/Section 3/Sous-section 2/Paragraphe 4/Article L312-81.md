@@ -1,0 +1,6 @@
+# Article L312-81
+
+Relève d'un tarif particulier de l'accise le mélange d'esters méthyliques d'acides gras autorisé à la carburation en application de l'article L. 641-4 du code de l'énergie pour l'alimentation de moteurs thermiques à allumage par compression des véhicules routiers.
+
+NOTA:
+Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.

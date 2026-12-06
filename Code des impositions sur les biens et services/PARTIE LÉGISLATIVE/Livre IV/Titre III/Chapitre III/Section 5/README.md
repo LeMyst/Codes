@@ -1,0 +1,11 @@
+# Section 5 : Taxe sur les déchets incinérés
+
+- [Sous-section 1 : Champ d'application](Sous-section%201/README.md)
+- [Sous-section 2 : Fait générateur](Sous-section%202/README.md)
+- [Sous-section 3 : Montant](Sous-section%203/README.md)
+- [Sous-section 4 : Exigibilité](Sous-section%204/README.md)
+- [Sous-section 5 : Personnes soumises à l'obligation fiscale](Sous-section%205/README.md)
+- [Sous-section 6 : Constatation de la taxe](Sous-section%206/README.md)
+- [Sous-section 7 : Paiement de la taxe](Sous-section%207/README.md)
+- [Sous-section 8 : Contrôle, recouvrement et contentieux](Sous-section%208/README.md)
+- [Sous-section 9 : Affectation](Sous-section%209/README.md)

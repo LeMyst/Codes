@@ -1,0 +1,7 @@
+# Article A422-38
+
+La marge acoustique cumulée de l'aéronef s'entend de la somme des marges acoustiques calculées pour chacun des trois points de référence de mesure du bruit définis par les règles de certification acoustique. Pour chacun de ces trois points, la marge acoustique s'entend de la différence entre les termes suivants :\
+1° Le niveau de bruit maximal autorisé mentionné au chapitre dont l'aéronef relève au sein des règles de certification acoustique ;\
+2° Le niveau de bruit constaté dans le certificat de limitation des nuisances délivré pour l'aéronef concerné en application des dispositions suivantes :\
+a) L'article 14 du règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l'aviation civile et instituant une Agence de l'Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) n° 2111/2005, (CE) n° 1008/2008, (UE) n° 996/2010, (UE) n° 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) n° 552/2004 et (CE) n° 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) n° 3922/91 du Conseil, dans sa rédaction en vigueur ;\
+b) L'arrêté du 13 novembre 2018 relatif au certificat de limitation de nuisances des aéronefs civils qui ne relèvent pas du règlement (UE) n° 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018.

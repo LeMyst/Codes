@@ -1,0 +1,17 @@
+# Section 1 : Taxe sur la publicité télévisuelle et autres ressources liées à la diffusion de services de télévision
+
+- [Article L454-1](Article%20L454-1.md)
+- [Article L454-2](Article%20L454-2.md)
+- [Article L454-3](Article%20L454-3.md)
+- [Article L454-4](Article%20L454-4.md)
+- [Article L454-5](Article%20L454-5.md)
+- [Article L454-6](Article%20L454-6.md)
+- [Article L454-7](Article%20L454-7.md)
+- [Article L454-8](Article%20L454-8.md)
+- [Article L454-9](Article%20L454-9.md)
+- [Article L454-10](Article%20L454-10.md)
+- [Article L454-11](Article%20L454-11.md)
+- [Article L454-12](Article%20L454-12.md)
+- [Article L454-13](Article%20L454-13.md)
+- [Article L454-14](Article%20L454-14.md)
+- [Article L454-15](Article%20L454-15.md)

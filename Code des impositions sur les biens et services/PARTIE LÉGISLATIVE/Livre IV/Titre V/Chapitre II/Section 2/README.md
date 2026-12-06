@@ -1,0 +1,16 @@
+# Section 2 : Taxe sur les spectacles vivants
+
+- [Article L452-14](Article%20L452-14.md)
+- [Article L452-15](Article%20L452-15.md)
+- [Article L452-16](Article%20L452-16.md)
+- [Article L452-17](Article%20L452-17.md)
+- [Article L452-18](Article%20L452-18.md)
+- [Article L452-19](Article%20L452-19.md)
+- [Article L452-20](Article%20L452-20.md)
+- [Article L452-21](Article%20L452-21.md)
+- [Article L452-22](Article%20L452-22.md)
+- [Article L452-23](Article%20L452-23.md)
+- [Article L452-24](Article%20L452-24.md)
+- [Article L452-25](Article%20L452-25.md)
+- [Article L452-26](Article%20L452-26.md)
+- [Article L452-27](Article%20L452-27.md)

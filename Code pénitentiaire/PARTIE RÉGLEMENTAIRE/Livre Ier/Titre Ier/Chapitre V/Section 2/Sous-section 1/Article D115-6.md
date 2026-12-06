@@ -1,0 +1,5 @@
+# Article D115-6
+
+Les secteurs de psychiatrie en milieu pénitentiaire répondent aux besoins de santé mentale de la population détenue dans les établissements pénitentiaires relevant de chacun de ces secteurs, sans préjudice des actions de prévention, de diagnostic et de soins courants mises en œuvre par les secteurs de psychiatrie générale ou infanto-juvénile, en application des dispositions du code de la santé publique.\
+Chaque secteur de psychiatrie en milieu pénitentiaire est rattaché à un établissement dispensant des soins aux personnes détenues en application des dispositions de l'article L. 6111-1-2 du code de la santé publique et placé sous l'autorité d'un psychiatre, praticien hospitalier, assisté d'une équipe pluridisciplinaire. Il comporte notamment un service médico-psychologique régional aménagé dans un établissement pénitentiaire.\
+L'administration pénitentiaire prend à sa charge la construction, l'aménagement et l'entretien des locaux individualisés et adaptés, nécessaires au bon fonctionnement du service médico-psychologique régional, en application du décret mentionné par le précédent alinéa.

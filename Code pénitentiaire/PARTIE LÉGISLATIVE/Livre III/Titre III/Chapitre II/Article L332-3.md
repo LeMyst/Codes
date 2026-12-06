@@ -1,0 +1,4 @@
+# Article L332-3
+
+L'administration pénitentiaire a la faculté d'opérer d'office sur la part disponible du compte nominatif des personnes détenues des retenues en réparation de dommages matériels causés, sans préjudice de poursuites disciplinaires et pénales, s'il y a lieu. Sont, de même, versées au Trésor les sommes trouvées en possession irrégulière des personnes détenues, à moins qu'elles ne soient saisies par ordre de l'autorité judiciaire.\
+Lorsque l'auteur d'une infraction a été condamné au paiement de dommages et intérêts et que la part des valeurs pécuniaires affectée à l'indemnisation des parties civiles en application des dispositions de l'article L. 332-1 n'a pas été réclamée, ces valeurs sont, lorsqu'elles sont supérieures à un montant fixé par décret et sous réserve des droits des créanciers d'aliments, versées au fonds de garantie des victimes des actes de terrorisme et d'autres infractions à la libération de la personne condamnée intéressée.

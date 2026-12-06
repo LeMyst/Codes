@@ -1,0 +1,3 @@
+# Article R361-3
+
+Le chef de l'établissement pénitentiaire peut désigner un adjoint, un fonctionnaire appartenant à un corps de catégorie A ou de niveau équivalent, ou un membre du corps de commandement régi par le décret n° 2006-441 du 14 avril 2006 portant statut particulier des corps du personnel de surveillance de l'administration pénitentiaire, un major pénitentiaire ou un brigadier-chef pénitentiaire, affectés dans la filière encadrement, placé sous son autorité pour l'assister dans l'exercice de ses attributions définies par les dispositions du présent chapitre et des articles R. 1 à R. 25 et R. 81 à R. 85 du code électoral. Il peut également déléguer sa signature aux mêmes personnes pour l'exercice de ces missions.

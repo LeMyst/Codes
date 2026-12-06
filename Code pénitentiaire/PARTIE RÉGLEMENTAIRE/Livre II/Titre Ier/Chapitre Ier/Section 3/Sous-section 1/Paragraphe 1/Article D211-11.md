@@ -1,0 +1,6 @@
+# Article D211-11
+
+Le chef de l'établissement pénitentiaire constitue un dossier d'orientation pour chaque personne condamnée à laquelle il reste à exécuter un temps de détention d'une durée supérieure à deux ans. Ce dossier comprend les renseignements relatifs à la situation pénale et pénitentiaire de la personne condamnée, les éléments afférents aux conditions de prise en charge sanitaire et l'avis du service pénitentiaire d'insertion et de probation compétent auprès de l'établissement, l'avis du juge de l'application des peines et celui du juge des enfants s'il y a lieu, ainsi que la proposition du chef d'établissement.\
+Les personnes condamnées ayant à exécuter un temps de détention d'une durée inférieure ou égale à deux ans peuvent faire l'objet d'un dossier d'orientation selon les mêmes modalités lorsque le chef d'établissement estime que leur situation nécessite une orientation particulière.\
+Le dossier d'orientation des personnes condamnées visées par le premier alinéa contient également les pièces mentionnées par les dispositions de l'article D. 211-12.\
+Le dossier d'orientation est adressé au directeur interrégional des services pénitentiaires, qui arrête une décision d'affectation lorsque celle-ci relève de sa compétence ou communique le dossier assorti de son avis au garde des sceaux, ministre de la justice.

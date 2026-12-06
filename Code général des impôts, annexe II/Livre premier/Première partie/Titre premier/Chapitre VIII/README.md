@@ -1,0 +1,16 @@
+# Chapitre VIII : Dispositions communes à l'impôt sur le revenu et à l'impôt sur les sociétés
+
+- [0I : Primes de remboursement et intérêts capitalisés](0I/README.md)
+- [I : Plus-values réalisées à l'occasion des opérations de construction et de ventes d'immeubles](I/README.md)
+- [II : Participation des salariés aux résultats de l'entreprise](II/README.md)
+- [III : Prélèvement d'un tiers sur les plus-values réalisées par des personnes physiques ou sociétés qui ne sont pas fiscalement domiciliées en France](III/README.md)
+- [IV : Réévaluation des immobilisations non amortissables](IV/README.md)
+- [V : Réévaluation des immobilisations amortissables](V/README.md)
+- [V bis : Réévaluation des immeubles et titres de sociétés à prépondérance immobilière](V%20bis/README.md)
+- [VII : Souscription de parts de copropriété de navires](VII/README.md)
+- [VII bis : Sociétés de capital-risque](VII%20bis/README.md)
+- [VII ter : Fonds communs de placement à risques et fonds professionnel de capital investissement](VII%20ter/README.md)
+- [VII quater : Information de leurs utilisateurs par les plates-formes de mise en relation par voie électronique](VII%20quater/README.md)
+- [VIII : Réductions d'impôts pour l'achat de biens culturels](VIII/README.md)
+- [IX : Crédit d'impôt au titre des avances remboursables ne portant pas intérêt pour financer l'acquisition ou la construction d'une résidence principale](IX/README.md)
+- [X : Déclaration des investissements réalisés outre-mer et mise en concurrence des intermédiaires en défiscalisation](X/README.md)

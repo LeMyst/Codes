@@ -1,0 +1,16 @@
+# I bis : Bénéfices industriels et commerciaux
+
+- [1 : Imposition de certains profits immobiliers](1/README.md)
+- [3 : Amortissement des biens d'investissement ouvrant droit à déduction de la taxe sur la valeur ajoutée](3/README.md)
+- [3 bis : Amortissement des immobilisations par composants](3%20bis/README.md)
+- [4 : Amortissement des immobilisations destinées à la recherche scientifique ou technique](4/README.md)
+- [4 bis : Provisions pour risques afférents à certaines opérations d'assurance et de réassurance](4%20bis/README.md)
+- [5 : Provision pour investissement en faveur des entreprises de presse](5/README.md)
+- [6 : Amortissement dégressif des biens d'équipement](6/README.md)
+- [7 : Plus-values provenant de cessions d'éléments de l'actif immobilisé](7/README.md)
+- [8 : Amortissement des biens donnés en location ou mis à disposition](8/README.md)
+- [8 quater : Majoration d'amortissement des immobilisations acquises ou créées au moyen de certaines primes](8%20quater/README.md)
+- [8-0 quinquies : Jeunes entreprises innovantes](8-0%20quinquies/README.md)
+- [8 quinquies : Abattement des entreprises de pêche maritime](8%20quinquies/README.md)
+- [9 : Contrôle des frais généraux - Obligations des entreprises](9/README.md)
+- [12 : Régime simplifié d'imposition](12/README.md)

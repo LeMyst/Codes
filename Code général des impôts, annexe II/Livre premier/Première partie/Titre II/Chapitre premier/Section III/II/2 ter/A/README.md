@@ -1,0 +1,18 @@
+# A : Assujettis établis dans l'Union européenne
+
+- [Article 242-0 M](Article%20242-0%20M.md)
+- [Article 242-0 N](Article%20242-0%20N.md)
+- [Article 242-0 O](Article%20242-0%20O.md)
+- [Article 242-0 P](Article%20242-0%20P.md)
+- [Article 242-0 Q](Article%20242-0%20Q.md)
+- [Article 242-0 R](Article%20242-0%20R.md)
+- [Article 242-0 S](Article%20242-0%20S.md)
+- [Article 242-0 T](Article%20242-0%20T.md)
+- [Article 242-0 U](Article%20242-0%20U.md)
+- [Article 242-0 V](Article%20242-0%20V.md)
+- [Article 242-0 W](Article%20242-0%20W.md)
+- [Article 242-0 X](Article%20242-0%20X.md)
+- [Article 242-0 Y](Article%20242-0%20Y.md)
+- [Article 242-0 Z](Article%20242-0%20Z.md)
+- [Article 242-0 Z bis](Article%20242-0%20Z%20bis.md)
+- [Article 242-0 Z ter](Article%20242-0%20Z%20ter.md)

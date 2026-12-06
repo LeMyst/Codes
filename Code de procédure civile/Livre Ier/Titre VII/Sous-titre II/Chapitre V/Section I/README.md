@@ -1,0 +1,18 @@
+# Section I : Dispositions communes.
+
+- [Article 232](Article%20232.md)
+- [Article 233](Article%20233.md)
+- [Article 234](Article%20234.md)
+- [Article 235](Article%20235.md)
+- [Article 236](Article%20236.md)
+- [Article 237](Article%20237.md)
+- [Article 238](Article%20238.md)
+- [Article 239](Article%20239.md)
+- [Article 241](Article%20241.md)
+- [Article 242](Article%20242.md)
+- [Article 243](Article%20243.md)
+- [Article 244](Article%20244.md)
+- [Article 245](Article%20245.md)
+- [Article 246](Article%20246.md)
+- [Article 247](Article%20247.md)
+- [Article 248](Article%20248.md)

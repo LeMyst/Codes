@@ -1,0 +1,6 @@
+# Paragraphe 5 : Les décisions du juge des tutelles
+
+- [Article 1226](Article%201226.md)
+- [Article 1227](Article%201227.md)
+- [Article 1228](Article%201228.md)
+- [Article 1229](Article%201229.md)

@@ -1,0 +1,15 @@
+# Section 8 : Régime juridique des actes pris par les autorités communales.
+
+- [Article R121-37-1](Article%20R121-37-1.md)
+- [Article D121-34](Article%20D121-34.md)
+- [Article D121-35](Article%20D121-35.md)
+- [Article D121-36](Article%20D121-36.md)
+- [Article D121-37](Article%20D121-37.md)
+- [Article D121-38](Article%20D121-38.md)
+- [Article R121-38](Article%20R121-38.md)
+- [Article D121-39](Article%20D121-39.md)
+- [Article R121-39](Article%20R121-39.md)
+- [Article D121-40](Article%20D121-40.md)
+- [Article R121-40](Article%20R121-40.md)
+- [Article R121-41](Article%20R121-41.md)
+- [Article R121-42](Article%20R121-42.md)

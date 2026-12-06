@@ -1,0 +1,16 @@
+# Section 3 : Attributions des maires et adjoints
+
+- [Article L122-19](Article%20L122-19.md)
+- [Article L122-19-1](Article%20L122-19-1.md)
+- [Article L122-20](Article%20L122-20.md)
+- [Article L122-21](Article%20L122-21.md)
+- [Article L122-22](Article%20L122-22.md)
+- [Article L122-23](Article%20L122-23.md)
+- [Article L122-23-1](Article%20L122-23-1.md)
+- [Article L122-24](Article%20L122-24.md)
+- [Article L122-25](Article%20L122-25.md)
+- [Article L122-25-1](Article%20L122-25-1.md)
+- [Article L122-26](Article%20L122-26.md)
+- [Article L122-27](Article%20L122-27.md)
+- [Article L122-28](Article%20L122-28.md)
+- [Article L122-28-1](Article%20L122-28-1.md)

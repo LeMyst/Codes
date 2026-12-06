@@ -1,0 +1,8 @@
+# Article R122-10-1
+
+Les décisions prises par le maire par délégation du conseil municipal ou par un adjoint ou un conseiller municipal par subdélégation sont inscrites dans le registre des délibérations par ordre de date, dans les conditions prévues à l'article R. 121-8.
+
+Les feuillets sur lesquels sont transcrites ces décisions portent les mentions du nom de la commune et de la nature de ces actes.
+
+NOTA:
+Conformément à l’article 20 du décret n° 2021-1311 du 7 octobre 2021, ces dispositions entrent en vigueur le 1<sup>er</sup> juillet 2022.

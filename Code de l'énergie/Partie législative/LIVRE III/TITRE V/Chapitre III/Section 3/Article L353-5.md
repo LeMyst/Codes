@@ -1,0 +1,7 @@
+# Article L353-5
+
+Le schéma directeur de développement des infrastructures de recharges ouvertes au public pour les véhicules électriques et les véhicules hybrides rechargeables définit les priorités de l'action des autorités locales afin de parvenir à une offre de recharge suffisante pour les véhicules électriques et hybrides rechargeables pour le trafic local et le trafic de transit. Ce schéma veille à assurer un maillage équilibré et accessible des infrastructures de recharge ouvertes au public pour les véhicules électriques dans les territoires comprenant des zones de montagne, au sens de l'article 3 de la loi n° 85-30 du 9 janvier 1985 relative au développement et à la protection de la montagne, en tenant compte des spécificités géographiques, climatiques et touristiques de ces territoires, notamment en favorisant les solutions de recharge rapide, et des besoins des véhicules utilitaires.
+
+Ce schéma est élaboré en concertation avec le ou les gestionnaires de réseau de distribution concernés et avec les autorités organisatrices de la mobilité mentionnées aux articles L. 1231-1 et L. 1231-3 du code des transports lorsqu'elles ne sont pas chargées de son élaboration et, en Ile-de-France, avec l'autorité mentionnée à l'article L. 1241-1 du même code, avec la région ainsi qu'avec les gestionnaires de voiries concernés.
+
+Un décret en Conseil d'Etat précise le contenu du schéma et les modalités d'application du présent article.

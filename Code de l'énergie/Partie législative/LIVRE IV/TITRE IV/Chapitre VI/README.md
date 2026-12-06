@@ -1,0 +1,16 @@
+# Chapitre VI : Les dispositions particulières relatives à la vente de biogaz
+
+- [Section 1 : Le bilan carbone](Section%201/README.md)
+- [Section 2 : La vente de biogaz](Section%202/README.md)
+- [Section 3 : L'obligation d'achat](Section%203/README.md)
+- [Section 4 : Le complément de rémunération](Section%204/README.md)
+- [Section 5 : Les garanties d'origine de biogaz](Section%205/README.md)
+- [Section 6 : Investissement participatif dans les projets de production de biogaz](Section%206/README.md)
+- [Section 7 : Le contrat d'expérimentation](Section%207/README.md)
+- [Section 8 : Critères de durabilité et de réduction des émissions de gaz à effet de serre](Section%208/README.md)
+- [Section 9 : Les certificats de production de biogaz](Section%209/README.md)
+- [Section 10 : Les sanctions administratives](Section%2010/README.md)
+- [Section 11 : Information préalable des collectivités territoriales sur certaines installations de production de biogaz](Section%2011/README.md)
+- [Section 12 : Portail national du biogaz](Section%2012/README.md)
+- [Section 13 : Contribution au partage territorial de la valeur](Section%2013/README.md)
+- [Section 14 : Fonds de garantie pour le développement de projets de biogaz](Section%2014/README.md)

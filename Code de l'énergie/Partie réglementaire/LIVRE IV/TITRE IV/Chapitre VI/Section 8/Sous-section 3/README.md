@@ -1,0 +1,16 @@
+# Sous-section 3 : Durée et date d'effet du contrat d'achat
+
+- [Article R446-61](Article%20R446-61.md)
+- [Article R446-62](Article%20R446-62.md)
+- [Article R446-63](Article%20R446-63.md)
+- [Article R446-64](Article%20R446-64.md)
+- [Article R446-65](Article%20R446-65.md)
+- [Article R446-66](Article%20R446-66.md)
+- [Article R446-67](Article%20R446-67.md)
+- [Article R446-68](Article%20R446-68.md)
+- [Article R446-69](Article%20R446-69.md)
+- [Article R446-70](Article%20R446-70.md)
+- [Article R446-71](Article%20R446-71.md)
+- [Article R446-72](Article%20R446-72.md)
+- [Article R446-73](Article%20R446-73.md)
+- [Article R446-74](Article%20R446-74.md)

@@ -1,0 +1,16 @@
+# Section 3 : Garanties d'origine de gaz renouvelable injecté dans le réseau de gaz naturel
+
+- [Article L445-3](Article%20L445-3.md)
+- [Article L445-4](Article%20L445-4.md)
+- [Article L445-5](Article%20L445-5.md)
+- [Article L445-6](Article%20L445-6.md)
+- [Article L445-7](Article%20L445-7.md)
+- [Article L445-8](Article%20L445-8.md)
+- [Article L445-9](Article%20L445-9.md)
+- [Article L445-10](Article%20L445-10.md)
+- [Article L445-11](Article%20L445-11.md)
+- [Article L445-12](Article%20L445-12.md)
+- [Article L445-13](Article%20L445-13.md)
+- [Article L445-14](Article%20L445-14.md)
+- [Article L445-15](Article%20L445-15.md)
+- [Article L445-16](Article%20L445-16.md)

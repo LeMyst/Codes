@@ -1,0 +1,6 @@
+# Article L446-28
+
+Les opérateurs économiques qui prennent part à la chaîne visée à l'article L. 281-2 de production de biogaz pour les installations mentionnées à l'article L. 446-27 doivent être en mesure de justifier que les critères de durabilité et de réduction des émissions de gaz à effet de serre ont été respectés.
+
+NOTA:
+Conformément à l’article 8 de l’ordonnance n° 2021-235 du 3 mars 2021, ces dispositions entrent en vigueur le 1er juillet 2021.

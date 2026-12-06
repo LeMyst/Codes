@@ -1,0 +1,11 @@
+# Section 2 : Contrôle de la régularité des demandes de certificats d'économies d'énergie et de la délivrance des certificats d'économies d'énergie (articles R. 222-3 à R. 222-12)
+
+- [Article R222-3](Article%20R222-3.md)
+- [Article R222-4](Article%20R222-4.md)
+- [Article R222-4-1](Article%20R222-4-1.md)
+- [Article R222-5](Article%20R222-5.md)
+- [Article R222-6](Article%20R222-6.md)
+- [Article R222-7](Article%20R222-7.md)
+- [Article R222-8](Article%20R222-8.md)
+- [Article R222-10](Article%20R222-10.md)
+- [Article R222-12](Article%20R222-12.md)

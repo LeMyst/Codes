@@ -1,0 +1,15 @@
+# Sous-section 4 : Fonctionnement et service.
+
+- [Article L112-22](Article%20L112-22.md)
+- [Article L112-22-1](Article%20L112-22-1.md)
+- [Article L112-22-2](Article%20L112-22-2.md)
+- [Article L112-22-3](Article%20L112-22-3.md)
+- [Article L112-22-4](Article%20L112-22-4.md)
+- [Article L112-22-5](Article%20L112-22-5.md)
+- [Article L112-22-6](Article%20L112-22-6.md)
+- [Article L112-22-7](Article%20L112-22-7.md)
+- [Article L112-22-8](Article%20L112-22-8.md)
+- [Article L112-23](Article%20L112-23.md)
+- [Article L112-24](Article%20L112-24.md)
+- [Article L112-25](Article%20L112-25.md)
+- [Article L112-26](Article%20L112-26.md)

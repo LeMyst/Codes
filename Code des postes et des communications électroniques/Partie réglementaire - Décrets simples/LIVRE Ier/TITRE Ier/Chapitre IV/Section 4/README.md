@@ -1,0 +1,16 @@
+# Section 4 : Journaux et écrits périodiques.
+
+- [Article D18](Article%20D18.md)
+- [Article D19](Article%20D19.md)
+- [Article D19-2](Article%20D19-2.md)
+- [Article D19-3](Article%20D19-3.md)
+- [Article D19-4](Article%20D19-4.md)
+- [Article D19-5](Article%20D19-5.md)
+- [Article D19-6](Article%20D19-6.md)
+- [Article D20](Article%20D20.md)
+- [Article D21](Article%20D21.md)
+- [Article D25](Article%20D25.md)
+- [Article D27](Article%20D27.md)
+- [Article D27-1](Article%20D27-1.md)
+- [Article D27-2](Article%20D27-2.md)
+- [Article D28](Article%20D28.md)

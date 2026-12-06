@@ -1,0 +1,6 @@
+# Article L621-27
+
+L'autorisation de recherches minières vaut, selon le cas, autorisation ou déclaration au titre de l'article L. 214-3 du code de l'environnement.
+
+NOTA:
+Conformément au I de l’article 14 de l’ordonnance n° 2022-537 du 13 avril 2022 dans sa rédaction de l'ordonnance n° 2022-1423 du 10 novembre 2022, ces dispositions entrent en vigueur à la date de publication du décret pris pour leur application et au plus tard le 1er juillet 2024.

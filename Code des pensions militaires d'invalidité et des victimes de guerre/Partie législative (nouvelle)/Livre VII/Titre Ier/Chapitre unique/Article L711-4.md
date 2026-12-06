@@ -1,0 +1,8 @@
+# Article L711-4
+
+L'audience est publique. Toutefois, la juridiction, sur la demande de l'intéressé, peut ordonner que les débats auront lieu à huis clos.
+
+NOTA:
+Conformément à l'article 51 V de la loi n° 2018-607 du 13 juillet 2018, les présentes dispositions entrent en vigueur à une date fixée par décret, et au plus tard le 1er janvier 2020. A cette date, les procédures en cours devant les tribunaux des pensions et celles en cours devant les cours régionales des pensions et les cours des pensions sont transférées en l'état, respectivement, aux tribunaux administratifs et aux cours administratives d'appel territorialement compétents, sans qu'il y ait lieu de renouveler les actes, formalités et jugements régulièrement intervenus antérieurement.
+
+Conformément à l’article 6 du décret n° 2018-1291 du 28 décembre 2018 : Les dispositions du I de l'article 51 de la loi n° 2018-607 du 13 juillet 2018 entrent en vigueur le 1er novembre 2019.

@@ -1,0 +1,4 @@
+# Article L360-6
+
+Le fonctionnaire accomplissant une mission de coopération bénéficie d'un déroulement normal de carrière dans son corps, son cadre d'emplois ou son emploi d'origine. Dans les mêmes conditions que les autres fonctionnaires de son corps, de son cadre d'emplois ou de son emploi d'origine, il concourt selon ses mérites et compte tenu des services accomplis en coopération, pour la nomination dans les corps, cadres d'emplois et emplois auxquels cette appartenance lui permet d'accéder.\
+Le temps effectivement passé hors du territoire national au titre d'une mission de coopération donne au fonctionnaire droit à une majoration d'ancienneté pour le calcul de l'ancienneté requise au titre de l'avancement de grade et d'échelon, selon des modalités déterminant notamment la quotité, les limites et les conditions d'octroi de cette majoration.

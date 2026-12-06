@@ -1,0 +1,5 @@
+# Article L341-4
+
+Les fonctionnaires occupant, lorsqu'ils atteignent la limite d'âge qui leur est applicable, un des emplois supérieurs mentionnés à l'article L. 341-1 peuvent être, à titre exceptionnel, dans l'intérêt du service et avec leur accord, maintenus dans cet emploi pour une durée maximale de deux ans, par une décision prise dans les mêmes formes que leur nomination. Cette décision fixe la durée du maintien dans les fonctions, auquel il peut être mis fin à tout moment.\
+Pour les fonctionnaires occupant un des emplois supérieurs participant directement à la défense des intérêts fondamentaux de la Nation et figurant sur une liste déterminée, la durée maximale mentionnée au premier alinéa du présent article peut, lorsque l'autorité de nomination le juge nécessaire pour assurer la continuité de l'action de l'Etat, être, dans les mêmes conditions, prolongée d'une année supplémentaire.\
+La radiation des cadres et la liquidation de la pension des fonctionnaires maintenus dans leur emploi en application du présent article sont différées à la date de cessation de leur prolongation d'activité.

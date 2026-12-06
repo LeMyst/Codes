@@ -1,0 +1,3 @@
+# Article L326-3
+
+Le conjoint ou le partenaire lié par un pacte civil de solidarité d'un agent civil relevant du ministère de la défense, d'un fonctionnaire des services actifs et scientifiques de la police nationale, d'un membre du personnel administratif et spécialisé relevant du ministère de l'intérieur ou d'un agent des douanes décédé dans l'exercice de ses fonctions peut être, à titre exceptionnel, recruté sans concours dans un corps de fonctionnaires de la catégorie B du ministère dont le conjoint ou le partenaire décédé relevait, sous réserve de remplir les critères d'accès à cette catégorie.

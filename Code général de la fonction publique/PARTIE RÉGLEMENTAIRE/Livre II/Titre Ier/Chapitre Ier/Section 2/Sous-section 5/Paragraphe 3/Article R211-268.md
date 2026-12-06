@@ -1,0 +1,6 @@
+# Article R211-268
+
+Le vote par procuration n'est pas admis pour l'élection des représentants du personnel au sein d'une commission administrative paritaire.
+
+NOTA:
+Conformément au premier alinéa de l'article 30 du décret n° 2024-1038 du 6 novembre 2024, ces dispositions entrent en vigueur le premier jour du troisième mois qui suit celui de sa publication, soit le 1er février 2025.

@@ -1,0 +1,6 @@
+# Article R132-12
+
+Le ministre chargé de la fonction publique présente chaque année au Conseil commun de la fonction publique les bilans mentionnés aux articles R. 132-9 et R. 132-11. Ces informations sont accessibles sur le site de communication en ligne du ministère.
+
+NOTA:
+Conformément au premier alinéa de l'article 30 du décret n° 2024-1038 du 6 novembre 2024, ces dispositions entrent en vigueur le premier jour du troisième mois qui suit celui de sa publication, soit le 1er février 2025.

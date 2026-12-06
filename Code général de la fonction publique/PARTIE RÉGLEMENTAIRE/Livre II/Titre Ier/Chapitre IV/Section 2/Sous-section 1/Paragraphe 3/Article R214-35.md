@@ -1,0 +1,6 @@
+# Article R214-35
+
+Les modalités d'application des dispositions des articles R. 214-32 à R. 214-34 sont fixées par arrêté des ministres chargés de la santé et des affaires sociales.
+
+NOTA:
+Conformément au premier alinéa de l'article 30 du décret n° 2024-1038 du 6 novembre 2024, ces dispositions entrent en vigueur le premier jour du troisième mois qui suit celui de sa publication, soit le 1er février 2025.

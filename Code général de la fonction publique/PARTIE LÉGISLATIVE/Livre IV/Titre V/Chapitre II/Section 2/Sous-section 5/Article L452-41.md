@@ -1,0 +1,4 @@
+# Article L452-41
+
+En sus des missions mentionnées aux sous-sections 1 et 2, les centres de gestion peuvent assurer, à la demande des collectivités et établissements mentionnés à l'article L. 452-1 et situés dans leur ressort territorial, toute tâche en matière de retraite et d'invalidité des agents.\
+Les centres de gestion sont habilités à recueillir, traiter et transmettre aux régimes de retraite, pour le compte des collectivités territoriales et de leurs établissements publics, les données relatives à la carrière et aux cotisations des agents. Ils apportent leur concours aux régimes de retraite pour la mise en œuvre du droit à l'information des actifs sur leurs droits à la retraite. Les modalités de ces interventions et les conditions de contribution financière par les régimes de retraite sont fixées par des conventions conclues avec les centres de gestion.

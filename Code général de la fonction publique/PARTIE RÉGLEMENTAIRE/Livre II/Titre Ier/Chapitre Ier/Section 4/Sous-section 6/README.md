@@ -1,0 +1,16 @@
+# Sous-section 6 : Dépouillement et proclamation des résultats
+
+- [Article R211-437](Article%20R211-437.md)
+- [Article R211-438](Article%20R211-438.md)
+- [Article R211-439](Article%20R211-439.md)
+- [Article R211-440](Article%20R211-440.md)
+- [Article R211-441](Article%20R211-441.md)
+- [Article R211-442](Article%20R211-442.md)
+- [Article R211-443](Article%20R211-443.md)
+- [Article R211-444](Article%20R211-444.md)
+- [Article R211-445](Article%20R211-445.md)
+- [Article R211-446](Article%20R211-446.md)
+- [Article R211-447](Article%20R211-447.md)
+- [Article R211-448](Article%20R211-448.md)
+- [Article R211-449](Article%20R211-449.md)
+- [Article R211-450](Article%20R211-450.md)

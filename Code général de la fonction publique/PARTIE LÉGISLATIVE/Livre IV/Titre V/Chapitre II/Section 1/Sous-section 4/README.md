@@ -1,0 +1,16 @@
+# Sous-section 4 : Régime administratif et financier
+
+- [Article L452-24](Article%20L452-24.md)
+- [Article L452-24-1](Article%20L452-24-1.md)
+- [Article L452-24-2](Article%20L452-24-2.md)
+- [Article L452-24-3](Article%20L452-24-3.md)
+- [Article L452-24-4](Article%20L452-24-4.md)
+- [Article L452-25](Article%20L452-25.md)
+- [Article L452-26](Article%20L452-26.md)
+- [Article L452-27](Article%20L452-27.md)
+- [Article L452-28](Article%20L452-28.md)
+- [Article L452-29](Article%20L452-29.md)
+- [Article L452-30](Article%20L452-30.md)
+- [Article L452-31](Article%20L452-31.md)
+- [Article L452-32](Article%20L452-32.md)
+- [Article L452-33](Article%20L452-33.md)

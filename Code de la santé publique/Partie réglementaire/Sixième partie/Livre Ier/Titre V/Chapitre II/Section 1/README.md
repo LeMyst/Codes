@@ -1,0 +1,15 @@
+# Section 1 : Statut des praticiens hospitaliers
+
+- [Sous-section 1 : Dispositions générales.](Sous-section%201/README.md)
+- [Sous-section 2 : Recrutement, nomination et affectation](Sous-section%202/README.md)
+- [Sous-section 4 : Avancement.](Sous-section%204/README.md)
+- [Sous-section 5 : Rémunération.](Sous-section%205/README.md)
+- [Sous-section 6 : Exercice de fonctions - Positions](Sous-section%206/README.md)
+- [Sous-section 7 : Droit syndical.](Sous-section%207/README.md)
+- [Sous-section 8 : Discipline.](Sous-section%208/README.md)
+- [Sous-section 9 : Insuffisance professionnelle.](Sous-section%209/README.md)
+- [Sous-section 10 : Cessation progressive d'exercice.](Sous-section%2010/README.md)
+- [Sous-section 11 : Cessation de fonctions.](Sous-section%2011/README.md)
+- [Sous-section 12 : Concours national.](Sous-section%2012/README.md)
+- [Sous-section 13 : Conseil de discipline](Sous-section%2013/README.md)
+- [Sous-section 14 : Limite d'âge et prolongation d'activité](Sous-section%2014/README.md)

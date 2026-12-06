@@ -1,0 +1,15 @@
+# Paragraphe 5 : Exercice de la profession.
+
+- [Article R4113-70](Article%20R4113-70.md)
+- [Article R4113-71](Article%20R4113-71.md)
+- [Article R4113-72](Article%20R4113-72.md)
+- [Article R4113-73](Article%20R4113-73.md)
+- [Article R4113-74](Article%20R4113-74.md)
+- [Article R4113-75](Article%20R4113-75.md)
+- [Article R4113-76](Article%20R4113-76.md)
+- [Article R4113-77](Article%20R4113-77.md)
+- [Article R4113-78](Article%20R4113-78.md)
+- [Article R4113-79](Article%20R4113-79.md)
+- [Article R4113-80](Article%20R4113-80.md)
+- [Article R4113-81](Article%20R4113-81.md)
+- [Article R4113-82](Article%20R4113-82.md)

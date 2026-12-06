@@ -1,0 +1,18 @@
+# Chapitre III : Comités de protection des personnes et autorité compétente
+
+- [Article L1123-1](Article%20L1123-1.md)
+- [Article L1123-1-1](Article%20L1123-1-1.md)
+- [Article L1123-2](Article%20L1123-2.md)
+- [Article L1123-3](Article%20L1123-3.md)
+- [Article L1123-5](Article%20L1123-5.md)
+- [Article L1123-6](Article%20L1123-6.md)
+- [Article L1123-7](Article%20L1123-7.md)
+- [Article L1123-7-1](Article%20L1123-7-1.md)
+- [Article L1123-7-2](Article%20L1123-7-2.md)
+- [Article L1123-8](Article%20L1123-8.md)
+- [Article L1123-9](Article%20L1123-9.md)
+- [Article L1123-10](Article%20L1123-10.md)
+- [Article L1123-11](Article%20L1123-11.md)
+- [Article L1123-12](Article%20L1123-12.md)
+- [Article L1123-13](Article%20L1123-13.md)
+- [Article L1123-14](Article%20L1123-14.md)

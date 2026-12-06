@@ -1,0 +1,3 @@
+# Article R5141-14
+
+Les décisions d'octroi, de refus, de modification, de suspension ou de retrait d'autorisation de mise sur le marché ou d'enregistrement de médicaments vétérinaires mentionnés aux articles L. 5141-5-1 et L. 5141-9 sont rendues publiques par extrait sur le site internet de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail. Les décisions d'octroi d'autorisation de mise sur le marché sont accompagnées du résumé des caractéristiques du produit correspondant et du rapport public de l'évaluation, comprenant les motifs justifiant la décision, à l'exclusion de toute information présentant un caractère de confidentialité industrielle ou commerciale.

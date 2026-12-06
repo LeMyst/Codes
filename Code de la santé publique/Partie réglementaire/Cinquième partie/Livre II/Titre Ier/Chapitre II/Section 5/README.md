@@ -1,0 +1,15 @@
+# Section 5 : Règles particulières de traçabilité applicables aux dispositifs implantables
+
+- [Article R5212-33](Article%20R5212-33.md)
+- [Article R5212-34](Article%20R5212-34.md)
+- [Article R5212-35](Article%20R5212-35.md)
+- [Article R5212-36](Article%20R5212-36.md)
+- [Article R5212-37](Article%20R5212-37.md)
+- [Article R5212-38](Article%20R5212-38.md)
+- [Article R5212-39](Article%20R5212-39.md)
+- [Article R5212-40](Article%20R5212-40.md)
+- [Article R5212-41](Article%20R5212-41.md)
+- [Article R5212-42](Article%20R5212-42.md)
+- [Article R5212-43](Article%20R5212-43.md)
+- [Article R5212-44](Article%20R5212-44.md)
+- [Article R5212-45](Article%20R5212-45.md)

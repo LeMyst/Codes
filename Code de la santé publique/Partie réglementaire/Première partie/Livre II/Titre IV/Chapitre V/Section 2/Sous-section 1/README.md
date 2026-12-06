@@ -1,0 +1,5 @@
+# Sous-section 1 : Dispositions relatives à l'importation et à l'exportation des éléments ou produits du corps humain mentionnés à l'article R. 1245-1, en provenance ou à destination des pays tiers à l'Union européenne et à l'Espace économique européen
+
+- [Paragraphe 1 : Procédure d'autorisation d'importation et d'exportation des éléments ou produits du corps humain mentionnés à l'article R. 1245-1 à des fins thérapeutiques prévue aux premiers et troisième alinéas du II de l'article L. 1245-5](Paragraphe%201/README.md)
+- [Paragraphe 2 : Procédure d'autorisation d'importation et d'exportation des éléments ou produits du corps humain mentionnés à l'article R. 1245-1, dans les situations relevant de l'urgence prévues au III de l'article L. 1245-5](Paragraphe%202/README.md)
+- [Paragraphe 3 : Procédure d'autorisation d'importation des éléments ou produits du corps humain mentionnés à l'article R. 1245-1, pour l'usage personnel d'un ou plusieurs receveurs prévue au deuxième alinéa du II de l'article L. 1245-5](Paragraphe%203/README.md)

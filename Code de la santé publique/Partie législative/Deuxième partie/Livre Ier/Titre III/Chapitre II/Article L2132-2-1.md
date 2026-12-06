@@ -1,0 +1,10 @@
+# Article L2132-2-1
+
+A partir de l'année qui suit leur troisième anniversaire, les enfants sont obligatoirement soumis à un examen bucco-dentaire de prévention annuel réalisé par un chirurgien-dentiste ou un médecin qualifié en stomatologie. Cette obligation est réputée remplie lorsque le chirurgien-dentiste ou un médecin qualifié en stomatologie atteste sur le carnet de santé mentionné à l'article L. 2132-1 de la réalisation des examens dispensés.
+
+Dans l'année qui suit leur dix-huitième anniversaire et jusqu'à l'année qui suit leur vingt-quatrième anniversaire, les assurés bénéficient d'un examen bucco-dentaire de prévention annuel réalisé par un chirurgien-dentiste ou un médecin qualifié en stomatologie.
+
+Un accord conventionnel interprofessionnel mentionné à l'article L. 162-14-1 du code de la sécurité sociale ou les conventions mentionnées aux articles L. 162-5 et L. 162-9 du même code déterminent pour les médecins qualifiés en stomatologie et pour les chirurgiens-dentistes la nature, les modalités et les conditions de mise en oeuvre de ces examens. Celles-ci concernent notamment l'information des personnes concernées, la qualité des examens, le suivi des personnes et la transmission des informations nécessaires à l'évaluation du programme de prévention dans le respect des dispositions de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés. A défaut d'accord sur la nature, les modalités et les conditions de mise en œuvre de ces examens et sur la prise en charge des soins consécutifs, ces dernières sont définies par arrêté des ministres chargés de la santé et de la sécurité sociale.
+
+NOTA:
+Conformément au III de l'article 63 de la loi n° 2025-199 du 28 février 2025, ces dispositions et l'ensemble des mesures afférentes prévues aux articles 24.1 à 24.2.1.4 du sous-titre I du titre III et à l'article 28 du sous-titre II du titre III de la convention nationale organisant les rapports entre les chirurgiens-dentistes libéraux et l'assurance maladie publiée au Journal officiel du 25 août 2023 sont applicables à compter du 1er avril 2025.

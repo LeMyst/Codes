@@ -1,0 +1,10 @@
+# Article L5122-15
+
+La publicité ou la propagande, sous quelque forme que ce soit, relative aux objets, appareils et méthodes, présentés comme favorisant le diagnostic, la prévention ou le traitement des maladies, des affections relevant de la pathologie chirurgicale et des dérèglements physiologiques, le diagnostic ou la modification de l'état physique ou physiologique, la restauration, la correction ou la modification des fonctions organiques, peut être interdite par l'Agence nationale de sécurité du médicament et des produits de santé, lorsqu'il n'est pas établi que lesdits objets, appareils et méthodes possèdent les propriétés annoncées. L'Agence nationale de sécurité du médicament et des produits de santé peut aussi soumettre cette publicité ou propagande à l'obligation de mentionner les avertissements et précautions d'emplois nécessaires à l'information du consommateur.
+
+L'interdiction est prononcée après que le fabricant, importateur ou distributeur desdits objets et appareils ou le promoteur desdites méthodes ait été appelé à présenter ses observations. Elle prend effet trois semaines après sa publication au Journal officiel. Elle est alors opposable au fabricant, importateur, distributeur ou promoteur, ainsi qu'aux personnes qui sollicitent ou font solliciter la publicité ou la propagande interdite et aux agents de publicité ou de diffusion.
+
+NOTA:
+Loi n° 2011-2012 du 29 décembre 2011 article 41 III : Les présentes dispositions entrent en vigueur à une date prévue par le décret pris pour leur application et au plus tard le 1er août 2012. Dès cette entrée en vigueur, l'Agence nationale de sécurité du médicament et des produits de santé exerce l'ensemble des droits et supporte l'ensemble des obligations de l'Agence française de sécurité sanitaire des produits de santé. Jusqu'à l'entrée en vigueur de ces dispositions, les compétences et pouvoirs que la présente loi attribue à l'Agence nationale de sécurité du médicament et des produits de santé sont exercés par l'Agence française de sécurité sanitaire des produits de santé.
+
+Le décret n° 2012-597 du 27 avril 2012 est entré en vigueur le 1er mai 2012.

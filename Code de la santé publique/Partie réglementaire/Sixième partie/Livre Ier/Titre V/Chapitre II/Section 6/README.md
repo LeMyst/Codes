@@ -1,0 +1,16 @@
+# Section 6 : Statut des praticiens attachés
+
+- [Sous-section 1 : Dispositions générales.](Sous-section%201/README.md)
+- [Sous-section 2 : Recrutement.](Sous-section%202/README.md)
+- [Sous-section 3 : Obligations de service.](Sous-section%203/README.md)
+- [Sous-section 4 : Recrutement.](Sous-section%204/README.md)
+- [Sous-section 5 : Avancement.](Sous-section%205/README.md)
+- [Sous-section 6 : Rémunération.](Sous-section%206/README.md)
+- [Sous-section 7 : Exercice des fonctions.](Sous-section%207/README.md)
+- [Sous-section 8 : Droit syndical.](Sous-section%208/README.md)
+- [Sous-section 9 : Garanties disciplinaires.](Sous-section%209/README.md)
+- [Sous-section 10 : Insuffisance professionnelle.](Sous-section%2010/README.md)
+- [Sous-section 11 : Cessation de fonctions.](Sous-section%2011/README.md)
+- [Sous-section 12 : Praticiens attachés associés.](Sous-section%2012/README.md)
+- [Sous-section 13 : Limite d'âge et prolongation d'activité](Sous-section%2013/README.md)
+- [Article R6152-600](Article%20R6152-600.md)

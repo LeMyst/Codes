@@ -1,0 +1,17 @@
+# Section 2 : Fonctions hospitalières des étudiants en médecine.
+
+- [Article R6153-46](Article%20R6153-46.md)
+- [Article R6153-47](Article%20R6153-47.md)
+- [Article R6153-47-1](Article%20R6153-47-1.md)
+- [Article R6153-51](Article%20R6153-51.md)
+- [Article R6153-52](Article%20R6153-52.md)
+- [Article R6153-53](Article%20R6153-53.md)
+- [Article R6153-54](Article%20R6153-54.md)
+- [Article R6153-55](Article%20R6153-55.md)
+- [Article R6153-57](Article%20R6153-57.md)
+- [Article R6153-58](Article%20R6153-58.md)
+- [Article D6153-58-1](Article%20D6153-58-1.md)
+- [Article R6153-59](Article%20R6153-59.md)
+- [Article R6153-60](Article%20R6153-60.md)
+- [Article R6153-62](Article%20R6153-62.md)
+- [Article R6153-62-1](Article%20R6153-62-1.md)

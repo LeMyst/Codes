@@ -1,0 +1,8 @@
+# Article L4234-5
+
+Les praticiens appelés à comparaître devant la chambre de discipline peuvent se faire assister par un confrère de leur choix ou par un avocat inscrit au barreau.
+
+La chambre de discipline ne peut statuer que si la majorité des membres en exercice assistent à la séance. Si le quorum n'est pas atteint, le président procède à une nouvelle convocation des membres de la chambre de discipline du conseil ; quel que soit le nombre de ceux-ci présents à la nouvelle réunion, les décisions qui sont prises sont valables. En cas de partage égal des voix, celle du président est prépondérante.
+
+NOTA:
+Conformément à l'article 19 de l'ordonnance n° 2017-192 du 16 février 2017, ces dispositions entrent en vigueur à compter des prochains renouvellements de chacun des conseils de l'ordre suivant la publication de ladite ordonnance.

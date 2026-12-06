@@ -1,0 +1,15 @@
+# Paragraphe 1 : Devoirs généraux
+
+- [Article R4312-67](Article%20R4312-67.md)
+- [Article R4312-68](Article%20R4312-68.md)
+- [Article R4312-68-1](Article%20R4312-68-1.md)
+- [Article R4312-69](Article%20R4312-69.md)
+- [Article R4312-70](Article%20R4312-70.md)
+- [Article R4312-71](Article%20R4312-71.md)
+- [Article R4312-72](Article%20R4312-72.md)
+- [Article R4312-73](Article%20R4312-73.md)
+- [Article R4312-74](Article%20R4312-74.md)
+- [Article R4312-75](Article%20R4312-75.md)
+- [Article R4312-76](Article%20R4312-76.md)
+- [Article R4312-77](Article%20R4312-77.md)
+- [Article R4312-78](Article%20R4312-78.md)

@@ -1,0 +1,15 @@
+# Paragraphe 2 : Cessions et transmissions de parts sociales
+
+- [Article R4381-52](Article%20R4381-52.md)
+- [Article R4381-53](Article%20R4381-53.md)
+- [Article R4381-54](Article%20R4381-54.md)
+- [Article R4381-55](Article%20R4381-55.md)
+- [Article R4381-56](Article%20R4381-56.md)
+- [Article R4381-57](Article%20R4381-57.md)
+- [Article R4381-58](Article%20R4381-58.md)
+- [Article R4381-59](Article%20R4381-59.md)
+- [Article R4381-60](Article%20R4381-60.md)
+- [Article R4381-61](Article%20R4381-61.md)
+- [Article R4381-62](Article%20R4381-62.md)
+- [Article R4381-63](Article%20R4381-63.md)
+- [Article R4381-64](Article%20R4381-64.md)

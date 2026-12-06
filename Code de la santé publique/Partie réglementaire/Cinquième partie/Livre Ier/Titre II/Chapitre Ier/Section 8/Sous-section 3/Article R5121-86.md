@@ -1,0 +1,6 @@
+# Article R5121-86
+
+L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut réserver sa prescription aux médecins mentionnés à l'article R. 5121-85 qui possèdent une qualification reconnue dans les conditions prévues à l'article R. 5121-91. L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre du 1° du II de l'article L. 5121-12 ou l'autorisation d'accès compassionnel au titre du II de l'article L. 5121-12-1 ou le cadre de prescription compassionnelle au titre du III de l'article L. 5121-12-1 ou l'autorisation d'importation du médicament peut, en outre, prévoir que, pendant tout ou partie du traitement, il doit être administré au cours d'actes de soins ou de diagnostic effectués, sans hospitalisation, dans un établissement de santé ou un établissement de transfusion sanguine autorisé à dispenser des médicaments aux malades qui y sont traités.
+
+NOTA:
+Conformément à l’article 4 du décret n° 2021-869 du 30 juin 2021, ces dispositions entrent en vigueur le 1er juillet 2021 sous réserve des dispositions mentionnées au présent article.

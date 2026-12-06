@@ -1,0 +1,18 @@
+# Sous-section 2 : Organisation et fonctionnement
+
+- [Article R1435-24](Article%20R1435-24.md)
+- [Article R1435-25](Article%20R1435-25.md)
+- [Article R1435-26](Article%20R1435-26.md)
+- [Article R1435-27](Article%20R1435-27.md)
+- [Article R1435-28](Article%20R1435-28.md)
+- [Article R\*1435-28-2](Article%20R1435-28-2.md)
+- [Article R\*1435-28-3](Article%20R1435-28-3.md)
+- [Article R\*1435-28-4](Article%20R1435-28-4.md)
+- [Article R1435-29](Article%20R1435-29.md)
+- [Article R1435-30](Article%20R1435-30.md)
+- [Article R1435-31](Article%20R1435-31.md)
+- [Article R1435-32](Article%20R1435-32.md)
+- [Article R1435-33](Article%20R1435-33.md)
+- [Article R1435-34](Article%20R1435-34.md)
+- [Article R1435-35](Article%20R1435-35.md)
+- [Article R1435-36](Article%20R1435-36.md)

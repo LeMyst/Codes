@@ -1,0 +1,16 @@
+# Section 3 : Règles applicables aux praticiens contractuels
+
+- [Sous-section 1 : Dispositions générales](Sous-section%201/README.md)
+- [Sous-section 2 : Recrutement](Sous-section%202/README.md)
+- [Sous-section 3 : Obligations de service](Sous-section%203/README.md)
+- [Sous-section 4 : Rémunération](Sous-section%204/README.md)
+- [Sous-section 5 : Congés](Sous-section%205/README.md)
+- [Sous-section 6 : Formation](Sous-section%206/README.md)
+- [Sous-section 6 bis : Congé de changement de spécialité](Sous-section%206%20bis/README.md)
+- [Sous-section 6 ter : Option et formation spécialisée transversale](Sous-section%206%20ter/README.md)
+- [Sous-section 7 : Droit syndical](Sous-section%207/README.md)
+- [Sous-section 8 : Discipline](Sous-section%208/README.md)
+- [Sous-section 9 : Insuffisance professionnelle](Sous-section%209/README.md)
+- [Sous-section 10 : Cessation de fonctions](Sous-section%2010/README.md)
+- [Sous-section 11 : Rupture conventionnelle](Sous-section%2011/README.md)
+- [Sous-section 12 : Limite d'âge et prolongation d'activité](Sous-section%2012/README.md)

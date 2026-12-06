@@ -1,0 +1,5 @@
+# Article R5132-5
+
+Lorsque la prescription de médicaments ou de produits destinés à la médecine humaine classés comme stupéfiants ou soumis à la réglementation des stupéfiants ne peut s'effectuer de manière dématérialisée, le prescripteur établit sur papier une prescription répondant à des spécifications techniques fixées par arrêté du ministre chargé de la santé, pris après avis du directeur général de l'Agence nationale de sécurité du médicament et des produits de santé. Il mentionne alors sur l'ordonnance celui des motifs mentionnés à l'article R. 4073-2 justifiant que la prescription soit établie sur ce support.
+
+Toute commande à usage professionnel de médicaments ou produits destinés à la médecine humaine ainsi que toute commande ou prescription de médicaments destinés à la médecine vétérinaire, classés comme stupéfiants, ou soumis à la réglementation des stupéfiants est rédigée sur une ordonnance répondant à des spécifications techniques fixées par l'arrêté mentionné à l'alinéa précédent.

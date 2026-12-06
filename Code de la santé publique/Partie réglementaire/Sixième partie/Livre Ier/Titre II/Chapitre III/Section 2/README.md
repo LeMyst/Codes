@@ -1,0 +1,15 @@
+# Section 2 : Soins critiques
+
+- [Article R6123-33](Article%20R6123-33.md)
+- [Article R6123-34](Article%20R6123-34.md)
+- [Article R6123-34-1](Article%20R6123-34-1.md)
+- [Article R6123-34-2](Article%20R6123-34-2.md)
+- [Article R6123-34-3](Article%20R6123-34-3.md)
+- [Article R6123-34-4](Article%20R6123-34-4.md)
+- [Article R6123-35](Article%20R6123-35.md)
+- [Article R6123-36](Article%20R6123-36.md)
+- [Article R6123-36-1](Article%20R6123-36-1.md)
+- [Article R6123-37](Article%20R6123-37.md)
+- [Article R6123-38](Article%20R6123-38.md)
+- [Article R6123-38-1](Article%20R6123-38-1.md)
+- [Article R6123-38-2](Article%20R6123-38-2.md)

@@ -1,0 +1,12 @@
+# Article D6327-1
+
+Le dispositif d'appui à la coordination des parcours de santé complexes assure, dans le cadre de ses activités d'intérêt général, un service polyvalent à tout professionnel qui le sollicite, pour la réalisation des missions mentionnées aux 1° et 2° de l'article L. 6327-2 afin d'offrir à la personne prise en charge une réponse globale et coordonnée quels que soient son âge, sa pathologie, son handicap ou sa situation.
+
+Ces missions sont réalisées en concertation avec le médecin traitant.
+
+Il participe à la coordination territoriale des acteurs notamment par l'analyse des besoins et la structuration du parcours de santé complexes, par l'appui aux pratiques interprofessionnelles et par le soutien aux initiatives des professionnels.
+
+La personne concernée est informée du recours au dispositif d'appui à la coordination afin qu'elle puisse exercer son droit d'opposition.
+
+NOTA:
+Conformément à l’article 2 du décret n° 2021-295 du 18 mars 2021, les présentes dispositions dans leur rédaction antérieure à l'entrée en vigueur dudit décret, demeurent applicables aux dispositifs d'appui mentionnés au II de l'article 23 de la loi du 24 juillet 2019 susvisée dans les conditions définies à ce même II et au plus tard, jusqu'à la date qu'il fixe.

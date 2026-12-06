@@ -1,0 +1,17 @@
+# Sous-section 4 : Autres substances et préparations stupéfiantes
+
+- [Article R5132-74](Article%20R5132-74.md)
+- [Article R5132-75](Article%20R5132-75.md)
+- [Article R5132-76](Article%20R5132-76.md)
+- [Article R5132-77](Article%20R5132-77.md)
+- [Article R5132-78](Article%20R5132-78.md)
+- [Article R5132-79](Article%20R5132-79.md)
+- [Article R5132-80](Article%20R5132-80.md)
+- [Article R5132-81](Article%20R5132-81.md)
+- [Article R5132-82](Article%20R5132-82.md)
+- [Article R5132-83](Article%20R5132-83.md)
+- [Article R5132-84](Article%20R5132-84.md)
+- [Article R5132-85](Article%20R5132-85.md)
+- [Article R5132-86](Article%20R5132-86.md)
+- [Article R5132-86-1](Article%20R5132-86-1.md)
+- [Article R5132-87](Article%20R5132-87.md)

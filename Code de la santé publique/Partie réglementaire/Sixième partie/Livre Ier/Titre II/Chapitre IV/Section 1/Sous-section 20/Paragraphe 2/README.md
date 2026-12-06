@@ -1,0 +1,18 @@
+# Paragraphe 2 : Activité de radiologie interventionnelle
+
+- [Article D6124-232](Article%20D6124-232.md)
+- [Article D6124-233](Article%20D6124-233.md)
+- [Article D6124-234](Article%20D6124-234.md)
+- [Article D6124-235](Article%20D6124-235.md)
+- [Article D6124-236](Article%20D6124-236.md)
+- [Article D6124-237](Article%20D6124-237.md)
+- [Article D6124-238](Article%20D6124-238.md)
+- [Article D6124-239](Article%20D6124-239.md)
+- [Article D6124-240](Article%20D6124-240.md)
+- [Article D6124-241](Article%20D6124-241.md)
+- [Article D6124-242](Article%20D6124-242.md)
+- [Article D6124-243](Article%20D6124-243.md)
+- [Article D6124-244](Article%20D6124-244.md)
+- [Article D6124-245](Article%20D6124-245.md)
+- [Article D6124-246](Article%20D6124-246.md)
+- [Article D6124-247](Article%20D6124-247.md)

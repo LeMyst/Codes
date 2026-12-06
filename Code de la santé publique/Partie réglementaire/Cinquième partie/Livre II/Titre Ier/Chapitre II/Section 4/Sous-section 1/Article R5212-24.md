@@ -1,0 +1,5 @@
+# Article R5212-24
+
+Dans le cas du contrôle de qualité externe, la remise en conformité des dispositifs est attestée par les résultats conformes d'un second contrôle de qualité réalisé sur le dispositif selon les dispositions prévues à l'article R. 5212-22.
+
+Si, après ce second contrôle, les performances attendues du dispositif ne sont toujours pas atteintes, l'organisme accrédité informe le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé et le directeur général de l'agence régionale de santé dans le ressort de laquelle l'exploitant est établi.

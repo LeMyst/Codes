@@ -1,0 +1,18 @@
+# Sous-section 5 : Approbation, exécution et contrôle de l'état des prévisions de recettes et de dépenses.
+
+- [Article R6145-28](Article%20R6145-28.md)
+- [Article R6145-29](Article%20R6145-29.md)
+- [Article R6145-30](Article%20R6145-30.md)
+- [Article D6145-31](Article%20D6145-31.md)
+- [Article D6145-31-1](Article%20D6145-31-1.md)
+- [Article R6145-32](Article%20R6145-32.md)
+- [Article D6145-33](Article%20D6145-33.md)
+- [Article D6145-34](Article%20D6145-34.md)
+- [Article R6145-35](Article%20R6145-35.md)
+- [Article R6145-36](Article%20R6145-36.md)
+- [Article R6145-37](Article%20R6145-37.md)
+- [Article R6145-38](Article%20R6145-38.md)
+- [Article R6145-39](Article%20R6145-39.md)
+- [Article R6145-40](Article%20R6145-40.md)
+- [Article R6145-42](Article%20R6145-42.md)
+- [Article D6145-42-1](Article%20D6145-42-1.md)

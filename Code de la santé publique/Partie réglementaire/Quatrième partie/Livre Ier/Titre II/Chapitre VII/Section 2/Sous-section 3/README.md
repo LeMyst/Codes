@@ -1,0 +1,16 @@
+# Sous-section 3 : Devoirs des chirurgiens-dentistes en matière de médecine sociale.
+
+- [Article R4127-245](Article%20R4127-245.md)
+- [Article R4127-246](Article%20R4127-246.md)
+- [Article R4127-247](Article%20R4127-247.md)
+- [Article R4127-248](Article%20R4127-248.md)
+- [Article R4127-249](Article%20R4127-249.md)
+- [Article R4127-250](Article%20R4127-250.md)
+- [Article R4127-251](Article%20R4127-251.md)
+- [Article R4127-252](Article%20R4127-252.md)
+- [Article R4127-253](Article%20R4127-253.md)
+- [Article R4127-254](Article%20R4127-254.md)
+- [Article R4127-255](Article%20R4127-255.md)
+- [Article R4127-256](Article%20R4127-256.md)
+- [Article R4127-257](Article%20R4127-257.md)
+- [Article R4127-258](Article%20R4127-258.md)

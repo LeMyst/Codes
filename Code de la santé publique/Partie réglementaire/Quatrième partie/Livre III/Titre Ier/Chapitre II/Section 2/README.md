@@ -1,0 +1,17 @@
+# Section 2 : Devoirs envers les patients
+
+- [Article R4312-10](Article%20R4312-10.md)
+- [Article R4312-11](Article%20R4312-11.md)
+- [Article R4312-12](Article%20R4312-12.md)
+- [Article R4312-13](Article%20R4312-13.md)
+- [Article R4312-14](Article%20R4312-14.md)
+- [Article R4312-15](Article%20R4312-15.md)
+- [Article R4312-16](Article%20R4312-16.md)
+- [Article R4312-17](Article%20R4312-17.md)
+- [Article R4312-18](Article%20R4312-18.md)
+- [Article R4312-19](Article%20R4312-19.md)
+- [Article R4312-20](Article%20R4312-20.md)
+- [Article R4312-21](Article%20R4312-21.md)
+- [Article R4312-22](Article%20R4312-22.md)
+- [Article R4312-23](Article%20R4312-23.md)
+- [Article R4312-24](Article%20R4312-24.md)

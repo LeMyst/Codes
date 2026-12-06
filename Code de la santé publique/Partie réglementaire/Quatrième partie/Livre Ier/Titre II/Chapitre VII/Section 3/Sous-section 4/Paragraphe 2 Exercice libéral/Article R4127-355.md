@@ -1,0 +1,3 @@
+# Article R4127-355
+
+Lors de son installation ou d'une modification de son exercice, la sage-femme peut publier sur tout support des annonces en tenant compte des recommandations émises par le conseil national de l'ordre.

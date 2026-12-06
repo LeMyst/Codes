@@ -1,0 +1,11 @@
+# Article L1235-1
+
+Seuls les établissements de santé autorisés à prélever des organes en application de l'article L. 1233-1 peuvent les exporter à des fins thérapeutiques.
+
+Seuls les établissements de santé autorisés à greffer des organes en application des dispositions de l'article L. 1234-2 peuvent les importer à des fins thérapeutiques.
+
+Seuls peuvent importer ou exporter des organes à des fins scientifiques les organismes autorisés par le ministre chargé de la recherche après avis de l'Agence de la biomédecine.
+
+Par dérogation au troisième alinéa du présent article, le promoteur d'une recherche autorisée en application de l'article L. 1121-4, d'essais cliniques de médicaments régis par le règlement (UE) n° 536/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux essais cliniques de médicaments à usage humain et abrogeant la directive 2001/20/CE, d'investigations cliniques de dispositifs médicaux mentionnés à l'article 1er du règlement (UE) 2017/745 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux, modifiant la directive 2001/83/CE, le règlement (CE) n° 178/2002 et le règlement (CE) n° 1223/2009 et abrogeant les directives du Conseil 90/385/CEE et 93/42/CEE ou d'études des performances de dispositifs médicaux de diagnostic in vitro mentionnés à l'article 1er du règlement (UE) 2017/746 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux de diagnostic in vitro et abrogeant la directive 98/79/CE et la décision 2010/227/UE de la Commission peut, au titre des fins scientifiques expressément visées par ces recherches, essais cliniques, investigations cliniques ou études des performances, et dans le cadre de l'autorisation qui lui a été accordée, importer ou exporter des organes.
+
+Par dérogation au troisième alinéa du présent article, les organismes mentionnés à l'article L. 1243-3 dont la déclaration en application du même article L. 1243-3 n'a pas fait l'objet d'une opposition de l'autorité compétente et ceux mentionnés à l'article L. 1243-4 ayant obtenu l'autorisation prévue au même article L. 1243-4 peuvent, dans le cadre de l'activité déclarée ou autorisée, importer ou exporter des organes à des fins scientifiques.

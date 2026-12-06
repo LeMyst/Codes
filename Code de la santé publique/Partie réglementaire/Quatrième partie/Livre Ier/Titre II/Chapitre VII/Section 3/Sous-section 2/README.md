@@ -1,0 +1,15 @@
+# Sous-section 2 : Devoirs envers les patients
+
+- [Paragraphe 1 : Information et consentement](Paragraphe%201/README.md)
+- [Paragraphe 2 : Protection des patients](Paragraphe%202/README.md)
+- [Article R4127-320](Article%20R4127-320.md)
+- [Article R4127-321](Article%20R4127-321.md)
+- [Article R4127-322](Article%20R4127-322.md)
+- [Article R4127-323](Article%20R4127-323.md)
+- [Article R4127-324](Article%20R4127-324.md)
+- [Article R4127-325](Article%20R4127-325.md)
+- [Article R4127-326](Article%20R4127-326.md)
+- [Article R4127-327](Article%20R4127-327.md)
+- [Article R4127-328](Article%20R4127-328.md)
+- [Article R4127-329](Article%20R4127-329.md)
+- [Article R4127-330](Article%20R4127-330.md)

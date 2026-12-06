@@ -1,0 +1,15 @@
+# Sous-section 4 : Sortie des hospitalisés.
+
+- [Article R1112-56](Article%20R1112-56.md)
+- [Article R1112-57](Article%20R1112-57.md)
+- [Article R1112-58](Article%20R1112-58.md)
+- [Article R1112-59](Article%20R1112-59.md)
+- [Article R1112-60](Article%20R1112-60.md)
+- [Article R1112-61](Article%20R1112-61.md)
+- [Article R1112-62](Article%20R1112-62.md)
+- [Article R1112-63](Article%20R1112-63.md)
+- [Article R1112-64](Article%20R1112-64.md)
+- [Article R1112-65](Article%20R1112-65.md)
+- [Article R1112-66](Article%20R1112-66.md)
+- [Article R1112-67](Article%20R1112-67.md)
+- [Article D1112-67-1](Article%20D1112-67-1.md)

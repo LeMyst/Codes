@@ -1,0 +1,15 @@
+# Section 3 : Distribution et délivrance des produits sanguins labiles
+
+- [Article R1221-17](Article%20R1221-17.md)
+- [Article R1221-18](Article%20R1221-18.md)
+- [Article R1221-19](Article%20R1221-19.md)
+- [Article R1221-19-1](Article%20R1221-19-1.md)
+- [Article D1221-20](Article%20D1221-20.md)
+- [Article R1221-20-1](Article%20R1221-20-1.md)
+- [Article R1221-20-2](Article%20R1221-20-2.md)
+- [Article R1221-20-3](Article%20R1221-20-3.md)
+- [Article R1221-20-4](Article%20R1221-20-4.md)
+- [Article R1221-20-5](Article%20R1221-20-5.md)
+- [Article D1221-20-6](Article%20D1221-20-6.md)
+- [Article D1221-20-7](Article%20D1221-20-7.md)
+- [Article R1221-21](Article%20R1221-21.md)

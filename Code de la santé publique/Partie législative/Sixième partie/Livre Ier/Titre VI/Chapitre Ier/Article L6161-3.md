@@ -1,0 +1,7 @@
+# Article L6161-3
+
+Les comptes certifiés par le commissaire aux comptes des établissements de santé privés ainsi que ceux de leurs organismes gestionnaires sont transmis à l'autorité chargée de la tarification de ces établissements pour les besoins de leur contrôle. Ils sont transmis à l'agence régionale de santé ainsi qu'aux services d'inspection et de contrôle dans le cadre de leurs contrôles, dans des conditions fixées par voie réglementaire. Toutes autres pièces comptables nécessaires au contrôle sont mises à disposition de l'autorité de tarification et, en tant que de besoin, communiquées par celle-ci aux services chargés de l'analyse économique et financière ainsi qu'aux services d'inspection et de contrôle désignés par décret, dans le cadre d'un contrôle de gestion et des comptes qu'ils peuvent exercer sur ces établissements.
+
+Le premier alinéa est applicable, dans les mêmes conditions, à tout organisme, toute société ou tout groupe disposant d'un pouvoir prépondérant de décision ou de gestion dans un établissement de santé privé ou d'un pouvoir de contrôle de celui-ci, au sens de l'article L. 233-3 du code de commerce, ainsi qu'aux structures satellites qui entretiennent des liens juridiques et financiers avec cet établissement, notamment les sociétés civiles immobilières.
+
+Les rapports de certification sont transmis à la Cour des comptes en application des articles L. 132-4 et L. 141-12 du code des juridictions financières.

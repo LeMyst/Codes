@@ -1,0 +1,18 @@
+# Sous-section 2 : Dispositions relatives aux conditions de transmission d'échantillons à des laboratoires de biologie médicale établis dans un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen
+
+- [Article D6221-30](Article%20D6221-30.md)
+- [Article D6221-31](Article%20D6221-31.md)
+- [Article D6221-32](Article%20D6221-32.md)
+- [Article D6221-33](Article%20D6221-33.md)
+- [Article D6221-34](Article%20D6221-34.md)
+- [Article D6221-35](Article%20D6221-35.md)
+- [Article D6221-36](Article%20D6221-36.md)
+- [Article D6221-37](Article%20D6221-37.md)
+- [Article D6221-38](Article%20D6221-38.md)
+- [Article D6221-39](Article%20D6221-39.md)
+- [Article D6221-40](Article%20D6221-40.md)
+- [Article D6221-41](Article%20D6221-41.md)
+- [Article D6221-42](Article%20D6221-42.md)
+- [Article D6221-43](Article%20D6221-43.md)
+- [Article D6221-44](Article%20D6221-44.md)
+- [Article D6221-45](Article%20D6221-45.md)

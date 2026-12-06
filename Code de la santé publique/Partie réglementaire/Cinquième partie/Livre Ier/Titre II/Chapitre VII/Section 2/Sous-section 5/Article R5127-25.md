@@ -1,0 +1,6 @@
+# Article R5127-25
+
+Si les experts sont en désaccord, ils désignent un tiers expert pour les départager. A défaut d'entente pour le choix de ce tiers expert, celui-ci est désigné par le président du tribunal judiciaire. Le tiers expert peut être choisi en dehors des listes officielles.
+
+NOTA:
+Conformément à l’article 9 du décret n° 2019-966 du 18 septembre 2019, les présentes dispositions entrent en vigueur le 1er janvier 2020.

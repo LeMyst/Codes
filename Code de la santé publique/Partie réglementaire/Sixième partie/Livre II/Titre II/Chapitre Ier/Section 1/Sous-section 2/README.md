@@ -1,0 +1,17 @@
+# Sous-section 2 : Laboratoires de biologie médicale établis dans un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen
+
+- [Article D6221-5](Article%20D6221-5.md)
+- [Article D6221-6](Article%20D6221-6.md)
+- [Article D6221-7](Article%20D6221-7.md)
+- [Article D6221-8](Article%20D6221-8.md)
+- [Article D6221-9](Article%20D6221-9.md)
+- [Article D6221-10](Article%20D6221-10.md)
+- [Article D6221-11](Article%20D6221-11.md)
+- [Article D6221-12](Article%20D6221-12.md)
+- [Article D6221-13](Article%20D6221-13.md)
+- [Article D6221-14](Article%20D6221-14.md)
+- [Article D6221-15](Article%20D6221-15.md)
+- [Article D6221-16](Article%20D6221-16.md)
+- [Article D6221-17](Article%20D6221-17.md)
+- [Article D6221-18](Article%20D6221-18.md)
+- [Article D6221-19](Article%20D6221-19.md)

@@ -1,0 +1,12 @@
+# Article L5312-1
+
+L'Agence nationale de sécurité du médicament et des produits de santé peut soumettre à des conditions particulières, restreindre ou suspendre les essais, la fabrication, la préparation, l'importation, l'exploitation, l'exportation, la distribution en gros, le conditionnement, la conservation, la mise sur le marché à titre gratuit ou onéreux, la détention en vue de la vente ou de la distribution à titre gratuit, la publicité, la mise en service, l'utilisation, la prescription, la délivrance ou l'administration d'un produit ou groupe de produits mentionné à l'article L. 5311-1, non soumis à une autorisation ou un enregistrement préalable à sa mise sur le marché, sa mise en service ou son utilisation, lorsque ce produit ou groupe de produits, soit présente ou est soupçonné de présenter, dans les conditions normales d'emploi ou dans des conditions raisonnablement prévisibles, un danger pour la santé humaine, soit est mis sur le marché, mis en service ou utilisé en infraction aux dispositions législatives ou réglementaires qui lui sont applicables. La suspension est prononcée, soit pour une durée n'excédant pas un an en cas de danger ou de suspicion de danger, soit jusqu'à la mise en conformité du produit ou groupe de produits en cas d'infraction aux dispositions législatives ou réglementaires.
+
+L'agence peut interdire ces activités en cas de danger grave ou de suspicion de danger grave pour la santé humaine.
+
+Sauf en cas d'urgence, la personne physique ou morale concernée doit être mise à même de présenter ses observations avant l'intervention des mesures prévues ci-dessus.
+
+NOTA:
+Loi n° 2011-2012 du 29 décembre 2011 article 41 III : Les présentes dispositions entrent en vigueur à une date prévue par le décret pris pour leur application et au plus tard le 1er août 2012. Dès cette entrée en vigueur, l'Agence nationale de sécurité du médicament et des produits de santé exerce l'ensemble des droits et supporte l'ensemble des obligations de l'Agence française de sécurité sanitaire des produits de santé. Jusqu'à l'entrée en vigueur mentionnée au premier alinéa du présent III, les compétences et pouvoirs que la présente loi attribue à l'Agence nationale de sécurité du médicament et des produits de santé sont exercés par l'Agence française de sécurité sanitaire des produits de santé.
+
+Le décret n° 2012-597 du 27 avril 2012 est entré en vigueur le 1er mai 2012.

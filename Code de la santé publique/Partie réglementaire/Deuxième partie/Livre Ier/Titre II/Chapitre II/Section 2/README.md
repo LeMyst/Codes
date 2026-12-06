@@ -1,0 +1,16 @@
+# Section 2 : Normes minimales applicables aux consultations prénatales.
+
+- [Article R2122-4](Article%20R2122-4.md)
+- [Article R2122-5](Article%20R2122-5.md)
+- [Article R2122-6](Article%20R2122-6.md)
+- [Article R2122-7](Article%20R2122-7.md)
+- [Article R2122-8](Article%20R2122-8.md)
+- [Article R2122-9](Article%20R2122-9.md)
+- [Article R2122-10](Article%20R2122-10.md)
+- [Article R2122-11](Article%20R2122-11.md)
+- [Article R2122-12](Article%20R2122-12.md)
+- [Article R2122-13](Article%20R2122-13.md)
+- [Article R2122-14](Article%20R2122-14.md)
+- [Article R2122-15](Article%20R2122-15.md)
+- [Article R2122-16](Article%20R2122-16.md)
+- [Article R2122-17](Article%20R2122-17.md)

@@ -1,0 +1,15 @@
+# Section 3 : Fonctions hospitalières des étudiants en odontologie.
+
+- [Article R6153-63](Article%20R6153-63.md)
+- [Article R6153-64](Article%20R6153-64.md)
+- [Article R6153-64-1](Article%20R6153-64-1.md)
+- [Article R6153-68](Article%20R6153-68.md)
+- [Article R6153-69](Article%20R6153-69.md)
+- [Article R6153-70](Article%20R6153-70.md)
+- [Article R6153-71](Article%20R6153-71.md)
+- [Article R6153-72](Article%20R6153-72.md)
+- [Article D6153-72-1](Article%20D6153-72-1.md)
+- [Article R6153-73](Article%20R6153-73.md)
+- [Article R6153-74](Article%20R6153-74.md)
+- [Article R6153-76](Article%20R6153-76.md)
+- [Article R6153-76-1](Article%20R6153-76-1.md)

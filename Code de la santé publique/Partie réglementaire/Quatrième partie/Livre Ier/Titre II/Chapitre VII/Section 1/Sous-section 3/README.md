@@ -1,0 +1,15 @@
+# Sous-section 3 : Rapports des médecins entre eux et avec les membres des autres professions de santé.
+
+- [Article R4127-56](Article%20R4127-56.md)
+- [Article R4127-57](Article%20R4127-57.md)
+- [Article R4127-58](Article%20R4127-58.md)
+- [Article R4127-60](Article%20R4127-60.md)
+- [Article R4127-61](Article%20R4127-61.md)
+- [Article R4127-62](Article%20R4127-62.md)
+- [Article R4127-63](Article%20R4127-63.md)
+- [Article R4127-64](Article%20R4127-64.md)
+- [Article R4127-65](Article%20R4127-65.md)
+- [Article R4127-66](Article%20R4127-66.md)
+- [Article R4127-67](Article%20R4127-67.md)
+- [Article R4127-68](Article%20R4127-68.md)
+- [Article R4127-68-1](Article%20R4127-68-1.md)

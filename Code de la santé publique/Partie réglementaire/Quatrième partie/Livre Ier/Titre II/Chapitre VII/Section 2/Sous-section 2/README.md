@@ -1,0 +1,15 @@
+# Sous-section 2 : Devoirs des chirurgiens-dentistes envers les malades.
+
+- [Article R4127-232](Article%20R4127-232.md)
+- [Article R4127-233](Article%20R4127-233.md)
+- [Article R4127-234](Article%20R4127-234.md)
+- [Article R4127-235](Article%20R4127-235.md)
+- [Article R4127-236](Article%20R4127-236.md)
+- [Article R4127-237](Article%20R4127-237.md)
+- [Article R4127-238](Article%20R4127-238.md)
+- [Article R4127-239](Article%20R4127-239.md)
+- [Article R4127-240](Article%20R4127-240.md)
+- [Article R4127-241](Article%20R4127-241.md)
+- [Article R4127-242](Article%20R4127-242.md)
+- [Article R4127-243](Article%20R4127-243.md)
+- [Article R4127-244](Article%20R4127-244.md)

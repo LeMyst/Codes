@@ -1,0 +1,16 @@
+# 17° : Réduction d'impôt accordée au titre des investissements locatifs
+
+- [Article 46 AZA octies](Article%2046%20AZA%20octies.md)
+- [Article 46 AZA octies-0 A](Article%2046%20AZA%20octies-0%20A.md)
+- [Article 46 AZA octies-0 AA](Article%2046%20AZA%20octies-0%20AA.md)
+- [Article 46 AZA octies A](Article%2046%20AZA%20octies%20A.md)
+- [Article 46 AZA octies B](Article%2046%20AZA%20octies%20B.md)
+- [Article 46 AZA nonies](Article%2046%20AZA%20nonies.md)
+- [Article 46 AZA decies](Article%2046%20AZA%20decies.md)
+- [Article 46 AZA undecies](Article%2046%20AZA%20undecies.md)
+- [Article 46 AZA duodecies](Article%2046%20AZA%20duodecies.md)
+- [Article 46 AZA terdecies](Article%2046%20AZA%20terdecies.md)
+- [Article 46 AZA quaterdecies](Article%2046%20AZA%20quaterdecies.md)
+- [Article 46 AZA quindecies](Article%2046%20AZA%20quindecies.md)
+- [Article 46 AZA sexdecies](Article%2046%20AZA%20sexdecies.md)
+- [Article 46 AZA septdecies](Article%2046%20AZA%20septdecies.md)

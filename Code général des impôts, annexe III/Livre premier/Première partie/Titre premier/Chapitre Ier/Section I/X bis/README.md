@@ -1,0 +1,15 @@
+# X bis : Modalités d'imposition des revenus et des plus-values en cas de transfert du domicile fiscal hors de France
+
+- [Article 41 tervicies](Article%2041%20tervicies.md)
+- [Article 41 tervicies A](Article%2041%20tervicies%20A.md)
+- [Article 41 tervicies B](Article%2041%20tervicies%20B.md)
+- [Article 41 tervicies C](Article%2041%20tervicies%20C.md)
+- [Article 41 tervicies D](Article%2041%20tervicies%20D.md)
+- [Article 41 tervicies E](Article%2041%20tervicies%20E.md)
+- [Article 41 tervicies F](Article%2041%20tervicies%20F.md)
+- [Article 41 tervicies G](Article%2041%20tervicies%20G.md)
+- [Article 41 tervicies H](Article%2041%20tervicies%20H.md)
+- [Article 41 tervicies I](Article%2041%20tervicies%20I.md)
+- [Article 41 tervicies J](Article%2041%20tervicies%20J.md)
+- [Article 41 tervicies K](Article%2041%20tervicies%20K.md)
+- [Article 41 tervicies L](Article%2041%20tervicies%20L.md)

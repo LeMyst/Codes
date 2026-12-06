@@ -1,0 +1,15 @@
+# II : Exigibilité de l'impôt
+
+- [2 : Impôt sur le revenu](2/README.md)
+- [2 bis : Prélèvement à la source de l'impôt sur le revenu](2%20bis/README.md)
+- [3 : Impôt sur les sociétés](3/README.md)
+- [3 bis : Relevé de liquidation de l'impôt complémentaire dû au titre de l'imposition minimale mondiale des groupes d'entreprises multinationales et des groupes nationaux.](3%20bis/README.md)
+- [3 quater : Contribution sociale sur l'impôt sur les sociétés](3%20quater/README.md)
+- [6 : Taxe sur les salaires](6/README.md)
+- [7 : Contribution annuelle sur les revenus locatifs](7/README.md)
+- [8 : Retenue à la source afférente aux revenus des actions et parts, aux revenus assimilés et aux intérêts et produits des obligations et titres participatifs](8/README.md)
+- [9 : Retenue à la source sur les salaires, droits d'auteur et rémunérations versés aux auteurs, artistes et sportifs domiciliés fiscalement en France](9/README.md)
+- [10 : Prélèvement sur les produits de placements à revenu fixe](10/README.md)
+- [10 bis : Prélèvement sur les dividendes](10%20bis/README.md)
+- [12](12/README.md)
+- [13 : Taxe d'apprentissage](13/README.md)

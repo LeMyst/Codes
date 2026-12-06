@@ -1,0 +1,15 @@
+# Section I : Détermination des bénéfices ou revenus nets des diverses catégories de revenus
+
+- [II : Revenus fonciers](II/README.md)
+- [III : Bénéfices industriels et commerciaux](III/README.md)
+- [IV : Rémunérations visées à l'article 62 du code général des impôts](IV/README.md)
+- [V : Bénéfices de l'exploitation agricole](V/README.md)
+- [VI : Traitements, salaires, pensions et rentes viagères](VI/README.md)
+- [VII : Bénéfices des professions non commerciales](VII/README.md)
+- [VIII : Revenus des capitaux mobiliers](VIII/README.md)
+- [VIII bis : Profits réalisés sur les instruments financiers à terme](VIII%20bis/README.md)
+- [X : Plus-values de cession à titre onéreux de biens ou de droits de toute nature](X/README.md)
+- [X bis : Modalités d'imposition des revenus et des plus-values en cas de transfert du domicile fiscal hors de France](X%20bis/README.md)
+- [X ter : Report d'imposition de la plus-value constatée lors d'une opération d'apport à une société contrôlée par l'apporteur et établi sur le fondement de l'article 150-0 B ter du code général des impôts](X%20ter/README.md)
+- [X quater : Report d'imposition de la plus-value constatée lors de la levée de l'option d'achat d'un immeuble acquis en crédit-bail et précédemment donné en sous-location](X%20quater/README.md)
+- [XI : Dispositions communes aux différentes catégories de revenus](XI/README.md)

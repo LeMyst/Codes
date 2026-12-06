@@ -1,0 +1,15 @@
+# Section VI : Obligations des redevables
+
+- [1° : Entreprises de spectacles](1%C2%B0/README.md)
+- [2° : Factures transmises par voie électronique](2%C2%B0/README.md)
+- [3° : Etat récapitulatif des clients](3%C2%B0/README.md)
+- [4° : Déclaration européenne des services](4%C2%B0/README.md)
+- [5° : Demande de remboursement de la taxe sur la valeur ajoutée supportée dans un autre Etat membre de l'Union européenne](5%C2%B0/README.md)
+- [Article 95-0](Article%2095-0.md)
+- [Article 95](Article%2095.md)
+- [Article 95 bis](Article%2095%20bis.md)
+- [Article 95 ter](Article%2095%20ter.md)
+- [Article 95 B](Article%2095%20B.md)
+- [Article 95 C](Article%2095%20C.md)
+- [Article 95 D](Article%2095%20D.md)
+- [Article 96 A](Article%2096%20A.md)

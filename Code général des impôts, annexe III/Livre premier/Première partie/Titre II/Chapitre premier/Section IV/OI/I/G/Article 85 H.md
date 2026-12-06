@@ -1,0 +1,5 @@
+# Article 85 H
+
+1. Pour les biens destinés à être placés sous les régimes douaniers communautaires mentionnés au 1° du I de l'article 277 A du code général des impôts, la suspension du paiement de la taxe sur la valeur ajoutée s'applique aux livraisons et aux acquisitions intracommunautaires visées aux 1° et 4° du I de l'article 277 A précité, qui sont afférentes aux biens dont le stockage ou l'utilisation sous lesdits régimes est autorisé par les règlements communautaires en vigueur.
+
+1. Pour les biens placés sous les régimes douaniers communautaires mentionnés aux 1° et 7° du I de l'article 277 A du code général des impôts, la suspension du paiement de la taxe sur la valeur ajoutée s'applique aux livraisons visées aux 6° et 7° du I de l'article 277 A précité, qui sont autorisées par les règlements communautaires en vigueur.

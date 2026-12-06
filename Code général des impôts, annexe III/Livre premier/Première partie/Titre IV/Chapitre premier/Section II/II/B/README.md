@@ -1,0 +1,17 @@
+# B : Régimes spéciaux et exonérations
+
+- [Article 281 bis](Article%20281%20bis.md)
+- [Article 281 ter](Article%20281%20ter.md)
+- [Article 281 A](Article%20281%20A.md)
+- [Article 281 B](Article%20281%20B.md)
+- [Article 281 C](Article%20281%20C.md)
+- [Article 281 E](Article%20281%20E.md)
+- [Article 281 F](Article%20281%20F.md)
+- [Article 281 G](Article%20281%20G.md)
+- [Article 281 H](Article%20281%20H.md)
+- [Article 281 H bis](Article%20281%20H%20bis.md)
+- [Article 281 I](Article%20281%20I.md)
+- [Article 281 J](Article%20281%20J.md)
+- [Article 281 K](Article%20281%20K.md)
+- [Article 281 L](Article%20281%20L.md)
+- [Article 281 M](Article%20281%20M.md)

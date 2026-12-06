@@ -1,0 +1,3 @@
+# Article L542-4
+
+L'étranger auquel la reconnaissance de la qualité de réfugié ou le bénéfice de la protection subsidiaire a été définitivement refusé ou qui ne bénéficie plus du droit de se maintenir sur le territoire français en application de l'article L. 542-2 et qui ne peut être autorisé à demeurer sur le territoire à un autre titre doit quitter le territoire français. Sous réserve des cas où l'autorité administrative envisage d'admettre l'étranger au séjour pour un autre motif, elle prend à son encontre, dans un délai fixé par décret en Conseil d'Etat, une obligation de quitter le territoire français sur le fondement et dans les conditions prévues au 4° de l'article L. 611-1.

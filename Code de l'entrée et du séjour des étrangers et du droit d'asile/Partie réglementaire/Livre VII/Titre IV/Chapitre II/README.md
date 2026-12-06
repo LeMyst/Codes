@@ -1,0 +1,4 @@
+# Chapitre II : MAINTIEN EN RÉTENTION PAR LE MAGISTRAT DU SIÈGE DU TRIBUNAL JUDICIAIRE
+
+- [Article R742-1](Article%20R742-1.md)
+- [Article R742-2](Article%20R742-2.md)

@@ -1,0 +1,84 @@
+# Article L366-2
+
+Pour l'application du présent livre en Nouvelle-Calédonie :
+
+1° A l'exception des articles L. 321-1 à L. 322-1 et L. 343-5, les mots : " en France " sont remplacés par les mots : " sur le territoire de la Nouvelle-Calédonie " ;
+
+1° bis Les références au tribunal judiciaire sont remplacées par les références au tribunal de première instance ;
+
+2° Les références au refus d'entrée sur le territoire français sont remplacées par la référence au refus d'entrée sur le territoire de la Nouvelle-Calédonie ;
+
+3° L'article L. 311-1 est ainsi rédigé :
+
+" Art. L. 311-1.-Pour entrer sur le territoire de la Nouvelle-Calédonie, tout étranger doit être muni :
+
+" 1° Des documents et visas exigés par les conventions internationales et les règlements en vigueur ;
+
+" 2° Sous réserve des conventions internationales, du justificatif d'hébergement prévu à l'article L. 313-1, s'il est requis, et des autres documents prévus par décret en Conseil d'Etat relatifs, d'une part, à l'objet et aux conditions de son séjour et, d'autre part, s'il y a lieu, à ses moyens d'existence, à la prise en charge par un opérateur d'assurance agréé des dépenses médicales et hospitalières, y compris d'aide sociale, résultant de soins qu'il pourrait engager en Nouvelle-Calédonie, ainsi qu'aux garanties de son rapatriement ;
+
+" 3° Des documents nécessaires à l'exercice d'une activité professionnelle s'il se propose d'en exercer une.
+
+" Par dérogation aux dispositions du présent article, les étrangers titulaires d'un titre de séjour ou du document de circulation délivré aux mineurs sont admis en Nouvelle-Calédonie au seul vu de la présentation de ce titre et d'un document de voyage. " ;
+
+4° Le 2° de l'article L. 311-2 n'est pas applicable ;
+
+5° A l'article L. 312-1, les mots : " à l'article 6 du règlement 2016/399 du Parlement européen et du Conseil du 9 mars 2016 " et les mots : " par les chapitres II et III du titre III du règlement n° 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas " sont remplacés par les mots : " par les conventions internationales et les règlements en vigueur " ;
+
+6° A l'article L. 312-2 :
+
+a) La référence à l'article L. 421-9 est remplacée par la référence au 3° de l'article L. 421-9 et la référence à l'article L. 421-16 est remplacée par la référence aux 2° et 3° de l'article L. 421-16 ;
+
+b) Les références aux articles L. 421-11, L. 421-15, L. 421-23 et L. 421-24 sont supprimées ;
+
+c) l'article est complété par un alinéa ainsi rédigé :
+
+" Le gouvernement de la Nouvelle-Calédonie est consulté par le haut-commissaire de la République en Nouvelle-Calédonie préalablement à la délivrance du visa mentionné au deuxième alinéa du présent article. A cette fin, les communications, transmissions et notifications entre les autorités consulaires et les services du haut-commissariat en Nouvelle-Calédonie peuvent s'effectuer par voie électronique, selon des modalités fixées par décret en Conseil d'Etat. " ;
+
+7° A l'article L. 312-6, le quatrième alinéa est ainsi rédigé :
+
+" 3° Des personnes qui, de l'avis du gouvernement de la Nouvelle-Calédonie, consulté en application de L. 312-2, peuvent rendre, par leurs capacités ou leurs talents, des services importants à la Nouvelle-Calédonie ou se proposent d'y exercer des activités désintéressées. " ;
+
+8° A l'article L. 313-1, les mots : ", et constitue le document prévu par la convention signée à Schengen le 19 juin 1990 pour justifier les conditions de séjour dans les cas d'une visite familiale ou privée " sont supprimés ;
+
+9° L'article L. 313-2 est ainsi rédigé :
+
+" Art. L. 313-2.-L'attestation d'accueil, signée par l'hébergeant et accompagnée des pièces justificatives déterminées par décret en Conseil d'Etat, est présentée pour validation au maire de la commune du lieu d'hébergement, agissant en qualité d'agent de l'Etat.
+
+" Elle est accompagnée de l'engagement de l'hébergeant à prendre en charge, pendant toute la durée de validité du visa, et au cas où l'étranger accueilli n'y pourvoirait pas, les frais de séjour en Nouvelle-Calédonie de celui-ci, limités au montant des ressources exigées de la part de l'étranger pour son entrée en Nouvelle-Calédonie en l'absence d'une attestation d'accueil. " ;
+
+10° L'article L. 313-4 est ainsi rédigé :
+
+" Art. L. 313-4.-A la demande du maire, des agents spécialement habilités des services de la commune peuvent procéder à des vérifications sur place. Les agents qui sont habilités à procéder à ces vérifications ne peuvent pénétrer chez l'hébergeant qu'après s'être assurés du consentement, donné par écrit, de celui-ci. En cas de refus de l'hébergeant, les conditions normales de logement sont réputées non remplies. " ;
+
+11° A l'article L. 313-5, les mots : " les maires " sont remplacés par les mots : " le haut-commissaire de la République en Nouvelle-Calédonie et mis à la disposition des maires " ;
+
+12° A l'article L. 331-2, les mots : " frontières extérieures " et les mots : " au chapitre II du titre II du règlement 2016/399 du Parlement européen et du Conseil du 9 mars 2016 " sont respectivement remplacés par les mots : " frontières " et par les mots : " par les conventions internationales et les règlements en vigueur " ;
+
+13° L'article L. 341-2 est complété par un alinéa ainsi rédigé :
+
+" La décision peut être renouvelée dans les mêmes conditions et pour la même durée. Lorsque la notification faite à l'étranger mentionne que le procureur de la République a été informé sans délai de la décision de maintien en zone d'attente ou de son renouvellement, cette mention fait foi sauf preuve contraire. " ;
+
+14° A l'article L. 342-1, les mots : " de quatre-vingt-seize heures " et " huit jours " sont respectivement remplacés par les mots : " d'une durée maximale de quatre-vingt-seize heures, renouvelable une fois pour la même durée " et " dix jours " ;
+
+15° A l'article L. 342-4, les mots : " douze jours ", " huit jours ", " six derniers jours " et " cent quarante-quatre heures " sont respectivement remplacés par les mots : " dix-huit jours ", " dix jours ", " quatre derniers jours " et " quatre-vingt-seize heures " ;
+
+16° A l'article L. 342-5, les mots : “ vingt-quatre heures ” sont remplacés par les mots : “ quarante-huit heures ” et le deuxième alinéa est supprimé ;
+
+19° A l'article L. 343-1, les mots : " hors de France " sont remplacés par les mots : " hors du territoire de la Nouvelle-Calédonie " ;
+
+20° Aux articles L. 343-5, L. 343-7 et L. 343-8, après les mots : " mentionnée à l'article L. 7111-6 du code du travail " sont insérés les mots : " ou reconnus comme journalistes en application des dispositions ayant le même objet dans la collectivité " ;
+
+21° Le 1° de l'article L. 351-1 n'est pas applicable ;
+
+22° Les dispositions du 1° de l'article L. 352-1 ne sont pas applicables ;
+
+23° A l'article L. 352-2, les mots : " Sauf dans le cas où l'examen de la demande d'asile relève de la compétence d'un autre Etat " sont supprimés ;
+
+24° A l'article L. 352-4, les mots : “ et la décision de transfert mentionnée à l'article L. 572-1 qui l'accompagne le cas échéant peuvent être contestées ” sont remplacés par les mots : “ peut être contestée ” ;
+
+25° A l'article L. 352-8, les mots : " et, le cas échéant, la décision de transfert ne peuvent être exécutées " sont remplacés par les mots : " ne peut être exécutée " ;
+
+26° A l'article L. 352-9, les mots : " et, le cas échéant, la décision de transfert sont annulés " sont remplacés par les mots : " est annulé " et les mots : " et, le cas échéant, la décision de transfert qui n'ont pas été contestées " sont remplacés par les mots : " qui n'a pas été contestée ".
+
+NOTA:
+Conformément à l'article 7 de l'ordonnance n° 2025-1073 du 10 novembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, sont applicables aux assignations à résidence, aux placements et aux maintiens en zone d'attente ou en rétention décidées à compter de son entrée en vigueur, à savoir le 12 novembre 2025.

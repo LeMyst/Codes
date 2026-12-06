@@ -1,0 +1,7 @@
+# Article R\*532-59
+
+Le moyen tiré de ce qu'une disposition législative porte atteinte aux droits et libertés garantis par la Constitution est soulevé, conformément aux dispositions de l'article 23-1 de l'ordonnance n° 58-1067 du 7 novembre 1958 portant loi organique sur le Conseil constitutionnel, à peine d'irrecevabilité, dans un mémoire distinct et motivé.\
+Ce mémoire, ainsi que, le cas échéant, l'enveloppe qui le contient, portent la mention " question prioritaire de constitutionnalité ".
+
+NOTA:
+Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.

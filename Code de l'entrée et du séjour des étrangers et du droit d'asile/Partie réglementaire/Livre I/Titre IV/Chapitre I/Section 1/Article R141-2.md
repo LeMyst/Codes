@@ -1,0 +1,6 @@
+# Article R141-2
+
+Les interprètes traducteurs inscrits sur la liste des experts judiciaires de la cour d'appel prévue à l'article 2 de la loi n° 71-498 du 29 juin 1971 relative aux experts judiciaires sont de droit inscrits sur la liste établie pour le tribunal judiciaire dans le ressort duquel est situé leur domicile ou le lieu d'exercice de leur activité professionnelle, s'ils en font la demande.
+
+NOTA:
+Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.

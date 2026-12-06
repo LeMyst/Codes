@@ -1,0 +1,6 @@
+# Article L562-3
+
+La décision de l'Office français de protection des réfugiés et apatrides de mettre fin au statut de réfugié ou au bénéfice de la protection subsidiaire est notifiée par écrit à la personne concernée, par tout moyen garantissant la confidentialité et la réception personnelle de cette notification. Elle est motivée en fait et en droit et précise les voies et délais de recours.
+
+NOTA:
+Conformément à l'article 20 de l'ordonnance n° 2020-1733 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.

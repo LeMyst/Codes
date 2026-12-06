@@ -1,0 +1,12 @@
+# Article R653-3
+
+Pour l'application du présent livre à Saint-Martin :
+
+1° Les références au préfet sont remplacées par la référence au représentant de l'Etat à Saint-Martin ;
+
+2° A l'article R. 615-2, les mots : " et de la décision de transfert prévue à l'article L. 572-1 " sont supprimés ;
+
+3° A l'article R. 621-2, les mots : " Sous réserve des dispositions de l'article R. 621-4, " sont supprimés.
+
+NOTA:
+Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.

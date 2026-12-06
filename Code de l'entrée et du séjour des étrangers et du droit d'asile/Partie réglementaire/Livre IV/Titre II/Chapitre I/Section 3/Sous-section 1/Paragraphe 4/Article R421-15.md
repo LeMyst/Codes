@@ -1,0 +1,3 @@
+# Article R421-15
+
+La carte de séjour pluriannuelle portant la mention " talent-salarié qualifié " prévue aux 1° et 2° de l'article L. 421-9, la carte de séjour pluriannuelle portant la mention " passeport talent-carte bleue européenne " prévue à l'article L. 421-11, la carte de séjour pluriannuelle portant la mention “ talent-profession médicale et de la pharmacie ” prévue à l'article L. 421-13-1 et la carte de séjour pluriannuelle portant la mention " passeport talent-chercheur " ou " passeport talent-chercheur-programme de mobilité " prévue à l'article L. 421-14 ne peuvent être retirées au motif que l'étranger s'est trouvé, autrement que de son fait, privé d'emploi.

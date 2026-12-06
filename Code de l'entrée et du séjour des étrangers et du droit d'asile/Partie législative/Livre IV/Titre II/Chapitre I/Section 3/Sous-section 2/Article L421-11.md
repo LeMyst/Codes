@@ -1,0 +1,15 @@
+# Article L421-11
+
+L'étranger qui occupe un emploi hautement qualifié pendant une durée égale ou supérieure à six mois et justifie d'un diplôme sanctionnant au moins trois années d'études supérieures ou d'une expérience professionnelle d'au moins cinq ans d'un niveau comparable ou qui a acquis, dans des conditions, tenant notamment à la profession concernée, déterminées par décret en Conseil d'Etat, au moins trois ans d'expérience professionnelle pertinente au cours des sept années précédant la demande se voit délivrer une carte de séjour pluriannuelle portant la mention “ talent-carte bleue européenne ” d'une durée égale à celle figurant sur le contrat de travail, dans la limite de quatre ans lorsque le contrat est conclu pour une durée d'au moins deux ans, sous réserve de justifier du respect d'un seuil de rémunération fixé par décret en Conseil d'Etat et dont le montant ne peut être inférieur à 1,5 fois le salaire annuel brut moyen. Lorsque la période couverte par le contrat de travail est inférieure à deux ans, la carte de séjour pluriannuelle portant la mention “ talent-carte bleue européenne ” est délivrée pour une durée au moins équivalente à celle du contrat de travail augmentée de trois mois, dans la limite de deux ans.
+
+Cette carte permet l'exercice de l'activité professionnelle salariée correspondant aux critères ayant justifié la délivrance.
+
+Par dérogation aux dispositions de l'article L. 433-1, lorsque l'étranger bénéficiaire de cette carte se trouve involontairement privé d'emploi à la date du renouvellement de sa carte, celle-ci est renouvelée pour une durée équivalente à celle des droits qu'il a acquis à l'allocation d'assurance mentionnée à l'article L. 5422-1 du code du travail.
+
+L'étranger qui justifie avoir séjourné au moins un an dans un autre Etat membre de l'Union européenne sous couvert d'une carte identique à celle définie au premier alinéa du présent article obtient la même carte de séjour, sous réserve qu'il en fasse la demande dans le mois qui suit son entrée en France, sans que soit opposable la condition prévue à l'article L. 412-1. Ce délai de séjour est réduit à six mois à partir de la deuxième mobilité dans un Etat membre de l'Union européenne.
+
+La demande de délivrance ou de renouvellement de la carte de séjour pluriannuelle portant la mention “ talent-carte bleue européenne ” est refusée lorsque l'entreprise de l'employeur a été créée ou opère dans le but principal de faciliter l'entrée de ressortissants de pays tiers.
+
+La demande de délivrance ou de renouvellement de la carte de séjour pluriannuelle portant la mention “ talent-carte bleue européenne ” peut être refusée lorsque l'employeur a manqué à ses obligations légales en matière de sécurité sociale, de fiscalité, de droits des travailleurs ou de conditions de travail ou lorsque l'employeur a fait l'objet d'une condamnation pénale pour une infraction définie à l'article L. 8211-1 du code du travail.
+
+La carte de séjour pluriannuelle portant la mention “ talent-carte bleue européenne ” peut être retirée en cas de manquement de l'employeur aux obligations légales mentionnées à l'avant-dernier alinéa du présent article.

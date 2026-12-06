@@ -1,0 +1,5 @@
+# Article R2352-5
+
+Pour attribuer le marché de défense ou de sécurité au soumissionnaire ou, le cas échéant, aux soumissionnaires qui ont présenté l'offre économiquement la plus avantageuse, l'acheteur se fonde :\
+1° Soit sur une pluralité de critères non-discriminatoires et liés à l'objet du marché, notamment la qualité, le prix, la valeur technique, les caractéristiques fonctionnelles ou environnementales, le coût d'utilisation, les coûts au long du cycle de vie au sens de l'article L. 2312-2, la rentabilité, le service après-vente et l'assistance technique, la date de livraison, le délai de livraison ou d'exécution, la sécurité d'approvisionnement, l'interopérabilité et les caractéristiques opérationnelles. D'autres critères peuvent être pris en compte s'ils sont justifiés par l'objet du marché ;\
+2° Soit sur le critère unique du prix, à condition que le marché ait pour seul objet l'achat de services ou de fournitures standardisés dont la qualité est insusceptible de variation d'un opérateur économique à l'autre.

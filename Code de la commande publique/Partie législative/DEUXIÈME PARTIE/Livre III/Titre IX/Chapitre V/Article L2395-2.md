@@ -1,0 +1,10 @@
+# Article L2395-2
+
+Lorsque le titulaire est, au cours de l'exécution du marché, placé dans l'un des cas d'exclusion mentionnés aux articles L. 2341-1 à L. 2341-3 et L. 2341-5, il informe sans délai l'acheteur de ce changement de situation.
+
+L'acheteur peut alors résilier le marché.
+
+Toutefois, l'acheteur ne peut prononcer la résiliation du marché au seul motif que l'opérateur économique fait l'objet d'une procédure de redressement judiciaire en application de l'article L. 631-1 du code de commerce, sous réserve des hypothèses de résiliation de plein droit prévues au III de l'article L. 622-13 du même code.
+
+NOTA:
+Conformément au III de l'article 131 de la loi n° 2020-1525 du 7 décembre 2020, ces dispositions s'appliquent aux marchés publics et aux concessions pour lesquels une consultation est engagée ou un avis d'appel à la concurrence est envoyé à la publication à compter de la publication de la présente loi.

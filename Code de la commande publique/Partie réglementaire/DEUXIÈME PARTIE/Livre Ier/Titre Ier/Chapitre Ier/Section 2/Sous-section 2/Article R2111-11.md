@@ -1,0 +1,4 @@
+# Article R2111-11
+
+Lorsque l'acheteur formule une spécification technique par référence à une norme ou à un document équivalent, il ne peut pas rejeter une offre au motif que celle-ci n'est pas conforme à cette norme ou à ce document si le soumissionnaire prouve, par tout moyen approprié, que les solutions qu'il propose satisfont de manière équivalente aux exigences définies par cette norme ou ce document.\
+Lorsque l'acheteur formule une spécification technique en termes de performances ou d'exigences fonctionnelles, il ne peut pas rejeter une offre si celle-ci est conforme à une norme ou à un document équivalent correspondant à ces performances ou exigences fonctionnelles. Le soumissionnaire prouve, par tout moyen approprié, que cette norme ou ce document équivalent correspond aux performances ou exigences fonctionnelles définies par l'acheteur.

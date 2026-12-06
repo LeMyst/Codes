@@ -1,0 +1,4 @@
+# Article L3132-5
+
+Au terme du contrat de concession de travaux ou du contrat concédant un service public, les biens de retour mentionnés à l'article L. 3132-4 qui ont été amortis au cours de l'exécution du contrat de concession font retour dans le patrimoine de la personne publique gratuitement, sous réserve des stipulations du contrat permettant à celle-ci de faire reprendre par le concessionnaire les biens qui ne seraient plus nécessaires au fonctionnement du service public.\
+L'octroi au concessionnaire, pour la durée du contrat, de la propriété des biens nécessaires au service public autres que les ouvrages établis sur la propriété d'une personne publique ou certains droits réels sur ces biens ne peut faire obstacle au retour gratuit de ces biens dans le patrimoine de la personne publique, sous réserve des stipulations permettant à celle-ci de faire reprendre par le concessionnaire les biens qui ne seraient plus nécessaires au fonctionnement du service public.

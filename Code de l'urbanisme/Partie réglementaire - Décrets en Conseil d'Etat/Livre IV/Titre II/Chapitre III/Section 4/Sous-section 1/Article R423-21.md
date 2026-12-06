@@ -1,0 +1,6 @@
+# Article R423-21
+
+Par dérogation aux dispositions de l'article R. 423-19, lorsque l'autorité mentionnée à l'article L. 422-1 est saisie dans les conditions prévues à l'article R. 300-16, le délai d'instruction de la demande de permis de construire ou de permis d'aménager court à compter de la date à laquelle la décision de mise en compatibilité de l'un des documents mentionnés au I de l'article L. 300-6-1 est exécutoire ou, si plusieurs de ces documents doivent être mis en compatibilité, de la date à laquelle la dernière décision de mise en compatibilité est exécutoire..
+
+NOTA:
+Conformément à l’article 26 du décret n° 2021-1345 du 13 octobre 2021, ces dispositions s'appliquent aux procédures d'élaboration et de révision des plans locaux d'urbanisme pour lesquelles une décision de dispense d'évaluation environnementale, prise par l'autorité environnementale en application de l'article R. 104-28 du code de l'urbanisme, est intervenue avant son entrée en vigueur. Les autres procédures pour lesquelles une décision de l'autorité environnementale est intervenue en application de l'article R. 104-28 du code de l'urbanisme avant la date d'entrée en vigueur dudit décret restent régies par les dispositions antérieurement applicables.

@@ -1,0 +1,6 @@
+# Article R122-16
+
+Dès transmission de l'avis de la commission compétente mentionnée à l'article R. 122-15 et, le cas échéant, de l'avis mentionné à l'article R. 104-25 par la personne publique responsable de la demande d'autorisation, le préfet coordinateur de massif ou, pour les projets soumis à autorisation en application de l'article L. 122-21, le préfet de département prescrit par arrêté la participation du public par voie électronique. Le dossier de demande d'autorisation prévu à l'article R. 122-14 est mis à la disposition du public par voie électronique dans les conditions prévues par l' article R. 123-46-1 du code de l'environnement .
+
+NOTA:
+Conformément à l’article 26 du décret n° 2021-1345 du 13 octobre 2021, ces dispositions s'appliquent aux procédures d'élaboration et de révision des plans locaux d'urbanisme pour lesquelles une décision de dispense d'évaluation environnementale, prise par l'autorité environnementale en application de l'article R. 104-28 du code de l'urbanisme, est intervenue avant son entrée en vigueur. Les autres procédures pour lesquelles une décision de l'autorité environnementale est intervenue en application de l'article R. 104-28 du code de l'urbanisme avant la date d'entrée en vigueur dudit décret restent régies par les dispositions antérieurement applicables.

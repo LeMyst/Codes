@@ -1,0 +1,8 @@
+# Article L480-9
+
+Si, à l'expiration du délai fixé par le jugement, la démolition, la mise en conformité ou la remise en état ordonnée n'est pas complètement achevée, le maire ou le fonctionnaire compétent peut faire procéder d'office à tous travaux nécessaires à l'exécution de la décision de justice aux frais et risques du bénéficiaire des travaux irréguliers ou de l'utilisation irrégulière du sol.
+
+Au cas où les travaux porteraient atteinte à des droits acquis par des tiers sur les lieux ou ouvrages visés, le maire ou le fonctionnaire compétent ne pourra faire procéder aux travaux mentionnés à l'alinéa précédent qu'après décision du tribunal judiciaire qui ordonnera, le cas échéant, l'expulsion de tous occupants.
+
+NOTA:
+Conformément à l'article 36 de l'ordonnance n° 2019-964 du 18 septembre 2019, ces dispositions entrent en vigueur au 1er janvier 2020.

@@ -1,0 +1,6 @@
+# Article R\*423-12
+
+Dans les sites classés ou en instance de classement, dans les sites inscrits et les réserves naturelles, le maire transmet un exemplaire du dossier au préfet dans la semaine qui suit le dépôt.
+
+NOTA:
+Conformément à l'article 5 du décret n° 2026-291 du 17 avril 2026, ces dispositions, dans leur rédaction issue dudit décret, s'appliquent aux procédures d'inscription et de classement pour lesquelles l'enquête publique est ouverte à compter du 1er juillet 2026. Elles s'appliquent aux demandes d'autorisation spéciale de travaux déposées à compter du 1er juillet 2026.

@@ -1,0 +1,4 @@
+# Annexes
+
+- [Attestation du contrôleur technique établissant qu'il a fait connaître au maître d'ouvrage de la construction son avis sur la prise en compte au stade de la conception des règles parasismiques.](Attestation%20du%20contr%C3%B4leur%20technique%20%C3%A9tablissant%20qu%27il%20a%20fait%20conna%C3%AEtre%20au%20ma%C3%AEtre%20d%27ouvrage%20de%20la%20construction%20son%20avis%20sur%20la%20prise%20en%20compte%20au%20stade%20de%20la%20conception%20des%20r%C3%A8gles%20parasismiques/README.md)
+- [Attestation du contrôleur technique justifiant de la prise en compte de ses avis par le maître d'ouvrage de la construction sur le respect des règles de construction parasismique](Attestation%20du%20contr%C3%B4leur%20technique%20justifiant%20de%20la%20prise%20en%20compte%20de%20ses%20avis%20par%20le%20ma%C3%AEtre%20d%27ouvrage%20de%20la%20construction%20sur%20le%20respect%20des%20r%C3%A8gles%20de%20construction%20parasismique/README.md)

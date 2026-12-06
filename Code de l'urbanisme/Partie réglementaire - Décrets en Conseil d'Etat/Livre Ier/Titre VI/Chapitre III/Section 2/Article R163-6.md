@@ -1,0 +1,3 @@
+# Article R163-6
+
+La mise à disposition du public de la carte communale approuvée s'effectue par publication sur le portail national de l'urbanisme prévu à l'article L. 133-1 selon des modalités fixées par arrêté du ministre chargé de l'urbanisme.

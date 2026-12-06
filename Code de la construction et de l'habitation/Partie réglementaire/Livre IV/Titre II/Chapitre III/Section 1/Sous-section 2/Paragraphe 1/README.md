@@ -1,0 +1,15 @@
+# Paragraphe 1 : Office public de l'habitat soumis au régime de la comptabilité publique.
+
+- [Article R423-13](Article%20R423-13.md)
+- [Article R423-14](Article%20R423-14.md)
+- [Article R423-15](Article%20R423-15.md)
+- [Article R423-16](Article%20R423-16.md)
+- [Article R423-17](Article%20R423-17.md)
+- [Article R423-17-1](Article%20R423-17-1.md)
+- [Article R423-18](Article%20R423-18.md)
+- [Article R423-19](Article%20R423-19.md)
+- [Article R423-20](Article%20R423-20.md)
+- [Article R423-21](Article%20R423-21.md)
+- [Article R423-22](Article%20R423-22.md)
+- [Article R423-23](Article%20R423-23.md)
+- [Article R423-24](Article%20R423-24.md)

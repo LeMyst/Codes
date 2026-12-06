@@ -1,0 +1,5 @@
+# Section 4 : Gestion du personnel.
+
+- [Article L421-23](Article%20L421-23.md)
+- [Article L421-24](Article%20L421-24.md)
+- [Article L421-25](Article%20L421-25.md)

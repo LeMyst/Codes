@@ -1,0 +1,18 @@
+# Section 3 : Conventions conclues entre l'Etat et les sociétés d'économie mixte de construction immobilière ne demandant pas à bénéficier des dispositions de l'article L353-18.
+
+- [Article D353-58](Article%20D353-58.md)
+- [Article D353-59](Article%20D353-59.md)
+- [Article D353-60](Article%20D353-60.md)
+- [Article D353-61](Article%20D353-61.md)
+- [Article D353-63](Article%20D353-63.md)
+- [Article D353-64](Article%20D353-64.md)
+- [Article D353-65](Article%20D353-65.md)
+- [Article D353-66](Article%20D353-66.md)
+- [Article D353-67](Article%20D353-67.md)
+- [Article D353-68](Article%20D353-68.md)
+- [Article D353-69](Article%20D353-69.md)
+- [Article D353-70](Article%20D353-70.md)
+- [Article D353-70-1](Article%20D353-70-1.md)
+- [Article D353-71](Article%20D353-71.md)
+- [Article D353-72](Article%20D353-72.md)
+- [Article D353-73](Article%20D353-73.md)

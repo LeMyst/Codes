@@ -1,0 +1,8 @@
+# Article L134-3
+
+Les ascenseurs font l'objet d'un entretien propre à les maintenir en état de bon fonctionnement et à assurer la sécurité des personnes.
+
+Cette obligation incombe au propriétaire de l'ascenseur. Celui-ci confie ou délègue l'entretien de l'ascenseur à un prestataire de services dans le cadre d'un contrat écrit. Toutefois, s'il dispose des capacités techniques nécessaires, il peut y pourvoir par ses propres moyens.
+
+NOTA:
+Conformément à l'article 8 de l'ordonnance 2020-71 du 29 janvier 2020, ces dispositions entrent en vigueur à une date fixée par décret en Conseil d'Etat, et au plus tard le 1er juillet 2021.

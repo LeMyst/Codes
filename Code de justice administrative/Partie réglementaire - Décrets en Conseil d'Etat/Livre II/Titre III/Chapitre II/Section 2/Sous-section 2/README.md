@@ -1,0 +1,18 @@
+# Sous-section 2 : Election des représentants des magistrats
+
+- [Article R232-2](Article%20R232-2.md)
+- [Article R232-3](Article%20R232-3.md)
+- [Article R232-4](Article%20R232-4.md)
+- [Article R232-5](Article%20R232-5.md)
+- [Article R232-6](Article%20R232-6.md)
+- [Article R232-7](Article%20R232-7.md)
+- [Article R232-8](Article%20R232-8.md)
+- [Article R232-9](Article%20R232-9.md)
+- [Article R232-10](Article%20R232-10.md)
+- [Article R232-11](Article%20R232-11.md)
+- [Article R232-12](Article%20R232-12.md)
+- [Article R232-13](Article%20R232-13.md)
+- [Article R232-14](Article%20R232-14.md)
+- [Article R232-15](Article%20R232-15.md)
+- [Article R232-16](Article%20R232-16.md)
+- [Article R232-17](Article%20R232-17.md)

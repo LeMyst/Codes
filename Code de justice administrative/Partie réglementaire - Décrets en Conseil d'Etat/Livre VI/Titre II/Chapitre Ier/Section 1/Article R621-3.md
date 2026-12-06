@@ -1,0 +1,5 @@
+# Article R621-3
+
+Le greffier en chef ou, au Conseil d'Etat, le secrétaire du contentieux notifie dans les dix jours à l'expert ou aux experts et, le cas échéant, au sapiteur la décision qui les commet et fixe l'objet de leur mission.
+
+Dans un délai de sept jours, l'expert ou le sapiteur accepte la mission en déclarant sur l'honneur avoir les compétences et la disponibilité requises pour la conduire et n'être en situation de conflit d'intérêts à l'égard d'aucune des parties, sans préjudice des dispositions de l'article R. 621-5. Il s'engage également à vérifier, le cas échéant, les intérêts qu'il pourrait avoir à l'égard des parties auxquelles l'expertise serait étendue, en application de l'article R. 532-3. Si l'expert ou le sapiteur ainsi désigné n'est inscrit ni sur l'un des tableaux prévus par l'article R. 221-9, ni sur l'une des listes prévues par la loi n° 71-498 du 29 juin 1971 relative aux experts judiciaires, il prête également par écrit le serment prévu par l'article R. 221-15-1.

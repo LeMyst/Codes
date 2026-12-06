@@ -1,0 +1,3 @@
+# Article R137-1
+
+Les membres du Conseil d'Etat peuvent participer aux travaux des commissions ou conseils à caractère administratif ou juridictionnel institués auprès des administrations, établissements ou entreprises publics et être chargés de toutes missions d'intérêt général auprès des mêmes administrations, établissements ou entreprises ainsi qu'auprès des fondations et associations reconnues d'utilité publique et des organisations internationales dont la France fait partie à condition que ces activités soient compatibles avec leurs fonctions au sein du Conseil d'Etat et qu'ils aient préalablement obtenu l'agrément du vice-président.

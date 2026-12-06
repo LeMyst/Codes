@@ -1,0 +1,8 @@
+# Article R121
+
+Les projets de regroupement des administrations publiques sont établis dans les chefs-lieux de départements ainsi que dans les villes figurant sur une liste dressée par le préfet de région après consultation de la commission régionale des opérations immobilières, de l'architecture et des espaces protégés.
+
+NOTA:
+Décret n° 86-455 du 14 mars 1986, art. 1 : La commission nationale, les commissions régionales et départementales des opérations immobilières sont supprimées.
+
+Décret n° 2011-1612 du 22 novembre 2011 articles 3 et 19 : Les dispositions abrogées du code du domaine de l'Etat restent en vigueur en tant qu'elles s'appliquent aux COM, à Mayotte, aux TAAF et en Nouvelle-Calédonie, sous réserve des compétences en matière domaniale de ces collectivités à la date d'entrée en vigueur du présent décret.

@@ -1,0 +1,15 @@
+# Section 5 : Affectation d'immeubles domaniaux ou détenus en jouissance par l'Etat.
+
+- [Article R81](Article%20R81.md)
+- [Article R82](Article%20R82.md)
+- [Article R83](Article%20R83.md)
+- [Article R83-1](Article%20R83-1.md)
+- [Article R84](Article%20R84.md)
+- [Article R85](Article%20R85.md)
+- [Article R86](Article%20R86.md)
+- [Article R87](Article%20R87.md)
+- [Article R88](Article%20R88.md)
+- [Article R88-1](Article%20R88-1.md)
+- [Article R89](Article%20R89.md)
+- [Article R90](Article%20R90.md)
+- [Article R91](Article%20R91.md)

@@ -1,0 +1,1 @@
+# Paragraphe Ier : Généralités.

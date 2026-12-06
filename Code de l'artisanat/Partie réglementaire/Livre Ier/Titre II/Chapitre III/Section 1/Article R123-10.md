@@ -1,0 +1,10 @@
+# Article R123-10
+
+La chambre notifie au demandeur sa décision tendant à l'accomplissement de l'une des mesures de compensation prévue aux articles R. 123-2 et R. 123-3 dans le délai mentionné à l'article R. 123-8, après une comparaison entre la qualification attestée par le demandeur et le diplôme ou titre de formation mentionné aux articles R. 121-1 à R. 121-5 requis pour l'exercice du métier ou de la partie d'activité en cause.\
+Cette décision rappelle le niveau de qualification requis et le niveau de qualification que possède le demandeur. Elle énumère les matières dont la connaissance, les aptitudes et les compétences sont essentielles pour exercer ou contrôler de manière effective et permanente le métier ou la partie d'activité en cause et pour lesquelles la formation reçue par le demandeur présente des différences substantielles en termes de contenu avec l'un des diplômes ou titres mentionnés aux articles R. 121-1 à R. 121-5. Elle précise les raisons pour lesquelles ces différences substantielles ne peuvent être comblées par les connaissances, aptitudes et compétences acquises au cours de l'expérience professionnelle ou de l'apprentissage tout au long de la vie ayant fait l'objet, à cette fin, d'une validation en bonne et due forme par un organisme compétent.\
+Seules les matières mentionnées à l'alinéa précédent peuvent faire l'objet de l'épreuve d'aptitude ou du stage d'adaptation, dont la durée ne peut être supérieure à trois ans.\
+Le demandeur informe la chambre de son choix de suivre un stage d'adaptation ou de passer une épreuve d'aptitude.\
+Tout recours contentieux contre la décision de la chambre tendant à demander une mesure de compensation est précédé, à peine d'irrecevabilité, d'un recours administratif exercé, dans un délai de deux mois à compter de la notification de cette décision, auprès du préfet du département où la chambre a son siège.
+
+NOTA:
+Conformément à l’article 7 du décret n° 2023-500 du 22 juin 2023, ces dispositions entrent en vigueur le 1er juillet 2023.

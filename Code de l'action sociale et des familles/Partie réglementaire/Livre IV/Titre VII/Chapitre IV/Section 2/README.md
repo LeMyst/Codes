@@ -1,0 +1,15 @@
+# Section 2 : Délégués aux prestations familiales à titre individuel.
+
+- [Article R474-16](Article%20R474-16.md)
+- [Article R474-17](Article%20R474-17.md)
+- [Article R474-18](Article%20R474-18.md)
+- [Article R474-19](Article%20R474-19.md)
+- [Article R474-20](Article%20R474-20.md)
+- [Article R474-21](Article%20R474-21.md)
+- [Article R474-22](Article%20R474-22.md)
+- [Article R474-23](Article%20R474-23.md)
+- [Article R474-24](Article%20R474-24.md)
+- [Article R474-24-1](Article%20R474-24-1.md)
+- [Article R474-25](Article%20R474-25.md)
+- [Article R474-25-1](Article%20R474-25-1.md)
+- [Article R474-26](Article%20R474-26.md)

@@ -1,0 +1,17 @@
+# Sous-section 4 : Dispositions propres à certaines catégories d'établissements
+
+- [Paragraphe 1 : Etablissements et services accueillant des mineurs et jeunes adultes handicapés.](Paragraphe%201/README.md)
+- [Paragraphe 2 : Centres d'action médico-sociale précoce.](Paragraphe%202/README.md)
+- [Paragraphe 3 : Etablissements et services accueillant des mineurs ou des majeurs de moins de vingt et un ans confiés par l'autorité judiciaire.](Paragraphe%203/README.md)
+- [Paragraphe 4 : Etablissements et services d'accompagnement par le travail](Paragraphe%204/README.md)
+- [Paragraphe 5 : Services dispensant des prestations d'aide et d'accompagnement à domicile.](Paragraphe%205/README.md)
+- [Paragraphe 6 : Services dispensant des soins infirmiers à domicile pour personnes âgées ou personnes handicapées.](Paragraphe%206/README.md)
+- [Paragraphe 7 : Foyers d'accueil médicalisés et services d'accompagnement médico-social pour personnes adultes handicapées.](Paragraphe%207/README.md)
+- [Paragraphe 8 : Autres dispositions relatives aux établissements et services qui accueillent des personnes âgées ou des adultes handicapés.](Paragraphe%208/README.md)
+- [Paragraphe 9 : Centres d'hébergement et de réinsertion sociale et centres d'accueil pour demandeurs d'asile](Paragraphe%209/README.md)
+- [Paragraphe 10 : Modalités particulières de financement des établissements hébergeant des personnes âgées dépendantes](Paragraphe%2010/README.md)
+- [Paragraphe 10 bis : Modalités de financement des établissements de santé autorisés à délivrer des soins de longue durée](Paragraphe%2010%20bis/README.md)
+- [Paragraphe 11 : Services mettant en œuvre les mesures de protection des majeurs mentionnés au I de l'article L. 361-1](Paragraphe%2011/README.md)
+- [Paragraphe 12 : Services relevant du 15° du I de l'article L. 312-1.](Paragraphe%2012/README.md)
+- [Paragraphe 12 bis : Groupements de coopération sociale ou médico-sociale](Paragraphe%2012%20bis/README.md)
+- [Paragraphe 13 : Dispositions particulières applicables à diverses catégories d'établissements et de services.](Paragraphe%2013/README.md)

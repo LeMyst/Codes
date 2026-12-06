@@ -1,0 +1,3 @@
+# Article R123-62
+
+Au nombre des membres nommés par le maire au conseil d'administration du centre communal d'action sociale de Marseille doivent figurer au moins un représentant des associations du département qui oeuvrent dans le domaine de l'insertion et de la lutte contre les exclusions, au moins deux représentants des associations familiales désignés sur proposition de l'union départementale des associations familiales, au moins un représentant des associations de retraités et de personnes âgées du département et au moins un représentant des associations de personnes handicapées du département.

@@ -1,0 +1,18 @@
+# Sous-section 3 : Formation, démarche de reconnaissance des savoir-faire et des compétences et validation des acquis de l'expérience des travailleurs handicapés
+
+- [Article D243-14](Article%20D243-14.md)
+- [Article D243-15](Article%20D243-15.md)
+- [Article D243-16](Article%20D243-16.md)
+- [Article D243-17](Article%20D243-17.md)
+- [Article D243-18](Article%20D243-18.md)
+- [Article D243-19](Article%20D243-19.md)
+- [Article D243-20](Article%20D243-20.md)
+- [Article D243-21](Article%20D243-21.md)
+- [Article D243-22](Article%20D243-22.md)
+- [Article D243-23](Article%20D243-23.md)
+- [Article D243-24](Article%20D243-24.md)
+- [Article D243-25](Article%20D243-25.md)
+- [Article D243-26](Article%20D243-26.md)
+- [Article D243-29](Article%20D243-29.md)
+- [Article D243-30](Article%20D243-30.md)
+- [Article D243-31](Article%20D243-31.md)

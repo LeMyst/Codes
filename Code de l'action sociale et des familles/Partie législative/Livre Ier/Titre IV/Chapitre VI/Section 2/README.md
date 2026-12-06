@@ -1,0 +1,18 @@
+# Section 2 : Maisons départementales des personnes handicapées.
+
+- [Article L146-3](Article%20L146-3.md)
+- [Article L146-3-1](Article%20L146-3-1.md)
+- [Article L146-4](Article%20L146-4.md)
+- [Article L146-4-1](Article%20L146-4-1.md)
+- [Article L146-4-2](Article%20L146-4-2.md)
+- [Article L146-4-3](Article%20L146-4-3.md)
+- [Article L146-5](Article%20L146-5.md)
+- [Article L146-6](Article%20L146-6.md)
+- [Article L146-7](Article%20L146-7.md)
+- [Article L146-7-1](Article%20L146-7-1.md)
+- [Article L146-8](Article%20L146-8.md)
+- [Article L146-9](Article%20L146-9.md)
+- [Article L146-10](Article%20L146-10.md)
+- [Article L146-12](Article%20L146-12.md)
+- [Article L146-12-1](Article%20L146-12-1.md)
+- [Article L146-12-2](Article%20L146-12-2.md)

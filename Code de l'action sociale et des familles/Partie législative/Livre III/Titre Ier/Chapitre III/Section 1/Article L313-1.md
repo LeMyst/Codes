@@ -1,0 +1,22 @@
+# Article L313-1
+
+I.-Sauf pour les établissements et services mentionnés au 4° du I de l'article L. 312-1, l'autorisation est accordée pour une durée de quinze ans. Le renouvellement, total ou partiel, est notamment subordonné aux résultats des évaluations mentionnées au premier alinéa de l'article L. 312-8, dans des conditions définies par décret.
+
+Toute autorisation est, totalement ou partiellement, réputée caduque si tout ou partie de l'activité de l'établissement ou du service n'est pas ouverte au public dans un délai et selon des conditions fixés par décret. Ce décret fixe également les conditions selon lesquelles l'autorité compétente mentionnée à l'article L. 313-3 peut prolonger ce délai.
+
+L'autorisation ne peut être cédée qu'avec l'accord de l'autorité compétente pour la délivrer, qui s'assure que le cessionnaire pressenti remplit les conditions pour gérer l'établissement, le service ou le lieu de vie et d'accueil dans le respect de l'autorisation préexistante, le cas échéant au regard des conditions dans lesquelles il gère déjà, conformément aux dispositions du présent code, d'autres établissements, services ou lieux de vie et d'accueil. La décision autorisant la cession est prise et publiée dans les mêmes conditions qu'une autorisation délivrée en application de l'article L. 313-2. Toutefois, le délai prévu au deuxième alinéa de cet article est alors réduit à trois mois.
+
+II.-Au moins deux mois avant sa mise en œuvre, tout changement important dans l'activité, l'installation, l'organisation, la direction ou le fonctionnement d'un établissement, d'un service ou d'un lieu de vie et d'accueil soumis à autorisation est déclaré à l'autorité compétente ayant délivré l'autorisation. Celle-ci peut faire opposition dans un délai de deux mois à compter de la déclaration par une décision motivée, s'il apparaît que le changement envisagé méconnaît les dispositions du présent code, ne respecte pas les conditions de l'autorisation mentionnées à l'article L. 313-4 ou présente des risques susceptibles d'affecter la prise en charge des personnes accueillies ou accompagnées ou le respect de leurs droits.
+
+III.-Au moins deux mois avant sa mise en œuvre, tout changement dans les modalités de contrôle direct ou indirect de la personne morale gestionnaire de l'établissement, du service ou du lieu de vie et d'accueil se traduisant par l'exercice direct ou indirect d'un pouvoir prépondérant de décision ou de gestion par une nouvelle personne morale est déclaré par cette dernière à l'autorité compétente ayant délivré l'autorisation.
+
+L'autorité compétente peut faire opposition dans un délai de deux mois à compter de la réception de la déclaration par une décision motivée, s'il apparaît que le changement envisagé n'offre pas les garanties nécessaires au respect des conditions de l'autorisation mentionnées à l'article L. 313-4 ou présente des risques susceptibles d'affecter la prise en charge des personnes accueillies ou accompagnées ou le respect de leurs droits. L'autorité compétente examine la déclaration de changement le cas échéant au regard des conditions dans lesquelles la nouvelle personne morale assure déjà le contrôle, direct ou indirect, d'une ou de plusieurs personnes morales gestionnaires d'établissements, de services et de lieux de vie et d'accueil.
+
+IV.-Lorsque le changement mentionné aux II et III du présent article s'applique à un gestionnaire d'établissements, de services et de lieux de vie et d'accueil situés dans plusieurs départements, il est déclaré à l'autorité compétente dans le ressort territorial du siège de la personne morale gestionnaire.
+
+Les conditions d'application des mêmes II et III, notamment les modalités de l'instruction conjointe de la déclaration, sont fixées par décret.
+
+V.-Les I et II sont applicables aux couples ou aux personnes qui accueillent habituellement de manière temporaire ou permanente, à temps complet ou partiel, à leur domicile, à titre onéreux, plus de trois personnes âgées ou handicapées adultes.
+
+NOTA:
+Conformément au II de l’article 35 de la loi n° 2024-317 du 8 avril 2024, ces dispositions dans leur rédaction issues dudit article 35 sont applicables aux changements mentionnés aux II et III de l'article L. 313-1 du code de l'action sociale et des familles, dans sa rédaction résultant de ladite loi, intervenant à compter du premier jour du troisième mois suivant la promulgation de ladite loi.

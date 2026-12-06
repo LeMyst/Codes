@@ -1,0 +1,15 @@
+# VII : Dérogations au profit d'organismes divers
+
+- [1° : Activités littéraires ou artistiques](1%C2%B0/README.md)
+- [2° : SAFER](2%C2%B0/README.md)
+- [3° : Syndicats](3%C2%B0/README.md)
+- [5° : Prévention de la multidétention de produits d'épargne générale à régime fiscal spécifique](5%C2%B0/README.md)
+- [5° bis : Contrôle des conditions de revenus pour l'ouverture et la détention d'un compte sur livret d'épargne populaire](5%C2%B0%20bis/README.md)
+- [6° : Agence nationale des fréquences](6%C2%B0/README.md)
+- [6° bis : Commission de régulation de l'énergie](6%C2%B0%20bis/README.md)
+- [7° : Professionnels de l'expertise comptable](7%C2%B0/README.md)
+- [8° : Agence nationale de sécurité du médicament et des produits de santé et Haute Autorité de santé](8%C2%B0/README.md)
+- [9° : Recherche des bénéficiaires d'un contrat d'assurance sur la vie non réclamé](9%C2%B0/README.md)
+- [10° : Exploitants de transports publics ferroviaires, guidés ou routiers](10%C2%B0/README.md)
+- [10° bis Agence de gestion et de recouvrement des avoirs saisis et confisqués](10%C2%B0%20bis%20Agence%20de%20gestion%20et%20de%20recouvrement%20des%20avoirs%20saisis%20et%20confisqu%C3%A9s/README.md)
+- [11° : Activités forestières](11%C2%B0/README.md)

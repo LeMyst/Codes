@@ -1,0 +1,6 @@
+# Article L153
+
+Conformément aux articles L. 815-17 et L. 815-29 du code de la sécurité sociale, les services chargés de l'attribution de l'allocation de solidarité aux personnes âgées mentionnée à l'article L. 815-1 du code de la sécurité sociale ou de l'allocation supplémentaire d'invalidité mentionnée à l'article L. 815-24 du même code peuvent recevoir de l'administration des impôts communication des renseignements nécessaires à la liquidation et au contrôle de ces allocations, ainsi qu'à la mise en œuvre des dispositions de l'article L. 815-13 du code précité notamment en ce qui concerne la détermination du montant des successions.
+
+NOTA:
+Conformément au IV de l’article 77 de la loi n° 2020-1576 du 14 décembre 2020, les présentes dispositions entrent en vigueur le 1<sup>er</sup> janvier 2021, et sont applicables aux allocations dues à compter de cette date. A cette date, les disponibilités, créances et dettes enregistrées par la Caisse des dépôts et consignations au titre du fonds spécial d'invalidité sont transférées de plein droit à la Caisse nationale de l'assurance maladie. Les dépenses qui viendraient à être exposées après le 1er janvier 2021 au titre d'allocations dues pour la période antérieure sont à la charge de l'Etat.

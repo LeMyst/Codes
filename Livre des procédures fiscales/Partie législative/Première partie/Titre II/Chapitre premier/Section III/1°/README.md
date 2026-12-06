@@ -1,0 +1,15 @@
+# 1° : Garanties accordées au contribuable en matière de vérification
+
+- [Article L47](Article%20L47.md)
+- [Article L47 A](Article%20L47%20A.md)
+- [Article L47 AA](Article%20L47%20AA.md)
+- [Article L47 AB](Article%20L47%20AB.md)
+- [Article L47 B](Article%20L47%20B.md)
+- [Article L47 C](Article%20L47%20C.md)
+- [Article L48](Article%20L48.md)
+- [Article L49](Article%20L49.md)
+- [Article L50](Article%20L50.md)
+- [Article L51](Article%20L51.md)
+- [Article L52](Article%20L52.md)
+- [Article L52 A](Article%20L52%20A.md)
+- [Article L52 B](Article%20L52%20B.md)

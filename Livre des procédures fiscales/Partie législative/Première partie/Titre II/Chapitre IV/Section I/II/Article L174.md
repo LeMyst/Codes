@@ -1,0 +1,8 @@
+# Article L174
+
+Par dérogation à l'article L. 173, les omissions ou les erreurs concernant la taxe sur la vacance des locaux d'habitation mentionnée à l'article 1406 bis du code général des impôts, la taxe d'habitation sur les résidences secondaires mentionnée à l'article 1407 du même code, la taxe professionnelle, la cotisation foncière des entreprises et la cotisation sur la valeur ajoutée des entreprises peuvent être réparées par l'administration jusqu'à l'expiration de la troisième année suivant celle au titre de laquelle l'imposition est due.
+
+Par exception aux dispositions du premier alinéa, le droit de reprise de l'administration s'exerce jusqu'à la fin de la dixième année qui suit celle au titre de laquelle l'imposition est due lorsque l'administration a dressé un procès-verbal de flagrance fiscale dans les conditions prévues à l'article L. 16-0 BA au titre d'une année postérieure ou lorsque le contribuable exerce une activité occulte. L'activité occulte est réputée exercée lorsque le contribuable n'a pas déposé dans le délai légal les déclarations qu'il était tenu de souscrire et soit n'a pas fait connaître son activité à l'organisme mentionné au deuxième alinéa de l'article L. 123-33 du code de commerce, soit s'est livré à une activité illicite.
+
+NOTA:
+Conformément au VIII de l’article 1 de la loi n° 2019-486 du 22 mai 2019 les présentes dispositions entrent en vigueur à une date fixée par décret en Conseil d'Etat, et au plus tard le 1er janvier 2023. Ce décret définit les modalités transitoires mises en œuvre à compter de la mise en place de l'organisme prévu au deuxième alinéa de l'article L. 123-33 du code de commerce, qui intervient au plus tard le 1er janvier 2021.

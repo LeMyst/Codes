@@ -1,0 +1,10 @@
+# Article L341-1
+
+Il est établi dans chaque département une liste des monuments naturels et des sites dont la conservation ou la préservation présente, au point de vue artistique, historique, scientifique, légendaire ou pittoresque, un intérêt général.
+
+Après l'enquête publique réalisée conformément au chapitre III du titre II du livre Ier, l'inscription sur la liste est prononcée par arrêté du ministre chargé des sites et, en Corse, par délibération de l'Assemblée de Corse après avis du représentant de l'Etat.
+
+L'inscription entraîne, sur les terrains compris dans les limites fixées par l'arrêté, l'obligation pour les intéressés de ne pas procéder à des travaux autres que ceux d'exploitation courante en ce qui concerne les fonds ruraux et d'entretien en ce qui concerne les constructions sans avoir avisé, quatre mois d'avance, l'administration de leur intention.
+
+NOTA:
+Ces dispositions s'appliquent aux projets, plans, programmes ou autres documents de planification pour lesquels l'arrêté d'ouverture et d'organisation de l'enquête publique est publié à compter du premier jour du sixième mois après la publication du décret en Conseil d'Etat prévu à l'article L. 123-19 du code de l'environnement.

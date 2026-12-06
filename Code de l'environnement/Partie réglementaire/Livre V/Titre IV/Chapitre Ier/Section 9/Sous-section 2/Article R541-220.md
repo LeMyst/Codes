@@ -1,0 +1,7 @@
+# Article R541-220
+
+I.-Lorsque l'équipement est proposé à la vente en magasin, le vendeur fait figurer, selon les modalités et la signalétique prévues par l'arrêté mentionné au I de l'article R. 541-218, l'indice de durabilité, de manière visible, lisible et aisément accessible sur chaque équipement proposé à la vente ou à proximité immédiate.
+
+II.-Lorsque l'équipement est proposé à la vente à distance, le vendeur affiche l'indice de durabilité de manière visible, lisible et aisément accessible dans la présentation de l'équipement et dans toutes les pages internet sur lesquelles il est proposé de procéder à l'achat de l'équipement, à proximité de l'indication de son prix, selon les modalités et la signalétique prévues par l'arrêté mentionné au I de l'article R. 541-218. Cette obligation ne s'applique pas aux pages récapitulatives de commande et de paiement.
+
+III.-Le vendeur met également à disposition des consommateurs le tableau mentionné au 2° du II de l'article R. 541-218, par tout procédé approprié. Lorsque l'équipement est proposé à la vente en magasin, un affichage en rayon informe le consommateur de l'existence du tableau et de la possibilité d'y avoir accès. Sur demande du client, un exemplaire doit lui être délivré sous un format papier ou dématérialisé, selon son choix. Lorsque l'équipement est proposé à la vente en ligne, ce tableau est accessible directement depuis les pages internet où est affiché l'indice de durabilité.

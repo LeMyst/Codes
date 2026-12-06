@@ -1,0 +1,38 @@
+# Article L229-15
+
+I.-Des quotas d'émission de gaz à effet de serre sont délivrés gratuitement par l'autorité administrative sur demande des exploitants soumis à l'obligation de restitution de quotas prévue au II de l'article L. 229-7, pour des installations bénéficiant de l'autorisation mentionnée au premier alinéa de l'article L. 229-6. Ces quotas sont délivrés annuellement et sont affectés à une période déterminée.
+
+L'affectation a lieu au titre de périodes de cinq années civiles consécutives, la première commençant le 1er janvier 2021.
+
+II.-Aucun quota n'est délivré à titre gratuit à une installation qui a cessé son activité. Les installations pour lesquelles l'autorisation mentionnée au premier alinéa de l'article L. 229-6 a expiré ou a été retirée ainsi que les installations dont l'activité ou la reprise d'activité est techniquement impossible sont considérées comme ayant cessé leur activité.
+
+Aucun quota n'est délivré gratuitement pour la production d'électricité, à l'exception de l'électricité produite à partir de gaz résiduaire.
+
+III.-Pour les années civiles 2021 à 2026, la quantité initiale de quotas correspond à 30 % de la quantité fixée conformément aux mesures mentionnées au paragraphe 1 de l'article 10 bis de la directive 2003/87/ CE du 13 octobre 2003. A compter de 2027, ce pourcentage diminue linéairement chaque année pour parvenir à une quantité initiale de quotas nulle en 2030.
+
+Pour le chauffage urbain, le pourcentage mentionné à l'alinéa précédent est, par dérogation, maintenu à 30 % pour toutes les années civiles postérieures à 2026.
+
+Par dérogation aux deux alinéas précédents, la quantité initiale de quotas pour les secteurs ou sous-secteurs exposés à un risque important de fuite de carbone est de 100 % de la quantité déterminée conformément aux mesures mentionnées au paragraphe 1 de l'article 10 bis de la directive 2003/87/ CE du 13 octobre 2003. A compter du 1er janvier 2021, ces secteurs et sous-secteurs sont déterminés par les actes délégués pris en application du paragraphe 5 de l'article 10 ter de la même directive.
+
+Sous réserve de l'application du règlement (UE) 2023/956 du Parlement européen et du Conseil du 10 mai 2023 établissant un mécanisme d'ajustement carbone aux frontières, aucun quota n'est délivré à titre gratuit pour la fabrication des marchandises énumérées à l'annexe I du même règlement.
+
+Par dérogation à l'avant-dernier alinéa du présent III, jusqu'au 31 décembre 2033, la fabrication des marchandises mentionnées à l'annexe I du règlement (UE) 2023/956 du Parlement européen et du Conseil du 10 mai 2023 précité fait l'objet d'une allocation de quotas à titre gratuit en quantités réduites. Ces quantités sont calculées par application d'un facteur de réduction à l'allocation de quotas à titre gratuit pour la fabrication de ces marchandises. Ce facteur est égal à 100 % pour la période comprise entre l'entrée en vigueur du même règlement et le 31 décembre 2025 et, sous réserve de l'application du b du paragraphe 2 de l'article 36 du même règlement, est égal à 97,5 % en 2026, à 95 % en 2027, à 90 % en 2028, à 77,5 % en 2029, à 51,5 % en 2030, à 39 % en 2031, à 26,5 % en 2032 et à 14 % en 2033.
+
+IV.-La quantité de quotas délivrés gratuitement est égale par défaut à la quantité initiale de quotas définie au III.
+
+Ces montants par défaut peuvent être adaptés dans les cas prévus au paragraphe 5 de l'article 10 bis de la directive 2003/87/ CE du Parlement européen et du Conseil du 13 octobre 2003 précitée. Cette adaptation est effectuée de manière uniforme. Cependant, les installations dont les niveaux d'émission de gaz à effet de serre sont inférieurs à la moyenne des 10 % d'installations les plus efficaces d'un secteur ou d'un sous-secteur de l'Union européenne pour les référentiels pertinents au cours d'une année lors de laquelle une adaptation s'applique ne sont pas soumises à une telle adaptation.
+
+IV bis.-Si une installation est concernée par l'obligation d'effectuer un audit énergétique ou de mettre en œuvre un système de management de l'énergie certifié en application de l'article 8 de la directive 2012/27/ UE du Parlement européen et du Conseil du 25 octobre 2012 relative à l'efficacité énergétique, modifiant les directives 2009/125/ CE et 2010/30/ UE et abrogeant les directives 2004/8/ CE et 2006/32/ CE et si les recommandations du rapport d'audit ou du système de management de l'énergie certifié ne sont pas appliquées, à moins que le temps de retour sur investissement des investissements correspondants ne dépasse trois ans ou que le coût de ces investissements ne soit disproportionné, la quantité de quotas alloués à titre gratuit est réduite de 20 %. La quantité de quotas alloués à titre gratuit n'est pas réduite si l'exploitant démontre qu'il a mis en œuvre d'autres mesures de réduction des émissions de gaz à effet de serre équivalentes à celles qui sont recommandées dans le rapport d'audit ou dans le système de management de l'énergie certifié pour l'installation concernée. Les modalités d'application du présent IV bis sont fixées par décret en Conseil d'Etat.
+
+IV ter.-La réduction de 20 % mentionnée au IV bis est également appliquée dans le cas où, au 1er mai 2024, un exploitant d'installations dont les niveaux d'émission de gaz à effet de serre sont supérieurs au quatre-vingtième centile des niveaux d'émission pour les référentiels de produits pertinents n'a pas établi, pour chacune de ces installations, un plan de neutralité climatique pour ses activités relevant du périmètre défini à l'article L. 229-5. Cette réduction s'applique aussi dans le cas où les valeurs cibles de ce plan n'ont pas été atteintes et ses jalons intermédiaires n'ont pas été respectés pour la période allant jusqu'au 31 décembre 2025 ou pour la période allant de 2026 à 2030. Ces valeurs cibles sont présumées ne pas avoir été atteintes et ces jalons intermédiaires sont présumés ne pas avoir été respectés dans le cas où l'atteinte et le respect n'ont pas été vérifiés aux frais de l'exploitant par un organisme accrédité à cet effet.
+
+Le contenu du plan de neutralité climatique mentionné au premier alinéa du présent IV ter et les modalités de sa mise en œuvre et de son contrôle sont fixés par décret en Conseil d'Etat.
+
+V.-Sur la base de la déclaration mentionnée au premier alinéa de l'article L. 229-16, pour les installations dont l'activité a augmenté ou diminué, selon une évaluation réalisée sur la base d'une moyenne mobile de deux années, de plus de 15 % par rapport au niveau initialement retenu pour déterminer la quantité de quotas délivrés gratuitement pour une période mentionnée au I, la quantité de quotas délivrés gratuitement pour cette période est adaptée conformément aux actes d'exécution mentionnés au paragraphe 21 de l'article 10 bis de la directive 2003/87/ CE du 13 octobre 2003.
+
+Les modalités d'application du présent V sont fixées par décret.
+
+VI.-Par dérogation au IV, les modalités de délivrance des quotas à titre gratuit et de fixation des quantités de quotas délivrés gratuitement sont adaptées pour les installations nouvellement entrées dans le champ d'application de la présente section. Un décret en Conseil d'Etat précise ces modalités, ainsi que la définition des installations nouvellement entrées dans le champ d'application de la présente section. Aucun quota n'est délivré gratuitement au titre de la production d'électricité par des installations nouvellement entrées dans le champ d'application de la présente section.
+
+NOTA:
+Conformément au II de l’article 18 de la loi n° 2024-364 du 22 avril 2024, ces dispositions entrent en vigueur le 1er janvier 2026.

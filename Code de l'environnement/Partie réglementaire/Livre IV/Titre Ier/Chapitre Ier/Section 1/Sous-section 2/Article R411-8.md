@@ -1,0 +1,6 @@
+# Article R411-8
+
+Lorsque la dérogation concerne une espèce protégée au titre de l'article L. 411-1, menacée d'extinction en France en raison de la faiblesse, observée ou prévisible, de ses effectifs et dont l'aire de répartition excède le territoire d'un département, qui figure à ce titre sur la liste établie en application de l'article R. 411-8-1, le préfet saisit pour avis le Conseil national de la protection de la nature dans les conditions prévues à l'article R. 411-13-2. Si l'avis du Conseil national de la protection de la nature est défavorable, le préfet saisit pour avis conforme le ministre chargé de la protection de la nature ainsi que, si la dérogation concerne une espèce marine, le ministre chargé des pêches maritimes. Les ministres se prononcent sur ces espèces figurant sur la liste établie au titre de l'article R. 411-8-1, le cas échéant en prévoyant des prescriptions dont la dérogation sera assortie. Leur avis est réputé favorable au-delà d'un délai de quarante-cinq jours à compter de leur saisine.
+
+NOTA:
+Conformément au II de l'article 37 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent aux demandes de dérogation présentées à compter de l'entrée en vigueur du décret précité, soit le 26 novembre 2026.

@@ -1,0 +1,10 @@
+# Article L332-9
+
+Les territoires classés en réserve naturelle ne peuvent être ni détruits ni modifiés dans leur état ou dans leur aspect, sauf autorisation spéciale du conseil régional pour les réserves naturelles régionales, ou du représentant de l'Etat ou du ministre chargé de la protection de la nature pour les réserves naturelles nationales. En Corse, l'autorisation relève de l'Assemblée de Corse lorsque la collectivité territoriale a pris la décision de classement.
+
+Un décret en Conseil d'Etat fixe les modalités de cette autorisation, notamment la consultation préalable des organismes compétents.
+
+Toutefois, les travaux urgents indispensables à la sécurité des biens ou des personnes peuvent être réalisés après information de l'autorité compétente, sans préjudice de leur régularisation ultérieure.
+
+NOTA:
+Conformément à l'article 15 de l'ordonnance n° 2017-80 du 26 janvier 2017, ces dispositions entrent en vigueur le 1er mars 2017 sous réserves des dispositions citées audit article.

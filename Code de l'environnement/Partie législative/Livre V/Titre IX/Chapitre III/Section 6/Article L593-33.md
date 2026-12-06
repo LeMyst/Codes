@@ -1,0 +1,10 @@
+# Article L593-33
+
+I.-Les équipements, installations, ouvrages, travaux ou activités inscrits à l'une des catégories comprises dans une des nomenclatures prévues aux articles L. 214-2 et L. 511-2, implantés ou exercés dans le périmètre d'une installation nucléaire de base, mais non nécessaires à son fonctionnement, restent soumis, selon le cas, aux dispositions du chapitre unique du titre VIII du livre Ier, de la section 1 du chapitre IV du titre Ier du livre II ou à celles du titre Ier du présent livre, l' Autorité de sûreté nucléaire et de radioprotection exerçant alors les attributions en matière de décisions individuelles et de contrôle prévues par ces dispositions, ainsi que celles prévues par les dispositions de la section 2 du chapitre IX du titre II du livre II à l'exception des décisions d'affectation des quotas d'émission de gaz à effet de serre à titre gratuit prises en application de l'article L. 229-15.
+
+II.-L'Autorité de sûreté nucléaire et de radioprotection est l'autorité administrative compétente, mentionnée au chapitre VII du titre V du présent livre, pour prendre les décisions individuelles et pour le contrôle du suivi en service des appareils à pression mentionnés à l'article L. 557-1 et implantés dans le périmètre d'une installation nucléaire de base.
+
+III.-L'Autorité de sûreté nucléaire et de radioprotection peut, dans les mêmes conditions que pour les installations nucléaires de base, édicter des prescriptions à l'exploitant portant sur des activités mises en œuvre hors du périmètre des installations nucléaires de base et participant aux dispositions techniques ou d'organisation mentionnées au deuxième alinéa de l'article L. 593-7, qu'elles soient exercées par l'exploitant ou par ses fournisseurs, prestataires ou sous-traitants. Les règles générales mentionnées à l'article L. 593-4 peuvent porter sur ces activités.
+
+NOTA:
+Conformément à l’article 20 de la loi n° 2024-450 du 21 mai 2024, ces dispositions entrent en vigueur le 1er janvier 2025.

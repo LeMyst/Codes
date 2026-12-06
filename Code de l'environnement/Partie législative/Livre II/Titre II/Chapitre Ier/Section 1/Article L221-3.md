@@ -1,0 +1,6 @@
+# Article L221-3
+
+Dans chaque région, et dans la collectivité territoriale de Corse, l'Etat confie la mise en oeuvre de la surveillance prévue à l'article L. 221-2 à un organisme agréé pour un ou des paramètres donnés de la qualité de l'air. Celui-ci associe, de façon équilibrée, des représentants de l'Etat et de l'Agence de l'environnement et de la maîtrise de l'énergie, des collectivités territoriales et leurs groupements, des représentants des diverses activités contribuant à l'émission des substances surveillées, des associations de protection de l'environnement agréées au titre de l'article L. 141-1, des associations agréées de consommateurs et, le cas échéant, faisant partie du même collège que les associations, des personnalités qualifiées. Les modalités d'application du présent article sont définies par un décret en Conseil d'Etat.
+
+NOTA:
+Loi n° 2010-788 du 12 juillet 2010, article 180 : Les dispositions du 1° du I de l'article 180 de la loi n° 2010-788 du 12 juillet 2010 entrent en vigueur à une date fixée par décret et au plus tard dix-huit mois après la promulgation de la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement, c'est à dire le 12 janvier 2012. Le décret n° 2010-1268 du 22 octobre 2010 fixe dans son article 1er la date d'entrée en vigueur au 1er janvier 2012.

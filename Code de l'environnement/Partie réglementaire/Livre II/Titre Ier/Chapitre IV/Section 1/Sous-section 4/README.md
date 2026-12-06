@@ -1,0 +1,15 @@
+# Sous-section 4 : Dispositions communes aux opérations soumises à autorisation ou à déclaration
+
+- [Article R214-42](Article%20R214-42.md)
+- [Article R214-43](Article%20R214-43.md)
+- [Article R214-44](Article%20R214-44.md)
+- [Article R214-45](Article%20R214-45.md)
+- [Article R214-46](Article%20R214-46.md)
+- [Article R214-47](Article%20R214-47.md)
+- [Article R214-48](Article%20R214-48.md)
+- [Article R214-49](Article%20R214-49.md)
+- [Article R214-52](Article%20R214-52.md)
+- [Article R214-53](Article%20R214-53.md)
+- [Article R214-54](Article%20R214-54.md)
+- [Article R214-55](Article%20R214-55.md)
+- [Article R214-56](Article%20R214-56.md)

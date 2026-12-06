@@ -1,0 +1,8 @@
+# Article R214-22
+
+S'il ne peut être statué sur la demande avant la date d'expiration de l'autorisation ou la date fixée pour le réexamen de certaines de ses dispositions, les prescriptions applicables antérieurement à cette date continuent à s'appliquer jusqu'à ce que le préfet ait pris sa décision, sans préjudice des dispositions de l'article R. 181-45.
+
+L'arrêté préfectoral, renouvelant une autorisation ou prorogeant la validité de certaines de ses dispositions, est soumis aux modalités de publication prévues à l'article R. 181-44.
+
+NOTA:
+Se reporter aux dispositions de l'article 17 du décret n° 2017-81 du 26 janvier 2017 qui précisent les réserves d'entrée en vigueur.

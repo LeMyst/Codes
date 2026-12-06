@@ -1,0 +1,39 @@
+# Article L229-5
+
+I. - La présente section s'applique aux installations classées et aux équipements et installations nécessaires à l'exploitation d'une installation nucléaire de base mentionnés à l'article L. 593-3 qui exercent une des activités dont la liste est fixée par décret en Conseil d'Etat. Pour l'établissement de cette liste, il est tenu compte de la capacité de production, du rendement de l'installation ou de l'équipement et du type d'énergie utilisé.
+
+Les dispositions de la présente section s'appliquent également aux exploitants d'aéronef dont la France est l'Etat membre responsable au titre des émissions de gaz à effet de serre au cours de tout vol à l'arrivée ou au départ d'un aérodrome situé sur le territoire d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen, à l'exception des vols dont la liste est fixée par décret.
+
+La présente section s'applique également aux compagnies maritimes dont la France est l'Etat membre responsable, pour les activités de transport maritime précisées aux articles L. 229-18-3 et L. 229-18-4.
+
+Les gaz à effet de serre sont les gaz énumérés à l'annexe II de la directive 2003/87/ CE du 13 octobre 2003 et les autres composants gazeux de l'atmosphère, tant naturels qu'anthropiques, qui absorbent et renvoient un rayonnement infrarouge. La liste des gaz à effet de serre entrant dans le champ d'application de la présente section est fixée par décret en Conseil d'Etat.
+
+II. - Au sens de la présente section :
+
+1° Une “ tonne d'équivalent dioxyde de carbone ” est une tonne métrique de dioxyde de carbone (CO2) ou une quantité de tout autre gaz à effet de serre mentionné sur la liste prévue au dernier alinéa du I et ayant un potentiel de réchauffement climatique équivalent à celui d'une tonne métrique de dioxyde de carbone ;
+
+2° Un “ quota d'émission de gaz à effet de serre ” est un quota autorisant à émettre une tonne d'équivalent dioxyde de carbone au cours d'une période donnée et transférable dans les conditions prévues à la présente section ;
+
+3° Le terme “ installation ” utilisé sans précision supplémentaire désigne indifféremment une installation classée mentionnée à l'article L. 511-1 ou un équipement ou une installation mentionnés à l'article L. 593-3 ;
+
+4° Un “ exploitant d'aéronef ” est la personne qui exploite un aéronef au moment où il effectue une activité aérienne, ou le propriétaire de l'aéronef lorsque la personne qui exploite un aéronef n'est pas connue ou n'est pas identifiée par son propriétaire ;
+
+5° Un “ exploitant d'aéronef dont la France est l'Etat membre responsable ” est un exploitant d'aéronef détenteur d'une licence d'exploitation délivrée par l'autorité administrative française conformément à l'article L. 6412-2 du code des transports ou, si ce n'est pas le cas, un exploitant dont les émissions attribuées à la France sont les plus élevées parmi celles attribuées aux Etats membres de l'Union européenne figurant sur la liste mentionnée à l'article 18 bis de la directive 2003/87/ CE du Parlement européen et du Conseil du 13 octobre 2003 établissant un système d'échange de quotas d'émission de gaz à effet de serre dans la Communauté et modifiant la directive 96/61/ CE du Conseil, établie et publiée par la Commission européenne ;
+
+6° Les “ effets de l'aviation hors CO2 ” sont les effets sur le climat du rejet, lors de la combustion du carburant, d'oxydes d'azote (NOx), de particules de suie et d'espèces de soufre oxydées ainsi que les effets de la vapeur d'eau, notamment des traînées de condensation, provenant d'un aéronef effectuant une des activités aériennes mentionnées au deuxième alinéa du I du présent article ;
+
+7° Une “ compagnie maritime ” est un propriétaire de navire ou tout autre organisme ou personne, tel que l'armateur gérant ou l'affréteur coque nue, auquel le propriétaire d'un navire a confié la responsabilité de l'exploitation du navire et qui, en assumant cette responsabilité, a accepté de s'acquitter des tâches et des obligations imposées par le code international de gestion pour la sécurité de l'exploitation des navires et la prévention de la pollution, figurant à l'annexe I du règlement (CE) n° 336/2006 du Parlement européen et du Conseil du 15 février 2006 relatif à l'application du code international de gestion de la sécurité dans la Communauté et abrogeant le règlement (CE) n° 3051/95 du Conseil ;
+
+8° Une “ compagnie maritime dont la France est l'autorité responsable ” est soit une compagnie maritime immatriculée en France, soit une compagnie maritime non immatriculée dans un Etat membre de l'Union européenne lorsque la France est, parmi ces Etats membres, le pays dans lequel ses navires ont effectué le plus grand nombre estimé d'escales lors de leurs voyages, relevant des catégories mentionnées au II de l'article L. 229-18-3 du présent code, des quatre dernières années de surveillance, soit une compagnie maritime non immatriculée dans un Etat membre et n'ayant pas effectué de voyage relevant de ces catégories au cours des quatre dernières années de surveillance, si la France constitue le pays d'arrivée ou de départ du premier voyage de ce type effectué par un navire de cette compagnie maritime. La liste des compagnies maritimes attribuées à la France est arrêtée et mise à jour par l'acte d'exécution mentionné au paragraphe 2 de l'article 3 octies septies de la directive 2003/87/ CE du Parlement européen et du Conseil du 13 octobre 2003 précitée. L'autorité responsable d'une compagnie maritime conserve cette responsabilité indépendamment des modifications ultérieures des activités de la compagnie maritime ou de son immatriculation, jusqu'à ce que ces modifications soient prises en compte dans une liste mise à jour ;
+
+9° Un “ port d'escale ” est le port dans lequel s'arrête un navire pour charger ou décharger des marchandises ou pour embarquer ou débarquer des passagers ou le port dans lequel un navire de ravitaillement en mer s'arrête pour changer d'équipage ; les arrêts uniquement destinés au ravitaillement en combustible, à l'approvisionnement, au changement d'équipage d'un navire autre qu'un navire de ravitaillement en mer, à la mise en cale sèche ou à des réparations à effectuer sur le navire, ses équipements ou les deux, les arrêts dans un port dus au fait que le navire a besoin d'assistance ou est en détresse, les transferts de navire à navire effectués en dehors des ports, les arrêts effectués à seule fin de trouver abri par mauvais temps ou rendus nécessaires par des activités de recherche et de sauvetage ainsi que les arrêts de porte-conteneurs effectués dans un port voisin de transbordement de conteneurs recensé dans l'acte d'exécution adopté conformément au paragraphe 2 de l'article 3 octies bis de la même directive sont exclus ;
+
+10° Un “ voyage ” est le déplacement d'un navire commençant ou se terminant dans un port d'escale et ayant pour objet le transport de passagers ou de marchandises à des fins commerciales ;
+
+11° Un “ navire de croisière ” est un navire à passagers sans pont à cargaison et qui est conçu exclusivement pour le transport commercial de passagers hébergés pour un voyage en mer ;
+
+12° Une “ région ultrapériphérique ” est l'un des territoires mentionnés à l'article 349 du traité sur le fonctionnement de l'Union européenne ;
+
+13° Un “ pays et territoire d'outre-mer ” est l'un des territoires mentionnés à l'article 198 et énumérés à l'annexe II du même traité. ; Les dispositions du présent article ne s'appliquent pas aux exploitants d'aéronefs pour les vols qu'ils effectuent à l'arrivée ou au départ d'un aérodrome situé dans la collectivité territoriale de Saint-Pierre-et-Miquelon.
+
+III. - Les dispositions du présent article ne s'appliquent pas aux exploitants d'aéronefs pour les vols qu'ils effectuent à l'arrivée ou au départ d'un aérodrome situé dans la collectivité territoriale de Saint-Pierre-et-Miquelon.

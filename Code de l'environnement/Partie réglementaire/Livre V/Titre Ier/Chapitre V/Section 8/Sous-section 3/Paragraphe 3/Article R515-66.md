@@ -1,0 +1,8 @@
+# Article R515-66
+
+I. ― Sans préjudice des articles R. 181-43 et R. 181-54, lorsque les conclusions sur les meilleures techniques disponibles fixent des niveaux d'émission associés à ces meilleures techniques, des valeurs limites d'émission sont fixées pour les mêmes périodes, ou pour des périodes plus courtes, et pour les mêmes conditions de référence que celles associées auxdits niveaux.
+
+II. ― En application de l'article R. 512-28, l'arrêté d'autorisation peut en outre fixer des valeurs limites d'émission pour d'autres périodes et pour d'autres conditions de référence.
+
+NOTA:
+Se reporter aux dispositions de l'article 17 du décret n° 2017-81 du 26 janvier 2017 qui précisent les réserves d'entrée en vigueur.

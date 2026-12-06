@@ -1,0 +1,17 @@
+# Paragraphe 1 : Déclaration
+
+- [Article D213-48-21](Article%20D213-48-21.md)
+- [Article D213-48-22](Article%20D213-48-22.md)
+- [Article D213-48-23](Article%20D213-48-23.md)
+- [Article D213-48-24](Article%20D213-48-24.md)
+- [Article D213-48-25](Article%20D213-48-25.md)
+- [Article D213-48-25-1](Article%20D213-48-25-1.md)
+- [Article D213-48-26](Article%20D213-48-26.md)
+- [Article D213-48-26-1](Article%20D213-48-26-1.md)
+- [Article D213-48-27](Article%20D213-48-27.md)
+- [Article D213-48-27-1](Article%20D213-48-27-1.md)
+- [Article D213-48-28](Article%20D213-48-28.md)
+- [Article D213-48-29](Article%20D213-48-29.md)
+- [Article D213-48-30](Article%20D213-48-30.md)
+- [Article D213-48-31](Article%20D213-48-31.md)
+- [Article D213-48-33](Article%20D213-48-33.md)

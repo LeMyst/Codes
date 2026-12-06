@@ -1,0 +1,16 @@
+# Sous-section 3 : Dispositions applicables aux opérations soumises à déclaration
+
+- [Article R214-32](Article%20R214-32.md)
+- [Article R214-32-1](Article%20R214-32-1.md)
+- [Article R214-33](Article%20R214-33.md)
+- [Article R214-34](Article%20R214-34.md)
+- [Article R214-35](Article%20R214-35.md)
+- [Article R214-35-1](Article%20R214-35-1.md)
+- [Article R214-36](Article%20R214-36.md)
+- [Article R214-37](Article%20R214-37.md)
+- [Article R214-38](Article%20R214-38.md)
+- [Article R214-39](Article%20R214-39.md)
+- [Article R214-40](Article%20R214-40.md)
+- [Article R214-40-1](Article%20R214-40-1.md)
+- [Article R214-40-2](Article%20R214-40-2.md)
+- [Article R214-40-3](Article%20R214-40-3.md)

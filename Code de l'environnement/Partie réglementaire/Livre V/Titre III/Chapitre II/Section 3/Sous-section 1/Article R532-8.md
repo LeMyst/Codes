@@ -1,0 +1,18 @@
+# Article R532-8
+
+La demande d'autorisation d'une utilisation confinée d'organismes génétiquement modifiés des classes de confinement 3 ou 4 comprend un plan d'urgence.
+
+Ce plan définit les modalités d'organisation, les méthodes d'intervention et les moyens nécessaires, y compris en matière d'alerte et d'information, que l'exploitant de l'installation met en œuvre pour assurer la protection du personnel, de la population ou de l'environnement.
+
+Il est modifié chaque fois que les conditions de mise en œuvre des organismes génétiquement modifiés rendent sa mise à jour nécessaire, et lors du renouvellement de l'autorisation.
+
+Une copie du plan d'urgence est :
+
+1° Disponible en permanence dans l'installation où est mise en œuvre l'utilisation confinée ;
+
+2° Transmise par le ministre chargé de la recherche au maire de la commune ou de l'arrondissement dans lequel l'utilisation confinée doit être mise en œuvre qui le transmet aux autres autorités susceptibles d'être appelés à prendre des mesures en cas d'accident.
+
+Il en est de même des modifications de ce plan d'urgence.
+
+NOTA:
+Conformément au I de l'article 10 du décret n° 2021-1905 du 30 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022, sous les réserves énoncées au II et dans les conditions précisées au III dudit article 10 auquel il convient de se reporter.

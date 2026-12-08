@@ -32,6 +32,8 @@ III. - Prennent également part aux réunions du comité, s'ils le souhaitent, e
 
 4° Le directeur général de la cohésion sociale ;
 
+4° bis Le directeur général de la recherche, de l'innovation et du numérique en santé ;
+
 5° Le directeur général de l'alimentation ;
 
 6° Le directeur général de la concurrence, de la consommation et de la répression des fraudes ;

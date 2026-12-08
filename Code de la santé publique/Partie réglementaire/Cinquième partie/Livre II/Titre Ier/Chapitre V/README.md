@@ -1,5 +1,4 @@
 # Chapitre V : Lutte contre les ruptures d'approvisionnement de dispositifs médicaux
 
-- [Article R5215-1](Article%20R5215-1.md)
-- [Article R5215-2](Article%20R5215-2.md)
-- [Article R5215-3](Article%20R5215-3.md)
+- [Section 1 : Modalités d'information et adoption des décisions de l'Agence nationale de sécurité du médicament et des produits de santé](Section%201/README.md)
+- [Section 2 : Prise en charge dérogatoire temporaire de certains dispositifs médicaux à usage individuel](Section%202/README.md)

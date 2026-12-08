@@ -8,7 +8,7 @@ II. ― Le montant de la sanction prononcée ne peut être supérieur à 15 000 
 
 2° Aux 1° et 2° l'article R. 5462-4.
 
-III. ― (Abrogé).
+III. ― Le montant de la sanction prononcée ne peut être supérieur à 15 000 € pour une personne physique et à 15 % du chiffre d'affaires réalisé lors du dernier exercice clos pour le dispositif concerné, dans la limite de 100 000 € pour une personne morale pour les manquements mentionnés au 4° de l'article R. 5461-4.
 
 IV. ― Le montant de la sanction prononcée ne peut être supérieur à 150 000 € pour une personne physique et à 10 % du chiffre d'affaires réalisé lors du dernier exercice clos, dans la limite de 1 000 000 € pour une personne morale, pour les manquements mentionnés :
 
@@ -20,6 +20,6 @@ V. ― Les décisions de sanction financière prononcées peuvent être publiée
 
 VI. ― L'agence peut assortir cette sanction financière lorsque l'auteur du manquement n'a pas régularisé la situation à l'issue du délai fixé par une mise en demeure d'une astreinte journalière qui ne peut être supérieure :
 
-1° A 1 000 € par jour pour les manquements prévus aux 1° et 2° de l'article R. 5461-4 et aux 1° et 2° de l'article R. 5462-4 ;
+1° A 1 000 € par jour pour les manquements prévus aux 1°, 2° et 4° de l'article R. 5461-4 et aux 1° et 2° de l'article R. 5462-4 ;
 
 2° A 2 500 € par jour pour les manquements prévus au 3° de l'article R. 5461-4 et au 3° de l'article R. 5462-4.

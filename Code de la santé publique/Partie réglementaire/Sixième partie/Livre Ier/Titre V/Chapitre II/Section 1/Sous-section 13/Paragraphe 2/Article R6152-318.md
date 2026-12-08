@@ -6,17 +6,15 @@ Le conseil de discipline comprend :
 
 2° Six membres titulaires et six membres suppléants représentant l'administration dont :
 
-a) Un membre titulaire et un membre suppléant, nommés sur proposition du directeur général de la santé ;
+a) Un membre titulaire et un membre suppléant, nommés sur proposition du directeur général de l'offre de soins ;
 
-b) Un membre titulaire et un membre suppléant, nommés sur proposition du directeur général de l'offre de soins ;
+b) Un membre titulaire et un membre suppléant, membres de l'inspection générale des affaires sociales, nommés sur proposition du chef de l'inspection générale des affaires sociales ;
 
-c) Un membre titulaire et un membre suppléant, membres de l'inspection générale des affaires sociales, nommés sur proposition du chef de l'inspection générale des affaires sociales ;
+c) Un membre titulaire et un membre suppléant, membres du corps des médecins inspecteurs de santé publique ou du corps des pharmaciens inspecteurs de santé publique, désignés par le ministre chargé de la santé ;
 
-d) Un membre titulaire et un membre suppléant, membres du corps des médecins inspecteurs de santé publique ou du corps des pharmaciens inspecteurs de santé publique, désignés par le ministre chargé de la santé ;
+d) Un membre titulaire et un membre suppléant, membres du corps des personnels de direction des établissements mentionnés aux 1° et 2° de l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière, nommés sur proposition de l'organisation la plus représentative des établissements mentionnés à ce même article 2 ;
 
-e) Un membre titulaire et un membre suppléant, membres du corps des personnels de direction des établissements mentionnés aux 1° et 2° de l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière, nommés sur proposition de l'organisation la plus représentative des établissements mentionnés à ce même article 2 ;
-
-f) Un membre titulaire et un membre suppléant, nommés sur proposition du directeur général du Centre national de gestion ;
+e) Deux membres titulaires et deux membres suppléants, nommés sur proposition du directeur général du Centre national de gestion ;
 
 Pour la désignation des représentants de l'administration, le conseil de discipline a vocation à assurer la représentation équilibrée de la répartition entre les femmes et les hommes.
 

@@ -20,7 +20,7 @@ g) Un sous-directeur de la direction générale de l'offre de soins, désigné p
 
 h) Le directeur général d'une agence régionale de santé ou son représentant désigné par le secrétaire général des ministères chargés des affaires sociales ;
 
-i) Le délégué ministériel au numérique en santé ou son représentant ;
+i) Le directeur général de la recherche, de l'innovation et du numérique en santé ou son représentant ;
 
 2° Trois personnalités qualifiées dans les domaines de compétence de l'agence, désignées par arrêté conjoint des ministres chargés de la santé, des affaires sociales et de la sécurité sociale ;
 

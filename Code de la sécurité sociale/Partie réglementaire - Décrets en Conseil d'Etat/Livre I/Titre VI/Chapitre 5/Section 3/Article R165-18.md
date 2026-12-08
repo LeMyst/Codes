@@ -16,7 +16,7 @@ b) Un membre suppléant appelé à remplacer le membre titulaire mentionné au 2
 
 C.-Sept membres ayant une voix consultative :
 
-1° Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de l'offre de soins et le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
+1° Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de la recherche, de l'innovation et du numérique en santé et le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
 
 2° Les directeurs de la Caisse nationale de l'assurance maladie, de la Caisse centrale de la mutualité sociale agricole et de l'Union nationale des caisses d'assurance maladie, ou leurs représentants, qu'ils désignent.
 
@@ -27,6 +27,3 @@ A.-Le directeur général de l'agence de la biomédecine ou son représentant, l
 B.-Le directeur central du service de santé des armées, lorsque la commission examine l'inscription, le renouvellement ou la modification d'inscription des orthoprothèses sur mesure, des chaussures orthopédiques et des véhicules pour handicapés physiques ;
 
 III.-La commission entend, chaque fois que de besoin, un représentant du laboratoire national d'essai ou du centre d'études et de recherche sur l'appareillage des handicapés. Elle peut également entendre toute personne qualifiée ou tout expert dont elle juge l'audition utile.
-
-NOTA:
-Conformément à l'article 2 IV du décret n° 2018-444 du 4 juin 2018, les présentes dispositions s'appliquent à compter du prochain renouvellement de la commission nationale d'évaluation des dispositifs médicaux et des technologies de santé suivant la publication dudit décret.

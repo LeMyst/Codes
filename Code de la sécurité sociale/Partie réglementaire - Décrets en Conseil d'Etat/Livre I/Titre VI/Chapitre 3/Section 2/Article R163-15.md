@@ -16,11 +16,8 @@ b) Un membre suppléant appelé à remplacer un des membres titulaires mentionn�
 
 3° Six membres ayant une voix consultative :
 
-a) Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de l'offre de soins, le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
+a) Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de la recherche, de l'innovation et du numérique en santé, le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
 
 b) Les directeurs de la Caisse nationale de l'assurance maladie et de la caisse centrale de la Mutualité sociale agricole, ou leurs représentants, qu'ils désignent.
 
 II.-La commission peut également entendre toute personne qualifiée ou tout expert dont elle juge l'audition utile.
-
-NOTA:
-Conformément à l'article 2 III du décret n° 2018-444 du 4 juin 2018, les présentes dispositions s'appliquent à compter du prochain renouvellement de la commission de la transparence suivant la publication dudit décret.

@@ -6,7 +6,7 @@ I. - L'article 199 terdecies-0 A s'applique, sous réserve des II à IV du prés
 
 2° Des sociétés mentionnées au premier alinéa du D du I de l'article 199 terdecies-0 A qui souscrivent au capital des entreprises mentionnées au 1° du présent I.
 
-Il s'applique également, dans les mêmes conditions, aux souscriptions en numéraire de parts de fonds communs de placement dans l'innovation mentionnés à l'Ancrearticle L. 214-30 du code monétaire et financierAncre ou d'un organisme similaire d'un autre Etat membre de l'Union européenne ou d'un Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales qui sont investies en titres d'entreprises mentionnées au 1° du présent I et qui remplissent les conditions prévues aux 1° à 3° du A et aux C à E du VI de l'article 199 terdecies-0 A.
+Il s'applique également, dans les mêmes conditions, aux souscriptions en numéraire de parts de fonds communs de placement dans l'innovation mentionnés à l'article L. 214-30 du code monétaire et financier ou d'un organisme similaire d'un autre Etat membre de l'Union européenne ou d'un Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales qui sont investies en titres d'entreprises mentionnées au 1° du présent I et qui remplissent les conditions prévues aux 1° à 3° du A et aux C à E du VI de l'article 199 terdecies-0 A.
 
 II. - A. - Par dérogation au A du I de l'article 199 terdecies-0 A, le taux de la réduction d'impôt est porté à 30 % pour les souscriptions mentionnées au I du présent article.
 

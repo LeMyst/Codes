@@ -34,7 +34,7 @@ I. - Les dispositions de la section 2 du chapitre III du titre I <sup>er</sup> d
 | R. 2213-39 et R. 2213-39-1 | décret n° 2007-328 du 12 mars 2007 |
 | R. 2213-40 | décret n° 2016-1253 du 26 septembre 2016 |
 | R. 2213-40-1 | décret n° 2025-53 du 17 janvier 2025 |
-| R. 2213-41 | Décret n° 2026-1079 du 24 novembre 2026 |
+| R. 2213-41 | Décret n° 2011-121 du 28 janvier 2011 |
 | R. 2213-42 et R. 2213-43 | décret n° 2006-1675 du 22 décembre 2006 |
 | R. 2213-44 à R. 2213-53 | décret n° 2006-938 du 27 juillet 2006 |
 | R. 2213-55 à R. 2213-57 | décret n° 2006-938 du 27 juillet 2006 |

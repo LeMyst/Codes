@@ -12,7 +12,7 @@ b) La somme des réductions d'impôt sur le revenu mentionnées aux articles 199
 
 3 bis. Pour l'appréciation de la limite mentionnée au a du 1, la réduction d'impôt acquise au titre des investissements mentionnés à l'article 199 undecies C ainsi que les reports résultant d'une réduction d'impôt au titre des mêmes investissements sont retenus pour 30 % de leur montant.
 
-4. Les fractions des réductions d'impôt et des reports qui ne sont pas retenues en application des 2,3 et 3 bis peuvent être imputées dans la limite annuelle :
+4. Les fractions des réductions d'impôt et des reports qui ne sont pas retenues en application des 2, 3 et 3 bis peuvent être imputées dans la limite annuelle :
 
    - de trente-trois fois le dix-septième du montant mentionné au b du 1 pour la fraction non retenue en application du 2 ;
 

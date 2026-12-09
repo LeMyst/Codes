@@ -2,7 +2,7 @@
 
 1. En ce qui concerne les bois, oseraies, aulnaies et saussaies situés en France, le bénéfice agricole imposable provenant des coupes de bois est fixé à une somme égale au revenu ayant servi de base à la taxe foncière établie sur ces propriétés au titre de l'année de l'imposition.
 
-Le régime prévu au premier alinéa est également applicable au bénéfice agricole provenant de la captation de carbone additionnelle réalisée dans le cadre de projets forestiers admis au label “ bas-carbone ” mentionné à l'article L. 121-2 du code forestier et qui sont mis en œuvre pour assurer le boisement ou la reconstitution de peuplements forestiers dégradés.
+Le régime prévu au premier alinéa est également applicable au bénéfice agricole provenant de la captation de carbone additionnelle réalisée dans le cadre de projets forestiers admis au label "bas-carbone" mentionné à l'article L. 121-2 du code forestier et qui sont mis en œuvre pour assurer le boisement ou la reconstitution de peuplements forestiers dégradés.
 
 Le bénéfice qui résulte de la récolte de produits tels que les fruits, l'écorce ou la résine, en vue de la vente desquels les bois sont exploités, ainsi que le bénéfice résultant d'opérations de transformations des bois coupés par le propriétaire lui-même, lorsque ces transformations ne présentent pas un caractère industriel, sont imposés selon les régimes définis aux articles 64 bis ou 69.
 

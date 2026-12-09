@@ -1,6 +1,6 @@
 # Article 150 ter
 
-1. Sous réserve des dispositions propres aux bénéfices industriels et commerciaux, aux bénéfices non commerciaux et aux bénéfices agricoles, les profits nets réalisés, directement, par personne interposée ou par l'intermédiaire d'une fiducie, lors du dénouement ou de la cession à titre onéreux de contrats financiers, également dénommés " instruments financiers à terme ”, mentionnés au III de l'article L. 211-1 du code monétaire et financier, par des personnes physiques fiscalement domiciliées en France au sens de l'article 4 B du présent code sont imposés dans les conditions prévues aux 1 ou 2 de l'article 200 A.
+1. Sous réserve des dispositions propres aux bénéfices industriels et commerciaux, aux bénéfices non commerciaux et aux bénéfices agricoles, les profits nets réalisés, directement, par personne interposée ou par l'intermédiaire d'une fiducie, lors du dénouement ou de la cession à titre onéreux de contrats financiers, également dénommés "instruments financiers à terme", mentionnés au III de l'article L. 211-1 du code monétaire et financier, par des personnes physiques fiscalement domiciliées en France au sens de l'article 4 B du présent code sont imposés dans les conditions prévues aux 1 ou 2 de l'article 200 A.
 
 Les pertes nettes sont soumises au 11 de l'article 150-0 D.
 

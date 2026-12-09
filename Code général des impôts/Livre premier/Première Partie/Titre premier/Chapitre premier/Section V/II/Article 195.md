@@ -16,7 +16,7 @@ e. Vivent seuls et ont adopté un enfant, à la condition que, si l'adoption a e
 
 f. Sont âgés de plus de 74 ans et titulaires de la carte du combattant ou d'une pension servie en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre ; cette disposition est également applicable aux conjoints survivants, âgés de plus de 74 ans, des personnes mentionnées ci-dessus ainsi que des personnes titulaires de la carte du combattant au moment de leur décès.
 
-2. Le quotient familial prévu à l'article 194 est augmenté d'une demi-part pour chaque enfant à charge et d'un quart de part pour chaque enfant réputé à charge égale de l'un et l'autre de ses parents, titulaire de la carte “ mobilité inclusion ” portant la mention “ invalidité ” prévue à l'article L. 241-3 du code de l'action sociale et des familles.
+2. Le quotient familial prévu à l'article 194 est augmenté d'une demi-part pour chaque enfant à charge et d'un quart de part pour chaque enfant réputé à charge égale de l'un et l'autre de ses parents, titulaire de la carte "mobilité inclusion" portant la mention "invalidité" prévue à l'article L. 241-3 du code de l'action sociale et des familles.
 
 1. Le quotient familial prévu à l'article 194 est augmenté d'une demi-part pour les contribuables mariés, lorsque l'un ou l'autre des conjoints remplit l'une des conditions fixées aux c, d et d bis du 1.
 

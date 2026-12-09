@@ -4,7 +4,7 @@ I. – L'imposition des plus-values retirées de la cession à titre onéreux ou
 
 II. – Le bénéfice du report d'imposition est subordonné au respect des conditions suivantes.
 
-A. – La société ou le fonds mentionné au I appartient à la classe " monétaire " ou à la classe " monétaire à court terme ". Cette classification est attestée par les documents mentionnés aux articles L. 214-23 et L. 214-24-62 du code monétaire et financier.
+A. – La société ou le fonds mentionné au I appartient à la classe "monétaire" ou à la classe "monétaire à court terme". Cette classification est attestée par les documents mentionnés aux articles L. 214-23 et L. 214-24-62 du code monétaire et financier.
 
 B. – Le contribuable verse le prix de cession ou de rachat ou le montant des sommes qui lui sont attribuées lors de la dissolution, net des prélèvements sociaux dus au titre de ces opérations, dans le délai d'un mois à compter de la date de cet événement, sur un plan d'épargne en actions destiné au financement des petites et moyennes entreprises et des entreprises de taille intermédiaire, défini à l'article L. 221-32-1 du même code.
 

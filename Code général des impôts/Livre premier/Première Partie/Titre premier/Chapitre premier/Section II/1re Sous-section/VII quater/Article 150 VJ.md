@@ -2,7 +2,7 @@
 
 Sont exonérées de la taxe :
 
-1° Les cessions réalisées au profit d'un musée auquel a été attribuée l'appellation " musée de France " prévue à l'article L. 441-1 du code du patrimoine ou d'un musée d'une collectivité territoriale ;
+1° Les cessions réalisées au profit d'un musée auquel a été attribuée l'appellation "musée de France" prévue à l'article L. 441-1 du code du patrimoine ou d'un musée d'une collectivité territoriale ;
 
 2° Les cessions réalisées au profit de la Bibliothèque nationale de France ou d'une autre bibliothèque de l'Etat, d'une collectivité territoriale ou d'une autre personne publique ;
 

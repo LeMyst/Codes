@@ -1,6 +1,6 @@
 # Article 150 VC
 
-I. - La plus-value brute réalisée sur les biens ou droits mentionnés aux articles 150 U , 150 UB et 150 UC est réduite d'un abattement fixé à :
+I. - La plus-value brute réalisée sur les biens ou droits mentionnés aux articles 150 U, 150 UB et 150 UC est réduite d'un abattement fixé à :
 
 - 6 % pour chaque année de détention au-delà de la cinquième ;
 

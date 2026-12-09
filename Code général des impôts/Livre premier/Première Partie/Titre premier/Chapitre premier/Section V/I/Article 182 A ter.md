@@ -1,6 +1,6 @@
 # Article 182 A ter
 
-I. – 1. Les avantages définis au I de l'article 80 bis , au I de l'article 80 quaterdecies et au I de l'article 163 bis G de source française, donnent lieu à l'application d'une retenue à la source lors de la cession des titres correspondants lorsqu'ils sont réalisés par des personnes qui ne sont pas fiscalement domiciliées en France.
+I. – 1. Les avantages définis au I de l'article 80 bis, au I de l'article 80 quaterdecies et au I de l'article 163 bis G de source française, donnent lieu à l'application d'une retenue à la source lors de la cession des titres correspondants lorsqu'ils sont réalisés par des personnes qui ne sont pas fiscalement domiciliées en France.
 
 L'avantage correspondant à la différence définie au II de l'article 80 bis, de source française, est également soumis à la retenue à la source lors de la levée des options pour les personnes qui ne sont pas fiscalement domiciliées en France au titre de l'année de ladite levée.
 
@@ -19,4 +19,4 @@ IV. – La retenue à la source est acquittée par la personne qui effectue le v
 V. – Par dérogation au III, le taux de la retenue à la source est porté à 75 % lorsque les avantages ou gains mentionnés au I sont réalisés par des personnes domiciliées dans un Etat ou territoire non coopératif au sens de l'article 238-0 A autre que ceux mentionnés au 2° du 2 bis du même article 238-0 A, sauf si le débiteur apporte la preuve que ces avantages ou gains correspondent à des opérations réelles qui ont principalement un objet et un effet autres que de permettre leur localisation dans un Etat ou territoire non coopératif. Cette retenue est libératoire de l'impôt sur le revenu et n'est pas remboursable.
 
 NOTA:
-Conformément au A du V de l'article 92 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions s'appliquent aux bons de souscription de parts de créateurs d'entreprise et aux titres souscrits en exercice de ces bons lorsque la souscription des titres est intervenue à compter du 1er janvier 2025.
+Conformément au A du V de l'article 92 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions s'appliquent aux bons de souscription de parts de créateurs d'entreprise et aux titres souscrits en exercice de ces bons lorsque la souscription des titres est intervenue à compter du 1er janvier 2025.

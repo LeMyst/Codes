@@ -13,8 +13,8 @@
 | Il n'est pas tenu compte du premier employé de maison. |  |
 | Il est fait abstraction du second employé de maison lorsque le nombre des personnes âgées de 65 ans ou infirmes vivant sous le même toit est de quatre au moins. |  |
 | 4. Voitures automobiles destinées au transport des personnes | La valeur de la voiture neuve avec abattement de 50 % après trois ans d'usage. |
-| Toutefois, la base ainsi déterminée est réduite de moitié en ce qui concerne les voitures appartenant aux pensionnés de guerre bénéficiaires du statut des grands invalides, ainsi qu'aux aveugles et grands infirmes civils titulaires de la carte “ mobilité inclusion ” portant la mention “ invalidité ” prévue à l'article L. 241-3 du code de l'action sociale et des familles.<br>Elle est également réduite de moitié pour les voitures qui sont affectées principalement à un usage professionnel. Cette réduction est limitée à un seul véhicule. |  |
-| 5. Motocyclettes de plus de 450 cm <sup>3</sup> | La valeur de la motocyclette neuve avec abattement de 50 % après trois ans d'usage. |
+| Toutefois, la base ainsi déterminée est réduite de moitié en ce qui concerne les voitures appartenant aux pensionnés de guerre bénéficiaires du statut des grands invalides, ainsi qu'aux aveugles et grands infirmes civils titulaires de la carte "mobilité inclusion" portant la mention "invalidité" prévue à l'article L. 241-3 du code de l'action sociale et des familles.<br>Elle est également réduite de moitié pour les voitures qui sont affectées principalement à un usage professionnel. Cette réduction est limitée à un seul véhicule. |  |
+| 5. Motocyclettes de plus de 450 cm<sup>3</sup> | La valeur de la motocyclette neuve avec abattement de 50 % après trois ans d'usage. |
 | 6. Yachts ou bateaux de plaisance à voiles avec ou sans moteur auxiliaire jaugeant au moins 3 tonneaux de jauge internationale : |  |
 | – pour les trois premiers tonneaux | 1 140 € |
 | – pour chaque tonneau supplémentaire : |  |

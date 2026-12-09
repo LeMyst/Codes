@@ -30,7 +30,7 @@ f. Abrogé ;
 
 4° Les dispositions du 2° sont également applicables pour la part des revenus de la nature et de l'origine de ceux mentionnés au 2°, sous réserve du 3°, prélevés sur des bénéfices n'ayant pas supporté l'impôt sur les sociétés ou un impôt équivalent, distribués ou répartis par :
 
-a) Les organismes de placement collectif de droit français relevant de la section 1, des paragraphes 1,2 et 6 de la sous-section 2, du paragraphe 2 ou du sous-paragraphe 1 du paragraphe 1 de la sous-section 3, ou de la sous-section 4 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier ;
+a) Les organismes de placement collectif de droit français relevant de la section 1, des paragraphes 1, 2 et 6 de la sous-section 2, du paragraphe 2 ou du sous-paragraphe 1 du paragraphe 1 de la sous-section 3, ou de la sous-section 4 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier ;
 
 b) Les organismes comparables à ceux mentionnés au a, constitués sur le fondement d'un droit étranger et établis dans un autre Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales ;
 
@@ -100,7 +100,7 @@ Ces dispositions ne sont pas applicables aux rentes correspondant aux cotisation
 
 6 bis. Lorsqu'ils sont pris en compte dans l'assiette du revenu net global dans les conditions prévues au 2 de l'article 200 A :
 
-1° Les gains nets mentionnés à l'article 150-0 A ainsi que les distributions mentionnées aux 7,7 bis, 8 et 9 du II du même article 150-0 A sont déterminés conformément aux articles 150-0 A à 150-0 E ;
+1° Les gains nets mentionnés à l'article 150-0 A ainsi que les distributions mentionnées aux 7, 7 bis, 8 et 9 du II du même article 150-0 A sont déterminés conformément aux articles 150-0 A à 150-0 E ;
 
 2° Les profits réalisés sur les marchés d'instruments financiers et assimilés sont déterminés conformément à l'article 150 ter ;
 

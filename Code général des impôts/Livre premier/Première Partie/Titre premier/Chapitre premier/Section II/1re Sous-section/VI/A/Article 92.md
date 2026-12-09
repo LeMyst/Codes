@@ -6,7 +6,7 @@
 
 1° Les produits des opérations de bourse effectuées dans des conditions analogues à celles qui caractérisent une activité exercée par une personne se livrant à titre professionnel à ce type d'opérations ;
 
-1° bis Les produits des opérations d'achat, de vente et d'échange de crypto-actifs effectuées dans des conditions analogues a ̀ celles qui caractérisent une activité exercée par une personne se livrant a ̀ titre professionnel a ̀ ce type d'opérations ;
+1° bis Les produits des opérations d'achat, de vente et d'échange de crypto-actifs effectuées dans des conditions analogues a ̀ celles qui caractérisent une activité exercée par une personne se livrant à titre professionnel à ce type d'opérations ;
 
 2° Les produits de droits d'auteurs perçus par les écrivains ou compositeurs et par leurs héritiers ou légataires ;
 
@@ -14,7 +14,7 @@
 
 4° Les remises allouées pour la vente de tabacs fabriqués ;
 
-5° Les produits des opérations réalisées à titre habituel, directement, par personne interposée ou par l'intermédiaire d'une fiducie, sur des contrats financiers, également dénommés " instruments financiers à terme ”, mentionnés au III de l'article L. 211-1 du code monétaire et financier, lorsque l'option prévue au 8° du I de l'article 35 n'était pas ouverte au contribuable ou lorsqu'il ne l'a pas exercée ;
+5° Les produits des opérations réalisées à titre habituel, directement, par personne interposée ou par l'intermédiaire d'une fiducie, sur des contrats financiers, également dénommés "instruments financiers à terme", mentionnés au III de l'article L. 211-1 du code monétaire et financier, lorsque l'option prévue au 8° du I de l'article 35 n'était pas ouverte au contribuable ou lorsqu'il ne l'a pas exercée ;
 
 6° Les sommes et indemnités perçues par les arbitres ou juges au titre de la mission arbitrale mentionnée à l'article L. 223-1 du code du sport ;
 

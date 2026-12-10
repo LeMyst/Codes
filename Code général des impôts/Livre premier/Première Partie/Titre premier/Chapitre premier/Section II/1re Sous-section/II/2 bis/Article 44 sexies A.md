@@ -10,7 +10,7 @@ Les bénéfices réalisés au titre de l'exercice ou période d'imposition bén�
 
 1. La durée totale d'application de l'abattement de 50 % prévu au 1 et au 3 ne peut en aucun cas excéder douze mois.
 
-II. – Le bénéfice exonéré au titre d'un exercice ou d'une période d'imposition est celui déclaré selon les modalités prévues aux articles 50-0,53 A, 96 à 100,102 ter et 103, diminué des produits bruts ci-après qui restent imposables dans les conditions de droit commun :
+II. – Le bénéfice exonéré au titre d'un exercice ou d'une période d'imposition est celui déclaré selon les modalités prévues aux articles 50-0, 53 A, 96 à 100,102 ter et 103, diminué des produits bruts ci-après qui restent imposables dans les conditions de droit commun :
 
 a. Les produits des actions ou parts de société, et les résultats de sociétés ou organismes soumis au régime prévu à l'article 8 ;
 

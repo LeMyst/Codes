@@ -161,7 +161,8 @@ Outre celles des sections 1 et 2 du présent chapitre, sont applicables en Polyn
 | R. 315-5-1 et R. 315-6 | Résultant du décret n° 2024-615 du 27 juin 2024 |
 | R. 315-7 | Résultant du décret n° 2017-1844 du 29 décembre 2017 |
 | R. 315-8 | Résultant du décret n° 2018-542 du 29 juin 2018 |
-| R. 315-9 et R. 315-10 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
+| R. 315-9 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
+| R. 315-10 | Résultant du décret n° 2026-1140 du 8 décembre 2026 |
 | R. 315-11 | Résultant du décret n° 2023-984 du 25 octobre 2023 |
 | R. 315-12 et R. 315-13 | Résultant du décret n° 2018-542 du 29 juin 2018 |
 | R. 315-14 | Résultant du décret n° 2022-144 du 8 février 2022 |

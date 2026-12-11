@@ -2,11 +2,10 @@
 
 Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues à l'article R. 346-2-1, les dispositions du présent livre mentionnées dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
-Résultant du décret n° 2017-914 du 9 mai 2017
-
 | DISPOSITIONS APPLICABLES | DANS LEUR RÉDACTION |
 | -- | -- |
-| Au titre Ier |  |
+| Au titre I<sup>er</sup> |  |
+| R. 315-10 | Résultant du décret n° 2026-1140 du 8 décembre 2026 |
 | R. 312-23-1 | Résultant du décret n° 2023-984 du 25 octobre 2023 |
 | R. 315-11 | Résultant du décret n° 2023-984 du 25 octobre 2023 |
 | Au titre II |  |
@@ -41,6 +40,3 @@ Résultant du décret n° 2017-914 du 9 mai 2017
 | R. 322-18-1 à R. 322-18-4 | Résultant du décret n° 2020-1773 du 21 décembre 2020 |
 | R. 322-22-1 à R. 322-22-4 | Résultant du décret n° 2020-1773 du 21 décembre 2020 |
 | R. 324-1 et R. 324-2 | Résultant du décret n° 2020-1773 du 21 décembre 2020 |
-
-NOTA:
-Conformément au I de l'article 21 du décret n° 2023-1013 du 2 novembre 2023, ces dispositions entrent en vigueur le 1er décembre 2023.

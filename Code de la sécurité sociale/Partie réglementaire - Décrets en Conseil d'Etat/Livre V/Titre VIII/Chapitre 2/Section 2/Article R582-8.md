@@ -4,9 +4,9 @@ I.-Dans les quinze jours qui suivent une échéance impayée, l'organisme débit
 
 A défaut de paiement de la pension dans ce délai, l'organisme débiteur des prestations familiales engage une procédure de recouvrement forcé de la pension alimentaire.
 
-Le débiteur qui s'est acquitté durant au moins six mois consécutifs du paiement des termes courants de la pension alimentaire à l'organisme débiteur des prestations familiales par voie de recouvrement forcé, peut en demander la levée. Il adresse sa demande à cet organisme qui met fin à la procédure de recouvrement forcé dès le premier paiement volontaire effectif de la pension alimentaire à l'organisme à condition que la dette constituée au titre des arriérés de pension alimentaire soit apurée.
+L'organisme débiteur des prestations familiales met fin à la procédure de recouvrement forcé lorsque la dette constituée au titre des arriérés de pension alimentaire est apurée.
 
-II.-Lorsqu'à la mise en œuvre de l'intermédiation, le parent créancier demande le recouvrement de pensions alimentaires impayées l'organisme débiteur des prestations familiales procède dans un délai de quinze jours à compter de cette demande à l'instruction de la procédure de recouvrement selon toute procédure appropriée pour les termes échus de la pension alimentaire précédant la mise en œuvre effective de l'intermédiation financière, dans la limite des deux années précédant la demande de recouvrement.
+II.-Lorsqu'à la mise en œuvre de l'intermédiation, le parent créancier demande le recouvrement de pensions alimentaires impayées l'organisme débiteur des prestations familiales procède dans un délai de quinze jours à compter de cette demande à l'instruction de la procédure de recouvrement selon toute procédure appropriée pour les termes échus de la pension alimentaire précédant la mise en œuvre effective de l'intermédiation financière, dans la limite des cinq années précédant la demande de recouvrement.
 
 L'organisme débiteur des prestations familiales informe par tout moyen donnant date certaine à la réception de cette information le parent débiteur de la nécessité de régulariser sa situation ou d'accepter un échéancier de paiement, dans un délai maximal de trente jours, à défaut de quoi il sera procédé à l'engagement de la procédure de recouvrement forcé.
 
@@ -19,6 +19,3 @@ L'organisme débiteur des prestations familiales rend compte au parent créancie
 III.-Dans les cas prévus aux I et II, il est fait application des articles R. 581-6 à R. 581-8 du présent code pour les frais de gestion et de recouvrement mis à la charge du parent débiteur, à moins que ce parent opte volontairement pour une saisie de la créance alimentaire sur les prestations mentionnées au 1° du I de l'article L. 553-4 et aux articles L. 821-5 et L. 845-5 et les aides personnelles au logement mentionnées à l'article L. 821-1 du code de la construction et de l'habitation.
 
 IV.-Dans le cas où il est mis fin à l'intermédiation financière, cet organisme demeure subrogé dans les droits du titulaire de la créance jusqu'au recouvrement complet du montant des sommes versées au titre de l'allocation de soutien familial servie à titre d'avance sur créance alimentaire impayée dans les conditions fixées à l'article L. 581-2 du présent code.
-
-NOTA:
-Conformément au V de l'article 5 du décret n° 2020-1201 du 30 septembre 2020, ces dispositions entrent en vigueur à compter du 1er juin 2021.

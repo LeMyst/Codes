@@ -6,7 +6,7 @@ Le dossier médical partagé contient :
 
 a) Les données relatives à l'identité et à l'identification du titulaire ;
 
-b) Les données relatives à la prévention, à la santé et au suivi médical, social et médico-social, afin de servir la coordination, la qualité et la continuité des soins, y compris en urgence, notamment l'état des vaccinations, les synthèses médicales et paramédicales, les lettres de liaison visées à l'article L. 1112-1, les comptes rendus de biologie médicale, d'examens d'imagerie médicale, d'actes diagnostiques et thérapeutiques, et les traitements prescrits.
+b) Les données relatives à la prévention, à la santé et au suivi médical, social et médico-social, afin de servir la coordination, la qualité et la continuité des soins, y compris en urgence, notamment l'état des vaccinations, les synthèses médicales et paramédicales, les lettres de liaison visées à l'article L. 1112-1, les comptes rendus de biologie médicale, d'examens d'imagerie médicale, d'actes diagnostiques et thérapeutiques, et les traitements prescrits, ainsi que le volet relatif à la santé au travail mentionné au troisième alinéa de l'article L. 1111-15.
 
 Ces données sont versées dans le dossier médical partagé le jour de la consultation, de l'examen ou de son résultat à l'origine de leur production et au plus tard le jour de la sortie du patient après une hospitalisation.
 
@@ -14,7 +14,7 @@ Ces données peuvent également être versées dans le dossier médical partagé
 
 c) Les données ajoutées dans le dossier par le titulaire lui-même ;
 
-d) Les données nécessaires à la coordination des soins issues des procédures de remboursement ou de prise en charge, détenues par l'organisme d'assurance maladie obligatoire dont relève chaque bénéficiaire. A cette fin, la Caisse nationale de l'assurance maladie met en œuvre pour l'ensemble des bénéficiaires de l'assurance maladie ayant créé un dossier médical partagé un traitement de données à caractère personnel visant à recevoir et organiser les données visées au présent point ;
+d) d) Les données et pièces nécessaires à la coordination des soins issues des procédures de remboursement ou de prise en charge, versées par l'organisme d'assurance maladie obligatoire dont relève chaque bénéficiaire ou par les professionnels, établissements et services mentionnés au premier alinéa de l'article R. 1111-46. A cette fin, la Caisse nationale de l'assurance maladie met en œuvre pour l'ensemble des bénéficiaires de l'assurance maladie ayant créé un dossier médical partagé un traitement de données à caractère personnel visant à recevoir et organiser les données visées au présent point ;
 
 e) Les données relatives à la dispensation de médicaments, issues du dossier pharmaceutique mentionné à l'article L. 1111-23 ;
 
@@ -30,7 +30,7 @@ h) Les informations relatives à l'implantation et, le cas échéant, à l'expla
 
 4° Les données relatives à l'identité et les coordonnées des proches du titulaire à prévenir en cas d'urgence et, le cas échéant, de l'aidant mentionné aux articles L. 113-1-3 et R. 245-7 du code de l'action sociale et des familles ;
 
-5° Les données relatives à l'identité et les coordonnées du médecin traitant mentionné à l' article L. 162-5-3 du code de la sécurité sociale ;
+5° Les données relatives à l'identité et les coordonnées du médecin traitant mentionné à l'article L. 162-5-3 du code de la sécurité sociale ;
 
 6° La liste actualisée des professionnels, établissements de santé, établissements ou services sociaux ou médico-sociaux autorisés à accéder à son dossier médical et de ceux auxquels le titulaire a interdit l'accès ;
 

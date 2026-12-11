@@ -1,10 +1,12 @@
 # Article R1112-1-2
 
-I.-Lors de la sortie de l'établissement de santé, une lettre de liaison, rédigée par le médecin de l'établissement qui l'a pris en charge, est remise au patient par ce médecin, ou par un autre membre de l'équipe de soins mentionnée au 1° de l'article L. 1110-12 qui l'a pris en charge, et qui s'assure que les informations utiles à la continuité des soins ont été comprises.
+I. - Lors de la sortie de l'établissement de santé, une lettre de liaison, rédigée par le médecin de l'établissement qui l'a pris en charge, est remise au patient par ce médecin, ou par un autre membre de l'équipe de soins mentionnée au 1° de l'article L. 1110-12 qui l'a pris en charge, et qui s'assure que les informations utiles à la continuité des soins ont été comprises.
 
-Dans le respect des dispositions des articles L. 1110-4 et L. 1111-2, la lettre de liaison est transmise le même jour, au médecin traitant et, le cas échéant, au praticien qui a adressé le patient. Elle est adressée par messagerie sécurisée répondant aux conditions prévues à l'article L. 1110-4-1, ou par tout moyen garantissant la confidentialité des informations, et versée dans le dossier médical partagé du patient si ce dossier a été créé.
+Lorsque cette lettre de liaison est dématérialisée et lorsque le patient dispose d'un espace numérique de santé, cette lettre de liaison lui est adressée par la messagerie mentionnée au a du 5° de l'article R. 1111-27 et versée dans son dossier médical partagé. Lorsque la lettre de liaison n'est pas dématérialisée, ou lorsque le patient ne dispose pas d'un espace numérique de santé, ou si, informé de cette possibilité, il en exprime la demande, cette lettre lui est remise sous la forme d'un exemplaire papier.
 
-II.-Cette lettre de liaison contient les éléments suivants :
+Dans le respect des dispositions des articles L. 1110-4 et L. 1111-2, la lettre de liaison est transmise le même jour, au médecin traitant et, le cas échéant, au praticien qui a adressé le patient. Elle est adressée par messagerie sécurisée répondant aux conditions prévues à l'article L. 1110-4-1, ou par tout moyen garantissant la confidentialité des informations.
+
+II. - Cette lettre de liaison contient les éléments suivants :
 
 1° Identification du patient, du médecin traitant, le cas échéant du praticien adresseur, ainsi que l'identification du médecin de l'établissement de santé qui a pris en charge le patient avec les dates et modalités d'entrée et de sortie d'hospitalisation ;
 

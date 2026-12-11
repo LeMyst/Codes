@@ -1,6 +1,6 @@
 # Article R204
 
-I. - Les dispositions du titre Ier du livre Ier du présent code (partie réglementaire), à l'exclusion des mots : " sur papier blanc " figurant à l'article R. 30, sont applicables, dans leur rédaction résultant du décret n° 2026-1079 du 24 novembre 2026 :
+I. - Les dispositions du titre Ier du livre Ier du présent code (partie réglementaire), à l'exclusion des mots : " sur papier blanc " figurant à l'article R. 30, sont applicables, dans leur rédaction résultant du décret n° 2026-1137 du 9 décembre 2026 :
 
 1° A l'élection des députés en Nouvelle-Calédonie et en Polynésie française et, à l'exception des articles R. 7, R. 8 et R. 10, R. 43 et R. 60, à l'élection du député dans les îles Wallis et Futuna ;
 
@@ -45,3 +45,6 @@ Pour l'application du deuxième alinéa de l'article R. 7, le mot : “ trois �
 VI. ‒ Par dérogation au I, pour les élections en Polynésie française mentionnées aux 1° et 3° du même I, les dispositions des articles R. 7, R. 8 et R. 10 sont applicables dans leur rédaction résultant du décret n° 2018-350 du 14 mai 2018.
 
 Pour l'application du deuxième alinéa de l'article R. 7, le mot : “ trois ” est remplacé par le mot : “ six ”.
+
+NOTA:
+Conformément au II de l'article 5 du décret n° 2026-1137 du 9 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, sont applicables à compter des scrutins dont le premier tour est organisé postérieurement au 1<sup>er</sup> avril 2027.

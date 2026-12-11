@@ -18,9 +18,16 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 | R. 224-26 à R. 224-46 | Décret n° 2025-620 du 8 juillet 2025 |
 | R. 225-1 | Décret n° 2022-655 du 25 avril 2022 |
 | R. 225-2 à R. 226-1 |  |
-| R. 227-1 à R. 227-5 | Décret n° 2022-1287 du 4 octobre 2022 |
+| R. 227-1 et R. 227-2 | Décret n° 2022-1287 du 4 octobre 2022 |
+| R. 227-3 | Décret n° 2026-1140 du 8 décembre 2026 |
+| R. 227-4 et R. 227-5 | Décret n° 2022-1287 du 4 octobre 2022 |
 | R. 227-6 | Décret n° 2026-446 du 2 juin 2026 |
-| R. 227-7 à R. 227-11 | Décret n° 2022-1287 du 4 octobre 2022 |
+| R. 227-7 | Décret n° 2022-1287 du 4 octobre 2022 |
+| R. 227-8 | Décret n° 2026-1140 du 8 décembre 2026 |
+| R. 227-9 | Décret n° 2022-1287 du 4 octobre 2022 |
+| R. 227-10 | Décret n° 2026-1140 du 8 décembre 2026 |
+| R. 227-11 | Décret n° 2022-1287 du 4 octobre 2022 |
+| R. 227-12 à R. 227-19 | Décret n° 2026-1140 du 8 décembre 2026 |
 | R. 231-1 à R. 232-2 |  |
 | R. 232-3 | Décret n° 2024-1062 du 25 novembre 2024 |
 | R. 232-4 | Décret n° 2023-1169 du 12 décembre 2023 |

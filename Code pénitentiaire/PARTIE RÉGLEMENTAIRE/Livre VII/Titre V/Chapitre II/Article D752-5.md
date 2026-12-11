@@ -4,7 +4,9 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 
 | Articles applicables | Dans leur rédaction résultant du décret |
 | -- | -- |
-| D. 112-1 à D. 112-19 |  |
+| D. 112-1 à D. 112-3 |  |
+| D. 112-5 | Décret n° 2026-1140 du 8 décembre 2026 |
+| D. 112-6 à D. 112-19 |  |
 | D. 112-20 | Décret n° 2022-1710 du 29 décembre 2022 |
 | D. 112-21 |  |
 | D. 112-21-1 | Décret n° 2022-1710 du 29 décembre 2022 |

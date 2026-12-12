@@ -1,6 +1,7 @@
 # Sous-paragraphe 1 : Dispositions générales.
 
 - [Article D422-45](Article%20D422-45.md)
+- [Article D422-46](Article%20D422-46.md)
 - [Article D422-47](Article%20D422-47.md)
 - [Article D422-48](Article%20D422-48.md)
 - [Article D422-49](Article%20D422-49.md)
@@ -15,4 +16,5 @@
 - [Article D422-53-5](Article%20D422-53-5.md)
 - [Article D422-53-6](Article%20D422-53-6.md)
 - [Article D422-53-7](Article%20D422-53-7.md)
+- [Article D422-53-9](Article%20D422-53-9.md)
 - [Article D422-53-10](Article%20D422-53-10.md)

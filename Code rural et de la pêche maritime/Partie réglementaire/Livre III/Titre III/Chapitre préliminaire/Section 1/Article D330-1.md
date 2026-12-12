@@ -80,7 +80,7 @@ II. - Le comité est présidé conjointement par le ministre chargé de l'agricu
 
 32° Un représentant du réseau d'écoute, d'accompagnement et de gestion des incidents et des risques (REAGIR) ;
 
-33° Trois représentants des établissements affiliés au Crédit agricole, au Crédit mutuel, au Groupe Banques populaires et Caisses d'épargne, à raison d'un représentant pour chacun.
+33° Trois représentants des établissements affiliés au Crédit Agricole, au Crédit Mutuel, au Groupe Banques Populaires et Caisses d'Epargne, à raison d'un représentant pour chacun.
 
 III. - Le ministre chargé de l'agriculture nomme les membres mentionnés aux 3° et 4° du II et, sur proposition de l'organisme représenté, les membres mentionnés aux 7° à 33° du II, pour une durée de trois ans renouvelable.
 
@@ -88,4 +88,4 @@ Chacun des membres mentionnés aux 3° et 4° et aux 7° à 33° du II dispose d
 
 IV. - Le comité se réunit au moins une fois par an sur convocation conjointe de ses présidents, qui fixent l'ordre du jour. Ses membres peuvent proposer aux présidents l'inscription de points à l'ordre du jour.
 
-V. - Sous réserve des dispositions de la présente section, l'organisation et le fonctionnement du comité sont régis par les articles R. 133-3 à R.\* 133-15 du code des relations entre le public et d'administration.
+V. - Sous réserve des dispositions de la présente section, l'organisation et le fonctionnement du comité sont régis par les articles R. 133-3 à R.\* 133-15 du code des relations entre le public et l'administration.

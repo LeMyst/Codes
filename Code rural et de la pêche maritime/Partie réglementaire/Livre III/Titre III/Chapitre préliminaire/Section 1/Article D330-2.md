@@ -38,6 +38,10 @@ II. - Le comité est présidé conjointement par le préfet de région et par le
 
 6° Sauf dans les collectivités régies par l'article 73 de la Constitution, quatre représentants des chambres territoriales ou départementales d'agriculture pour les régions comportant six départements ou moins, ou six représentants pour les autres régions ;
 
+En Ile-de-France, quatre représentants de la chambre d'agriculture de région ;
+
+En Corse, deux représentants de la chambre d'agriculture de région ;
+
 7° Un représentant de la direction régionale ou interrégionale de l'Agence de services et de paiement du ressort ou, en Corse, de l'office du développement agricole et rural de Corse ;
 
 8° Un représentant de chacune des organisations syndicales à vocation générale d'exploitants agricoles représentatives au niveau régional ;
@@ -68,7 +72,7 @@ II. - Le comité est présidé conjointement par le préfet de région et par le
 
 21° Un représentant de la Section régionale des fermiers et métayers ;
 
-22° Trois représentants des établissements affiliés au Crédit agricole, au Crédit mutuel, au Groupe Banques populaires et Caisses d'épargne, à raison d'un représentant pour chacun.
+22° Trois représentants des établissements affiliés au Crédit Agricole, au Crédit Mutuel, au Groupe Banques Populaires et Caisses d'Epargne, à raison d'un représentant pour chacun.
 
 III. - Le préfet de région nomme pour une durée de trois ans renouvelable les membres mentionnés aux 1°, 3° et 4° du II et, sur proposition de l'organisme représenté, les membres mentionnés au 2° et aux 6° à 22° du II.
 
@@ -76,4 +80,4 @@ Chacun des membres mentionnés aux 1° à 4° et aux 6° à 22° du II dispose d
 
 IV. - Le comité se réunit au moins deux fois par an sur convocation conjointe de ses présidents, qui fixent l'ordre du jour. Ses membres peuvent proposer aux présidents l'inscription de points à l'ordre du jour.
 
-V. - Sous réserve des dispositions de la présente section, l'organisation et le fonctionnement du comité sont régis par les articles R. 133-3 à R.\* 133-15 du code des relations entre le public et d'administration.
+V. - Sous réserve des dispositions de la présente section, l'organisation et le fonctionnement du comité sont régis par les articles R. 133-3 à R.\* 133-15 du code des relations entre le public et l'administration.

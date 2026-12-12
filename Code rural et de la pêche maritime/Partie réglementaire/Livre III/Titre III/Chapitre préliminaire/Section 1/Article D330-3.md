@@ -40,6 +40,6 @@ Chacun des membres mentionnés aux 1° à 3° et 5° du II dispose d'un suppléa
 
 IV. - Le comité peut, sur décision de son président et après consultation de ses membres, entendre toute personne extérieure dont l'audition est de nature à éclairer ses délibérations. Les personnes ainsi entendues ne participent pas au vote.
 
-Le comité se réunit au moins trois fois par an sur convocation de son président, qui fixe l'ordre du jour après consultation des membres.
+Le comité se réunit au moins deux fois par an et en tant que de besoin sur convocation de son président, qui fixe l'ordre du jour après consultation des membres.
 
 Les modalités d'organisation et de fonctionnement du comité sont précisées, en tant que de besoin, par le préfet de département.

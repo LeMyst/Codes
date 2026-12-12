@@ -1,8 +1,8 @@
 # Article 368
 
-I.-Un traitement automatisé de données à caractère personnel dénommé “ Registre des trusts ” est mis en œuvre par la direction générale des finances publiques.
+I.-Un traitement automatisé de données à caractère personnel dénommé "Registre des trusts" est mis en œuvre par la direction générale des finances publiques.
 
-II.-Les informations traitées, issues du traitement dénommé “ Base nationale des données patrimoniales ”, sont les suivantes :
+II.-Les informations traitées, issues du traitement dénommé "Base nationale des données patrimoniales", sont les suivantes :
 
 1° La dénomination du trust et son adresse ;
 

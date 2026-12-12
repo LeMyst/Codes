@@ -8,7 +8,7 @@ Lorsque la société émettrice des titres a pour objet principal de détenir de
 
 Les données retenues pour apprécier le respect des conditions mentionnées au premier alinéa du II sont celles afférentes au dernier exercice comptable, déposé au greffe du tribunal de commerce ou rendu public par un dispositif équivalent, et qui précède la date d'acquisition des titres. Elles sont calculées sur une base annuelle.
 
-II bis. – Sont considérés comme des actifs relevant de l'économie sociale et solidaire, au titre du c du 2° du 2 du I bis de l'article 990 I du code général des impôts, les titres émis par les entreprises agréées " entreprise solidaire d'utilité sociale " en application de l'article L. 3332-17-1 du code du travail ainsi que les parts ou actions d'organismes de placement collectif comprenant au minimum 5 % de titres émis par ces entreprises.
+II bis. – Sont considérés comme des actifs relevant de l'économie sociale et solidaire, au titre du c du 2° du 2 du I bis de l'article 990 I du code général des impôts, les titres émis par les entreprises agréées "entreprise solidaire d'utilité sociale" en application de l'article L. 3332-17-1 du code du travail ainsi que les parts ou actions d'organismes de placement collectif comprenant au minimum 5 % de titres émis par ces entreprises.
 
 III. – Le respect de la proportion d'investissement prévue au neuvième alinéa du 2 du I bis de l'article 990 I du code général des impôts s'apprécie au regard du rapport entre la valeur des titres mentionnés au 1° et aux a à c du 2° du 2 du I bis de l'article 990 I du code précité, calculée sur la base de la dernière valeur connue et hors frais d'assurance, et la valeur totale des actifs composant chaque unité de compte du contrat.
 

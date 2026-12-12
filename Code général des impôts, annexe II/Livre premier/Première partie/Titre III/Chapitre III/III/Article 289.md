@@ -22,7 +22,7 @@ Les directeurs interrégionaux des douanes et droits indirects ou, en Guadeloupe
 
 13° Admission en décharge des quantités d'alcool ou de boissons alcooliques en cas de pertes accidentelles, prévue au deuxième alinéa de l'article 50-0 J de l'annexe IV au code général des impôts ;
 
-15° Attribution et retrait du numéro d'identification des intermédiaires, prévus au 2° du II de l'article 111-0 E de l'annexe III au code général des impôts et attribution et retrait du numéro d'identification des utilisateurs d'alcools et de boissons alcooliques en exonération de droits d'accises, prévus au 1° du I de l'article 111-0F de la même annexe ;
+15° Attribution et retrait du numéro d'identification des intermédiaires, prévus au 2° du II de l'article 111-0 E de l'annexe III au code général des impôts et attribution et retrait du numéro d'identification des utilisateurs d'alcools et de boissons alcooliques en exonération de droits d'accises, prévus au 1° du I de l'article 111-0 F de la même annexe ;
 
 17° (Sans objet) ;
 

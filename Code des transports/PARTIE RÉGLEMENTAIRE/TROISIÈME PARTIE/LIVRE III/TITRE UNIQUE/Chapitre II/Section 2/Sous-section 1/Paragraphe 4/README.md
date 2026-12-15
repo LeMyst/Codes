@@ -6,6 +6,8 @@
 - [Article R3312-17](Article%20R3312-17.md)
 - [Article R3312-18](Article%20R3312-18.md)
 - [Article R3312-19](Article%20R3312-19.md)
+- [Article R3312-19-1](Article%20R3312-19-1.md)
+- [Article R3312-19-2](Article%20R3312-19-2.md)
 - [Article D3312-20](Article%20D3312-20.md)
 - [Article D3312-21](Article%20D3312-21.md)
 - [Article D3312-22](Article%20D3312-22.md)

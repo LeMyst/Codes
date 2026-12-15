@@ -1,6 +1,6 @@
 # Article L214-189
 
-La création d'un organisme de titrisation ou d'un compartiment d'organisme de titrisation relevant du présent paragraphe ou la transformation d'un organisme ou compartiment existant en organisme de titrisation relevant du présent paragraphe est soumise à l'agrément de l'Autorité de contrôle prudentiel et de résolution.
+I. - La création d'un organisme de titrisation relevant du présent paragraphe ou la transformation d'un organisme existant en organisme de titrisation relevant du présent paragraphe est soumise à l'agrément de l'Autorité de contrôle prudentiel et de résolution.
 
 Pour délivrer l'agrément, l'Autorité de contrôle prudentiel et de résolution vérifie que :
 
@@ -12,4 +12,6 @@ Pour délivrer l'agrément, l'Autorité de contrôle prudentiel et de résolutio
 
 L'Autorité de contrôle prudentiel et de résolution peut, par décision motivée, retirer son agrément à la demande de l'organisme ou si celui-ci ne remplit plus les conditions auxquelles était subordonné son agrément.
 
-Les modalités d'application du présent article sont précisées par décret en Conseil d'Etat.
+II. - La création d'un compartiment, au sein d'un organisme de titrisation préalablement agréé, pour toute nouvelle transaction ou tout nouveau programme de couverture est soumise à une notification préalable à l'Autorité de contrôle prudentiel et de résolution, qui peut s'y opposer.
+
+III. - Les modalités d'application du présent article, notamment les modalités de délivrance de l'agrément mentionné au I et de la notification préalable mentionnée au II, sont précisées par décret en Conseil d'Etat.

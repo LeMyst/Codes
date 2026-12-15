@@ -4,11 +4,11 @@ I.-Les contraventions des quatre premières classes pour lesquelles l'action pub
 
 1° Contraventions réprimées par le code de la route qu'elles entraînent ou non un retrait des points affectés au permis de conduire sous réserve des dispositions de l'article R. 49-8-5 relatives à l'amende forfaitaire minorée ;
 
-2° Contraventions en matière de transport et de circulation réprimées par les deuxième, troisième et quatrième parties du code des transports, à l'exception des articles R. 3315-4 et R. 3315-5, et réprimées par :
+2° Contraventions en matière de transport et de circulation réprimées par les deuxième, troisième et quatrième parties du code des transports, à l'exception de l'article R. 3315-4 et du deuxième alinéa de l'article R. 3315-5, et réprimées par :
 
 a) Les articles R. 211-14 et R. 211-21-5 du code des assurances relatifs à l'assurance obligatoire des véhicules terrestres à moteur et de leurs remorques et semi-remorques ;
 
-b) Les articles R. 2242-1, R. 2242-2, R. 2242-6 à R. 2242-12, R. 2242-15, R. 2242-22 et R. 3116-29 du code des transports ;
+b) Les articles R. 2242-1, R. 2242-2, R. 2242-6 à R. 2242-12, R. 2242-15, R. 2242-22, R. 3116-29, R. 3315-4-1 et R. 3315-5-1 du code des transports ;
 
 c) L'article 5 du décret n° 2008-1455 du 30 décembre 2008 relatif à la déclaration et à l'identification de certains engins motorisés non autorisés à circuler sur la voie publique ;
 

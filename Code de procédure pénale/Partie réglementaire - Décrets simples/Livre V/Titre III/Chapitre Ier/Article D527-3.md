@@ -1,8 +1,10 @@
 # Article D527-3
 
-L'évaluation pluridisciplinaire de dangerosité prévue par l'article 730-2-1 est réalisée par la commission pluridisciplinaire des mesures de sûreté mentionnée à l'article 763-10 compétente pour le ressort de la cour d'appel de Paris.
+Pour les personnes condamnées à une peine privative de liberté mentionnée au 1° de l'article 730-2-1, l'évaluation pluridisciplinaire de dangerosité est réalisée par la commission pluridisciplinaire des mesures de sûreté mentionnée à l'article R. 61-7 compétente pour le ressort de la cour d'appel de Paris.
 
-Lorsqu'elle statue en application du premier alinéa, sa composition prévue par l'article R. 61-8 est ainsi modifiée :
+Pour les personnes condamnées à une peine privative de liberté mentionnée au 2° de l'article 730-2-1, cette évaluation est réalisée par les commissions pluridisciplinaires des mesures de sûreté territorialement compétentes mentionnées au même article R. 61-7.
+
+Lorsqu'elle statue en application du premier alinéa, la composition de la commission, prévue par l'article R. 61-8, est ainsi modifiée :
 
 1° Elle est complétée par un fonctionnaire de police ou un militaire de la gendarmerie affecté ou ayant été affecté dans un service de police judiciaire spécialement chargé de la lutte contre le terrorisme désigné, pour une période de cinq ans, par le ministre de l'intérieur ;
 

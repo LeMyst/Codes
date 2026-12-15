@@ -1,7 +1,7 @@
 # Section 3 : Opérations pour lesquelles l'autorisation prévue par une autre législation dispense de permis ou de déclaration préalable
 
 - [Article R\*425-23](Article%20R425-23.md)
-- [Article R\*425-24](Article%20R425-24.md)
+- [Article R425-24](Article%20R425-24.md)
 - [Article R\*425-25](Article%20R425-25.md)
 - [Article R\*425-26](Article%20R425-26.md)
 - [Article R\*425-27](Article%20R425-27.md)

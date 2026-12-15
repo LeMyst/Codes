@@ -1,4 +1,4 @@
-# Article R\*423-25
+# Article R423-25
 
 Le délai d'instruction prévu par le b et le c de l'article R\*423-23 est majoré de deux mois :
 
@@ -14,9 +14,15 @@ e) Lorsque le permis porte sur un projet soumis à autorisation d'exploitation c
 
 f) Lorsque le projet est soumis à participation du public par voie électronique en application de l'article L. 123-19 du code de l'environnement.
 
-Le délai d'instruction prévu par le a de l'article R. 423-23 est majoré de deux mois dans les cas prévus au f du présent article.
+Le délai d'instruction prévu par le a de l'article R. 423-23 est majoré de trois mois dans les cas prévus au f du présent article.
+
+Le même délai est majoré de deux mois dans les cas suivants :
+
+a) Lorsque la déclaration préalable porte sur une installation ou ouvrage mentionné aux articles L. 111-27 à L. 111-29 ;
+
+b) Lorsqu'il y a lieu de consulter la commission départementale de la nature, des paysages et des sites.
 
 Ces majorations de délai ne sont pas cumulables avec celle prévue par l'article R\*423-24.
 
 NOTA:
-Par décision n° 465921 & 467653 du 4 octobre 2023 du Conseil d’Etat statuant au contentieux, ECLI:FR:CECHR:2023:465921.20231004, l’article 8 du décret du 25 mars 2022 est annulé uniquement en tant qu’il ne prévoit pas d’exception aux dispositions de l’article R\*. 424-1 du code de l’urbanisme dans l’hypothèse où une déclaration préalable a fait l’objet d’une évaluation environnementale à la suite de la mise en œuvre de la " clause-filet " prévue au I de l’article R. 122-2-1 du code de l’environnement, dans sa rédaction issue de son article 1er.
+Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.

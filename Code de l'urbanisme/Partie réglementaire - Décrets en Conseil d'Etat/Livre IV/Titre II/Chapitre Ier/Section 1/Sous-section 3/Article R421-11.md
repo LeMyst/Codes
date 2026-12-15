@@ -1,6 +1,6 @@
 # Article R421-11
 
-I.-Dans le périmètre des sites patrimoniaux remarquables, dans les abords des monuments historiques, dans un site classé ou en instance de classement, dans les réserves naturelles, dans les espaces ayant vocation à être classés dans le cœur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-4 du code de l'environnement et à l'intérieur du cœur des parcs nationaux délimités en application de l'article L. 331-2 du même code, les constructions nouvelles suivantes doivent être précédés d'une déclaration préalable :
+I. - Dans le périmètre des sites patrimoniaux remarquables, dans les abords des monuments historiques, dans un site classé ou en instance de classement, dans les réserves naturelles, dans les espaces ayant vocation à être classés dans le cœur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-5 du code de l'environnement et à l'intérieur du cœur des parcs nationaux délimités en application de l'article L. 331-2 du même code, les constructions nouvelles suivantes doivent être précédées d'une déclaration préalable :
 
 a) Les constructions nouvelles répondant aux critères cumulatifs suivants :
 
@@ -14,7 +14,7 @@ b) Les ouvrages de production d'électricité à partir de l'énergie solaire in
 
 c) Les murs, quelle que soit leur hauteur.
 
-II.-En outre, dans les sites classés ou en instance de classement, dans les sites patrimoniaux remarquables et dans les abords des monuments historiques, doivent être précédés d'une déclaration préalable :
+II. - En outre, dans les sites classés ou en instance de classement, dans les sites patrimoniaux remarquables et dans les abords des monuments historiques, doivent être précédés d'une déclaration préalable :
 
 a) Les habitations légères de loisirs implantées dans les emplacements mentionnés à l'article R. 111-38, quelle que soit leur surface de plancher ;
 
@@ -32,7 +32,9 @@ g) Les terrasses de plain-pied ;
 
 h) Les plates-formes nécessaires à l'activité agricole ;
 
-i) Les fosses nécessaires à l'activité agricole dont le bassin a une superficie supérieure à dix mètres carrés et inférieure ou égale à cent mètres carrés.
+i) Les fosses nécessaires à l'activité agricole dont le bassin a une superficie inférieure ou égale à cent mètres carrés.
+
+III. - En outre, dans les sites patrimoniaux remarquables et dans les abords des monuments historiques, les murs de soutènement sont précédés d'une déclaration préalable.
 
 NOTA:
-Conformément au II de l'article 15 du décret n° 2024-1023 du 13 novembre 2024, ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du mois suivant celui de la publication dudit décret, soit le 1er décembre 2024.
+Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.

@@ -20,7 +20,7 @@ c) Les constructions répondant aux critères cumulatifs suivants :
 
 - une surface de plancher inférieure ou égale à cinq mètres carrés.
 
-Toutefois, ces dispositions ne sont applicables ni aux éoliennes, ni aux ouvrages de production d'électricité à partir de l'énergie solaire installés au sol, ni aux ombrières intégrant un procédé de production d'énergies renouvelables, ni aux antennes-relais de radiotéléphonie mobile ;
+Toutefois, ces dispositions ne sont applicables ni aux éoliennes, ni aux ouvrages de production d'électricité à partir de l'énergie solaire installés au sol, ni aux ombrières intégrant un procédé de production d'énergies renouvelables ;
 
 d) Les ouvrages et accessoires des lignes de distribution d'énergie électrique dont la tension est inférieure à soixante-trois mille volts ;
 
@@ -34,7 +34,7 @@ h) Les ouvrages de production d'électricité à partir de l'énergie solaire in
 
 i) Les fosses nécessaires à l'activité agricole dont le bassin a une superficie supérieure à dix mètres carrés et inférieure ou égale à cent mètres carrés ;
 
-j) Les antennes-relais de radiotéléphonie mobile et leurs systèmes d'accroche, quelle que soit leur hauteur, et les locaux ou installations techniques nécessaires à leur fonctionnement dès lors que ces locaux ou installations techniques ont une surface de plancher et une emprise au sol supérieures à 5 m<sup>2</sup> et inférieures ou égales à 20 m<sup>2</sup>.
+j) Les antennes-relais de radiotéléphonie mobile et leurs systèmes d'accroche, quelle que soit leur hauteur, et les locaux ou installations techniques nécessaires à leur fonctionnement dès lors que ces locaux ou installations techniques ont une surface de plancher et une emprise au sol inférieures ou égales à 20 m<sup>2</sup>.
 
 NOTA:
-Conformément au II de l'article 15 du décret n° 2024-1023 du 13 novembre 2024, ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du mois suivant celui de la publication dudit décret, soit le 1er décembre 2024.
+Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.

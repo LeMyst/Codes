@@ -1,6 +1,6 @@
 # Section 2 : Contenu de la décision
 
-- [Article R\*424-5](Article%20R424-5.md)
+- [Article R424-5](Article%20R424-5.md)
 - [Article R424-5-1](Article%20R424-5-1.md)
 - [Article R424-5-2](Article%20R424-5-2.md)
 - [Article R\*424-6](Article%20R424-6.md)

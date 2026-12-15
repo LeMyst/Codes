@@ -1,4 +1,4 @@
-# Article R\*421-2
+# Article R421-2
 
 Sont dispensées de toute formalité au titre du présent code, en raison de leur nature ou de leur très faible importance, sauf lorsqu'ils sont implantés dans le périmètre d'un site patrimonial remarquable, dans les abords des monuments historiques ou dans un site classé ou en instance de classement :
 
@@ -22,7 +22,7 @@ f) Les murs dont la hauteur au-dessus du sol est inférieure à deux mètres, sa
 
 g) Les clôtures, en dehors des cas prévus à l'article R. 421-12, ainsi que les clôtures nécessaires à l'activité agricole ou forestière ;
 
-h) Le mobilier urbain ;
+h) (Abrogé) ;
 
 i) Les caveaux et monuments funéraires situés dans l'enceinte d'un cimetière ;
 
@@ -35,4 +35,4 @@ l) Les fosses nécessaires à l'activité agricole dont le bassin a une superfic
 m) Les travaux de ravalement, en dehors des cas prévus à l'article R. 421-17-1.
 
 NOTA:
-Conformément au II de l'article 15 du décret n° 2024-1023 du 13 novembre 2024, ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du mois suivant celui de la publication dudit décret, soit le 1er décembre 2024.
+Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.

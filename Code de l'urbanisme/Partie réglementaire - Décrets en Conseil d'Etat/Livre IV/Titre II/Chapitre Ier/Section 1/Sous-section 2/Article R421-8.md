@@ -10,7 +10,7 @@ c) Les dispositifs techniques nécessaires aux systèmes de radiocommunication n
 
 d) Les constructions situées à l'intérieur de l'enceinte des établissements pénitentiaires ;
 
-e) Les constructions situées sur une propriété immobilière de l'Etat, soit au sein d'établissements, d'installations ou d'ouvrages désignés par l'autorité administrative en application de l' article L. 1332-1 du code de la défense , soit destinées elles-mêmes à être désignées par cette autorité, et réalisées pour le compte des services mentionnés à l' article R. 811-1 du code de la sécurité intérieure relevant du ministre de la défense ou du ministre de l'intérieur ;
+e) Les constructions situées sur une propriété immobilière de l'Etat, soit au sein d'établissements, d'installations ou d'ouvrages désignés par l'autorité administrative en application de l'article L. 1332-1 du code de la défense, soit destinées elles-mêmes à être désignées par cette autorité, et réalisées pour le compte des services mentionnés à l'article R. 811-1 du code de la sécurité intérieurerelevant du ministre de la défense ou du ministre de l'intérieur ;
 
 f) Les constructions réalisées dans le cadre d'une opération qualifiée d'opération sensible intéressant la défense nationale en application de l'article L. 2391-1 du code de la défense ;
 

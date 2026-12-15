@@ -7,3 +7,4 @@
 - [Article R4624-45-7](Article%20R4624-45-7.md)
 - [Article R4624-45-8](Article%20R4624-45-8.md)
 - [Article R4624-45-9](Article%20R4624-45-9.md)
+- [Article R4624-45-10](Article%20R4624-45-10.md)

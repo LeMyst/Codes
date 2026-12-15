@@ -1,6 +1,6 @@
 # Article L562-1
 
-I.-L'Etat élabore et met en application des plans de prévention des risques naturels prévisibles tels que les inondations, les mouvements de terrain, les avalanches, les incendies de forêt, les séismes, les éruptions volcaniques, les tempêtes ou les cyclones.
+I.-L'Etat élabore et met en application des plans de prévention des risques naturels prévisibles tels que les inondations, les mouvements de terrain, les avalanches, les incendies de forêt, les séismes, les éruptions volcaniques, les tempêtes ou les cyclones. Ces plans tiennent compte, lorsque les données disponibles le permettent, de la trajectoire définie à l'article L. 229-3. Un décret en Conseil d'Etat définit les modalités de prise en compte de cette trajectoire.
 
 II.-Ces plans ont pour objet, en tant que de besoin :
 

@@ -10,7 +10,7 @@ Lorsque la métropole et les établissements publics mentionnés aux deux premie
 
 II. – Le plan climat-air-énergie territorial définit, sur le territoire de l'établissement public ou de la métropole :
 
-1° Les objectifs stratégiques et opérationnels de cette collectivité publique afin d'atténuer le changement climatique, de le combattre efficacement et de s'y adapter, en cohérence avec les engagements internationaux de la France ;
+1° Les objectifs stratégiques et opérationnels de cette collectivité publique afin d'atténuer le changement climatique, de le combattre efficacement et de s'y adapter, en cohérence avec les engagements internationaux de la France et avec la trajectoire définie à l'article L. 229-3. Un décret en Conseil d'Etat en précise les modalités d'application ;
 
 2° Le programme d'actions à réaliser afin notamment d'améliorer l'efficacité énergétique, de développer de manière coordonnée des réseaux de distribution d'électricité, de gaz ainsi que de chaleur et de froid, d'augmenter la production d'énergie renouvelable, de valoriser le potentiel en énergie de récupération, y compris le potentiel de récupération de chaleur à partir des centres de données, de développer le stockage et d'optimiser la distribution d'énergie, de développer les territoires à énergie positive, de réduire l'empreinte environnementale du numérique, de favoriser la biodiversité pour adapter le territoire au changement climatique, de limiter les émissions de gaz à effet de serre et d'anticiper les impacts du changement climatique. Sont inclus des objectifs relatifs aux installations de production de biogaz.
 
@@ -61,4 +61,8 @@ Un arrêté du ministre chargé de l'environnement précise les conditions dans 
 Un décret en Conseil d'Etat définit les modalités d'application de la présente section et peut déterminer, notamment, les modalités de mise à jour du plan d'action de réduction des émissions de polluants atmosphériques et des méthodes de référence pour la réalisation des bilans prévus par l'article L. 229-25 du présent code.
 
 NOTA:
-Conformément à l'article 12 de l'ordonnance n° 2025-526 du 12 juin 2025, les dispositions de ladite ordonnance s'appliquent à compter de l'exercice budgétaire 2026.
+Conformément au II de l'article 1er de la loi n° 2026-1158 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du 4° du I de l'article 1er de la loi précitée, ne sont pas applicables :
+
+1° Aux plans climat-air-énergie territoriaux transmis pour avis au représentant de l'Etat dans la région et au président du conseil régional avant la promulgation de ladite loi ;
+
+2° Aux procédures d'élaboration ou d'évolution de schémas de cohérence territoriale valant plan climat-air-énergie territorial en cours à la date de promulgation de ladite loi.

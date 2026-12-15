@@ -1,6 +1,6 @@
 # Article R255-1
 
-I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
 | DISPOSITIONS APPLICABLES | DANS LEUR RÉDACTION |
 | -- | -- |
@@ -9,14 +9,14 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
 | R. 222-24-7 | Résultant du décret n° 2021-350 du 29 mars 2021 |
 | R. 222-34 | Résultant du décret n° 2019-1200 du 20 novembre 2019 |
 | R. 231-1 | Résultant du décret n° 2013-1230 du 23 décembre 2013 |
-| R. 231-2 | Résultant du décret n° 2023-595 du 13 juillet 2023 |
+| R. 231-2 | Résultant du décret n° 2026-1166 du 11 décembre 2026 |
 | R. 231-3 | Résultant du décret n° 2004-703 du 13 juillet 2004 |
-| R. 231-4 | Résultant du décret n° 2023-595 du 13 juillet 2023 |
+| R. 231-4 | Résultant du décret n° 2026-1166 du 11 décembre 2026 |
 | R. 231-5 à R. 231-8 | Résultant du décret n° 2004-703 du 13 juillet 2004 |
 | R. 231-9 | Résultant du décret n° 2020-1632 du 21 décembre 2020 |
 | R. 231-10 | Résultant du décret n° 2015-856 du 13 juillet 2015 |
 | R. 231-11 à R. 231-15 | Résultant du décret n° 2004-703 du 13 juillet 2004 |
-| R. 231-16 | Résultant du décret n° 2023-595 du 13 juillet 2023 |
+| R. 231-16 | Résultant du décret n° 2026-1166 du 11 décembre 2026 |
 | R. 232-23 et R. 232-23-1 | Résultant du décret n° 2023-856 du 5 septembre 2023 |
 | R. 232-24 | Résultant du décret n° 2020-785 du 26 juin 2020 |
 | R. 232-25 | Résultant du décret n° 2023-856 du 5 septembre 2023 |
@@ -46,7 +46,7 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
 | R. 241-21 | Résultant du décret n° 2004-703 du 13 juillet 2004 |
 | R. 242-1 | Résultant du décret n° 2021-1907 du 30 décembre 2021 |
 
-II.-Pour l'application du I :
+II. - Pour l'application du I :
 
 1° Les compétences de l'Etat en matière d'enseignement des premier et second degrés ainsi que d'enseignement postérieur au baccalauréat dispensé dans les lycées sont exercées, sous l'autorité de l'administrateur supérieur du territoire, par un vice-recteur nommé par arrêté conjoint des ministres chargés de l'éducation et des outre-mer ;
 
@@ -65,3 +65,6 @@ b) Les pouvoirs que le ministre chargé de l'éducation lui délègue par arrêt
 4° A l'article R. 222-24-7, les mots : “ Le recteur de région académique ” sont remplacés par les mots : “ Le vice-recteur ” et les mots : “ dans le ressort de la région académique ” sont remplacés par les mots : “ dans les îles Wallis et Futuna ” ;
 
 5° Au dernier alinéa de l'article R. 232-41, la phrase : “ Copie de la décision est adressée au recteur de région académique, chancelier des universités. ” est supprimée.
+
+NOTA:
+Conformément au premier alinéa de l'article 5 du décret n° 2026-1166 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur en vue de la prochaine élection des représentants des élèves des lycées et des établissements régionaux d'enseignement adapté au Conseil supérieur de l'éducation.

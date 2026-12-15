@@ -9,14 +9,14 @@ I.-Sont applicables en Polynésie française, sous réserve des adaptations pré
 | R. 222-24-7 | Résultant du décret n° 2021-350 du 29 mars 2021 |
 | R. 222-34 | Résultant du décret n° 2019-1200 du 20 novembre 2019 |
 | R. 231-1 | Résultant du décret n° 2013-1230 du 23 décembre 2013 |
-| R. 231-2 | Résultant du décret n° 2023-595 du 13 juillet 2023 |
+| R. 231-2 | Résultant du décret n° 2026-1166 du 11 décembre 2026 |
 | R. 231-3 | Résultant du décret n° 2004-703 du 13 juillet 2004 |
-| R. 231-4 | Résultant du décret n° 2023-595 du 13 juillet 2023 |
+| R. 231-4 | Résultant du décret n° 2026-1166 du 11 décembre 2026 |
 | R. 231-8 | Résultant du décret n° 2004-703 du 13 juillet 2004 |
 | R. 231-9 | Résultant du décret n° 2020-1632 du 21 décembre 2020 |
 | R. 231-10 | Résultant du décret n° 2015-856 du 13 juillet 2015 |
 | R. 231-11 à R. 231-15 | Résultant du décret n° 2004-703 du 13 juillet 2004 |
-| R. 231-16 | Résultant du décret n° 2023-595 du 13 juillet 2023 |
+| R. 231-16 | Résultant du décret n° 2026-1166 du 11 décembre 2026 |
 | R. 232-23 et R. 232-23-1 | Résultant du décret n° 2023-856 du 5 septembre 2023 |
 | R. 232-24 | Résultant du décret n° 2020-785 du 26 juin 2020 |
 | R. 232-25 | Résultant du décret n° 2023-856 du 5 septembre 2023 |
@@ -90,3 +90,6 @@ c) Au b, les mots : “ enseignants, d'éducation et d'orientation des écoles, 
 d) Au e, les mots : “ l'orientation des élèves, les examens, la gestion des personnels éducatifs et dans le choix des équipements pédagogiques ” sont remplacés par les mots : “ les examens et la gestion des personnels éducatifs ” ;
 
 11° A l'article R. 241-21, les mots : “ les directeurs de centre d'information et d'orientation, ” sont supprimés.
+
+NOTA:
+Conformément au premier alinéa de l'article 5 du décret n° 2026-1166 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur en vue de la prochaine élection des représentants des élèves des lycées et des établissements régionaux d'enseignement adapté au Conseil supérieur de l'éducation.

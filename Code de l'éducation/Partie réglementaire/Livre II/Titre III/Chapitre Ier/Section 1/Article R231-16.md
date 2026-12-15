@@ -4,7 +4,5 @@ Il est dressé, pour chacune des séances du conseil plénier ou de sa section p
 
 L'organisation des élections au conseil, le secrétariat des séances et la diffusion des convocations, documents de travail et procès-verbaux sont assurés par les services du ministère de l'éducation nationale.
 
-Les modalités d'organisation des élections sont précisées par arrêté du ministre chargé de l'éducation nationale. Ces modalités sont définies dans le respect des garanties concernant la protection des données personnelles et des principes fondamentaux qui commandent les opérations électorales, notamment le secret du scrutin, le caractère personnel, libre et anonyme du vote, la sincérité des opérations électorales et la surveillance effective du vote.
-
 NOTA:
-Conformément à l'article 5 du décret n° 2023-595 du 13 juillet 2023, ces dispositions entrent en vigueur en vue du prochain renouvellement du Conseil supérieur de l'éducation.
+Conformément au premier alinéa de l'article 5 du décret n° 2026-1166 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur en vue de la prochaine élection des représentants des élèves des lycées et des établissements régionaux d'enseignement adapté au Conseil supérieur de l'éducation.

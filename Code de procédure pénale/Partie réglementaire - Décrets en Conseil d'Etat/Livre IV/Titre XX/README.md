@@ -16,7 +16,6 @@
 - [Article R53-17](Article%20R53-17.md)
 - [Article R53-18](Article%20R53-18.md)
 - [Article R53-18-1](Article%20R53-18-1.md)
-- [Article R53-19](Article%20R53-19.md)
 - [Article R53-19-1](Article%20R53-19-1.md)
 - [Article R53-19-2](Article%20R53-19-2.md)
 - [Article R53-20](Article%20R53-20.md)

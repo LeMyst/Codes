@@ -20,4 +20,4 @@ Les neuf conseils de la fonction militaire sont :
 
 8° Le conseil de la fonction militaire du service du commissariat des armées ;
 
-9° Le conseil de la fonction militaire du service d'infrastructure de la défense.
+9° Le conseil de la fonction militaire de la direction de l'immobilier et de l'infrastructure de défense.

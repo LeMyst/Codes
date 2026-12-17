@@ -1,6 +1,6 @@
 # Article D5131-10
 
-Le ministre de la défense définit la politique immobilière de la défense en matière d'environnement. Celle-ci met en œuvre les prescriptions résultant des dispositions suivantes :
+Le ministre de la défense définit la politique de la défense en matière d'environnement. Celle-ci met en œuvre les prescriptions résultant des dispositions suivantes :
 
 1° Les articles R. 181-43, R. 181-45, R. 181-46, R. 181-53 et R. 181-54 ainsi que R. 217-1 et suivants et R. 517-1 et suivants du code de l'environnement, en ce qui concerne les polices administratives des installations, ouvrages, travaux ou activités et des installations classées pour la protection de l'environnement, au sein des organismes relevant du ministère de la défense ;
 
@@ -10,9 +10,8 @@ Le ministre de la défense définit la politique immobilière de la défense en 
 
 4° Les articles R. 414-3 et suivants du code de l'environnement pour la désignation et la conservation des sites Natura 2000 constitués exclusivement ou partiellement de terrains militaires ;
 
-5° L'article R. 1321-63 du code de la santé publique et les dispositions qui en découlent, en matière d'organisation, au sein des installations, services et organismes relevant du ministère de la défense, de la police des eaux destinées à la consommation humaine.
+5° L'article R. 1321-63 du code de la santé publique et les dispositions qui en découlent, en matière d'organisation, au sein des installations, services et organismes relevant du ministère de la défense, de la police des eaux destinées à la consommation humaine ;
 
-Pour l'exercice des compétences prévues aux 2° à 4° et par délégation du ministre de la défense, les autorités militaires territorialement compétentes ont recours à l'établissement du service d'infrastructure de la défense territorialement compétent pour l'instruction de ces dossiers et peuvent le solliciter pour assurer sa représentation auprès des services déconcentrés de l'Etat et des collectivités territoriales.
+6° L'article R. 412-68 du code de l'environnement, en ce qui concerne les travaux de destruction de haie relevant du ministre de la défense, ou situés dans une enceinte placée sous l'autorité de celui-ci.
 
-NOTA:
-Se reporter aux dispositions de l'article 6 du décret n° 2017-82 du 26 janvier 2017 qui précisent les réserves d'entrée en vigueur.
+Pour l'exercice des compétences prévues aux 2° à 4° et par délégation du ministre de la défense, les autorités militaires territorialement compétentes ont recours au service de l'immobilier et de l'infrastructure de défense territorialement compétent pour l'instruction de ces dossiers et peuvent le solliciter pour assurer sa représentation auprès des services déconcentrés de l'Etat et des collectivités territoriales.

@@ -1,6 +1,6 @@
 # Article D5131-13
 
-Les établissements du service d'infrastructure de la défense participent à l'établissement des servitudes d'utilité publique suivantes, dont bénéficient les installations de défense :
+Les services de l'immobilier et de l'infrastructure de défense territorialement compétents participent à l'établissement des servitudes d'utilité publique suivantes, dont bénéficient les installations de défense :
 
 1° Polygones d'isolement créés en application des articles L. 5111-1 à L. 5111-7 et autorisations de construction à l'intérieur des polygones d'isolement ;
 

@@ -22,7 +22,7 @@ Pour l'application du présent code dans les îles Wallis et Futuna :
 
 10° La référence au directeur départemental des finances publiques et la référence au directeur régional des finances publiques sont remplacées par la référence au directeur chargé de la direction locale des finances publiques ;
 
-11° La référence au directeur de l'établissement du service d'infrastructure de la défense et la référence à l'établissement du service d'infrastructure de la défense sont remplacées par la référence à la direction d'infrastructure de la défense ;
+11° (Abrogé) ;
 
 12° La référence à la commune est remplacée par la référence à la circonscription ;
 

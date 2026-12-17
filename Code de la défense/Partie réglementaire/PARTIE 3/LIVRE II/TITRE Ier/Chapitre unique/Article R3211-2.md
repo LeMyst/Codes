@@ -6,7 +6,7 @@ Les formations rattachées mentionnées à l'article L. 3211-1-1 sont :
 
 2° La direction générale de l'armement ;
 
-3° Le service d'infrastructure de la défense ;
+3° La direction de l'immobilier et de l'infrastructure de défense ;
 
 4° Le service de la justice militaire ;
 

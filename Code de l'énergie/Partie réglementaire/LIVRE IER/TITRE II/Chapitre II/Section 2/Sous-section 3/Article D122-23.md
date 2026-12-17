@@ -18,7 +18,9 @@ a. La moitié des investissements programmés par le plan doivent avoir été en
 
 b. L'ensemble des investissements programmés par le plan doivent avoir été engagés avant le 30 novembre de la quatrième année civile suivant sa présentation ;
 
-c. La moitié des investissements programmés par le plan doit avoir été effectivement mise en service avant le 30 novembre de la quatrième année civile suivant sa présentation.
+c. La moitié des investissements programmés par le plan doit avoir été effectivement mise en service avant le 30 novembre de la quatrième année civile suivant sa présentation ;
+
+Par dérogation, pour les plans de performance énergétique auxquels le deuxième alinéa de l'article D. 122-21 s'applique, la présentation du plan est réputée avoir eu lieu en 2026 pour l'application du présent 2°.
 
 II. - Le respect des échéances et des seuils mentionnés au I fait l'objet d'une attestation délivrée par un auditeur énergétique ou de certification du système de management au sens d'une norme mentionnée à l'article D. 122-20. A défaut d'une telle attestation, il incombe à l'entreprise d'indiquer les motifs pour lesquels ces échéances et ces seuils n'ont pas été respectés.
 

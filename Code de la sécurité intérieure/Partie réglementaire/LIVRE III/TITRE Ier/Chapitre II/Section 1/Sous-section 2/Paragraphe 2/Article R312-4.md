@@ -4,7 +4,7 @@ Dans tous les cas, les demandes d'autorisation doivent être accompagnées des p
 
 1° Pièce justificative de l'identité du demandeur en cours de validité ;
 
-2° Pièces justificatives du domicile ou du lieu d'exercice de l'activité ;
+2° Pièces justificatives du domicile ou du lieu d'exercice de l'activité datant de moins d'un an ;
 
 3° Déclaration remplie lisiblement et signée faisant connaître le nombre des matériels de guerre et des armes détenues au moment de la demande, leurs catégories, calibres, marques, modèles et numéros ;
 

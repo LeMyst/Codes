@@ -1,11 +1,13 @@
 # Article R314-16
 
-Toute personne qui n'est pas titulaire d'une autorisation de fabrication ou de commerce et qui transfère la propriété d'une arme, d'un élément d'arme ou de munitions des catégories A et B doit en faire la déclaration au préfet qui lui a accordé l'autorisation ou délivré le récépissé valant autorisation d'acquisition et de détention.
+Le transfert de la propriété d'une arme, d'un élément d'armes ou de munitions des catégories A et B par une personne qui n'est pas titulaire d'une autorisation de fabrication ou de commerce à un fabricant ou à un commerçant autorisé s'effectue selon les modalités suivantes :
 
-Lorsque l'arme, l'élément d'arme ou les munitions sont transférés à un fabricant ou à un commerçant autorisé, ce dernier :
+1° Pour les personnes tenues d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91, la cession est réputée effectuée lorsque le fabricant ou commerçant autorisé transfère l'arme, l'élément d'arme ou les munitions sur son livre de police dématérialisé mentionné à l'article R. 313-54 ;
 
-1° Annule l'acquisition correspondante portée sur l'autorisation ou sur le récépissé valant autorisation délivré à la personne opérant le transfert et adresse copie de ce document au préfet compétent ;
+2° Les personnes physiques n'étant pas tenues d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91 font la déclaration de ce transfert au préfet qui leur a accordé l'autorisation ou délivré le récépissé valant autorisation d'acquisition et de détention. Dans ce cas, le fabricant ou commerçant autorisé :
 
-2° Inscrit le transfert sur les registres spéciaux mentionnés à l'article R. 313-40 et à l'article R. 2332-18 du code de la défense.
+a) Annule l'acquisition correspondante portée sur l'autorisation ou sur le récépissé valant autorisation délivrée à la personne opérant le transfert et adresse copie de ce document au préfet compétent ;
 
-Lorsque l'arme, l'élément d'arme ou les munitions sont transférés à un particulier, celui-ci doit être régulièrement autorisé à les acquérir et à les détenir dans les conditions fixées à la sous-section 2 de la section 1 du chapitre II.
+b) Inscrit le transfert sur les registres spéciaux mentionnés à l'article R. 313-40 et à l'article R. 2332-18 du code de la défense.
+
+Lorsque le transfert ne peut pas être effectué selon les modalités mentionnées au 1°, la procédure définie au 2° s'applique.

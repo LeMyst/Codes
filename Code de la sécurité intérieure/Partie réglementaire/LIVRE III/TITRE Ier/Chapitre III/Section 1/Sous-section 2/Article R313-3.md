@@ -2,13 +2,13 @@
 
 Les documents suivants sont joints à la demande d'agrément :
 
-1° Un document établissant l'identité de l'intéressé ainsi qu'un extrait d'acte de naissance avec mentions marginales datant de moins de trois mois ;
+1° Un document établissant l'identité de l'intéressé ainsi qu'un extrait d'acte de naissance avec mentions marginales ou un certificat de non-inscription au répertoire civil et au répertoire civil annexe délivré par le service central d'état civil pour les personnes n'ayant pas d'acte de naissance français, datant de moins de trois mois ;
 
 2° Le cas échéant, un document établissant les compétences professionnelles de l'intéressé consistant en la copie :
 
 a) Soit d'un diplôme délivré par la France ou d'un diplôme ou titre équivalent délivré par un autre Etat membre de l'Union européenne ou par un autre Etat partie à l'accord sur l'Espace économique européen, sanctionnant une compétence professionnelle dans les métiers de l'armurerie ou de l'armement ;
 
-b) Soit d'un certificat de qualification professionnelle élaboré par la branche professionnelle de l'armurerie, agréé par arrêté du ministre de l'intérieur et correspondant aux activités auxquelles le demandeur entend se livrer ;
+b) Soit d'une certification professionnelle élaborée par la branche professionnelle de l'armurerie, agréé par arrêté du ministre de l'intérieur et correspondant aux activités auxquelles le demandeur entend se livrer ;
 
 c) Soit, pour le dirigeant de l'entreprise, d'un diplôme de niveau IV délivré par la France, par un autre Etat membre de l'Union européenne ou par un autre Etat partie à l'accord sur l'Espace économique européen, ou tout document justifiant d'une expérience professionnelle d'au moins six ans dans les métiers de l'armurerie. Dans ce cas, chacun des établissements de l'entreprise doit comporter dans son personnel au moins un salarié titulaire de l'un des diplômes, titres ou certificats de qualification mentionnés aux alinéas précédents.
 
@@ -21,6 +21,3 @@ a) Une déclaration sur l'honneur du demandeur selon laquelle il ne fait l'objet
 b) Pour les ressortissants étrangers, un document équivalent au bulletin n° 2 du casier judiciaire.
 
 Tout document rédigé dans une langue étrangère est accompagné de sa traduction en français.
-
-NOTA:
-Conformément au VI de l'article 19 du décret n° 2023-557 du 3 juillet 2023, ces dispositions entrent en vigueur le 1er janvier 2024.

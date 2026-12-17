@@ -12,8 +12,12 @@ II. – Le fabricant ou commerçant cédant est ensuite tenu :
 
 1° De procéder à la consultation du fichier national des interdits d'acquisition et de détention d'armes ;
 
-2° De compléter les volets n° 1 et 2 de l'autorisation ou du récépissé qui lui est présenté en inscrivant les indications qu'il lui incombe d'y porter ;
+a) De compléter les volets n° 1 et 2 de l'autorisation ou du récépissé qui lui est présenté en inscrivant les indications qu'il lui incombe d'y porter ;
 
-3° D'inscrire la cession sur le registre spécial mentionné à l'article R. 313-40 ;
+b) D'inscrire la cession sur le registre spécial mentionné à l'article R. 313-40 ;
 
-4° De remettre à l'acquéreur le volet n° 1 et d'adresser le volet n° 2 à l'autorité administrative qui a reçu la demande.
+c) De remettre à l'acquéreur le volet n° 1 et d'adresser le volet n° 2 à l'autorité administrative qui a reçu la demande ;
+
+2° Lors de la cession d'une arme et munitions des catégories A1 et B à un demandeur tenu d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91, de transférer ces armes et munitions sur le râtelier numérique du demandeur ;
+
+3° Lors de la cession d'élément d'arme des catégories A1 et B à tout demandeur et la cession d'une arme, d'un élément d'arme et de munitions des catégories A1 et B à un demandeur n'étant pas tenu d'être titulaire d'un compte individualisé mentionné à l'article R. 312-91 :

@@ -34,7 +34,7 @@ e) Nature de l'activité exercée ;
 
 f) Nom, prénoms, nationalité, date et lieu de naissance du représentant légal ;
 
-g) Autres pièces justificatives nécessaires à l'acquisition et à la détention d'armes mentionnées aux articles L. 312-4, L. 312-6-2, R. 312-4, R. 312-5, R. 312-25-1, R. 312-39-1, R. 312-58, R. 312-58-1 et R. 312-66-5.
+g) Autres pièces justificatives nécessaires à l'acquisition et à la détention d'armes mentionnées aux articles L. 312-4, L. 312-6-2, R. 312-4, R. 312-5, R. 312-25-1, R. 312-39-1, R. 312-58, R. 312-59 et R. 312-66-5.
 
 II. − Données d'identification des armes et éléments d'armes :
 

@@ -16,7 +16,7 @@ b) Au 2°, après les mots : “ ou du biathlon ” sont ajoutés les mots : “
 
 3° L'article R. 312-2 est ainsi rédigé :
 
-" Art. R. 312-2 .-Les autorisations et agréments mentionnés aux articles R. 312-25-1, R. 312-26, R. 312-27, R. 312-30, R. 312-31, R. 312-39, R. 312-39-1, R. 312-40, R. 312-44, R. 312-44-1 et R. 312-65, sont délivrées ou retirées, dans chaque cas, par le haut-commissaire de la République en Nouvelle-Calédonie. En outre :
+" Art. R. 312-2 . - Les autorisations et agréments mentionnés aux articles R. 312-25-1, R. 312-26, R. 312-27, R. 312-30, R. 312-31, R. 312-39, R. 312-39-1, R. 312-40, R. 312-44, R. 312-44-1 et R. 312-65, sont délivrées ou retirées, dans chaque cas, par le haut-commissaire de la République en Nouvelle-Calédonie. En outre :
 
 " 1° (supprimé)
 
@@ -54,7 +54,7 @@ a) Le 3° est supprimé ;
 
 b) Au 4° les mots : " dans le respect des dispositions de l'article L. 622-16 du code du patrimoine si les matériels sont classés au titre des monuments historiques " sont supprimés ;
 
-13° Au 4° de l'article R. 312-21, à l'article R. 312-70 au 5° du V de l'article R. 312-85 et au 1° de l'article R. 313-6, après les mots : " en application de l'article 425 du code civil ", sont ajoutés les mots : " ou des dispositions applicables localement ayant le même objet " ;
+13° Au 4° de l'article R. 312-21, à l'article R. 312-70, au 5° du V de l'article R. 312-85 et au 1° de l'article R. 313-6, après les mots : " en application de l'article 425 du code civil ", sont ajoutés les mots : " ou des dispositions applicables localement ayant le même objet " ;
 
 14° A l'article R. 312-22, après les mots : " les administrations ou services publics ", sont ajoutés les mots : " en Nouvelle-Calédonie " ;
 
@@ -78,15 +78,15 @@ b) Après le premier alinéa, il est inséré un nouvel alinéa ainsi rédigé :
 
 c) Au dernier alinéa, les mots : " le préfet du département où les intéressés exercent leurs fonctions " sont remplacés par les mots : " le haut-commissaire de la République en Nouvelle-Calédonie " ;
 
-17° Aux articles R. 312-26 , les mots : " les théâtres nationaux " sont remplacés par les mots : " les établissements publics de spectacle " ;
+17° Aux articles R. 312-26, les mots : " les théâtres nationaux " sont remplacés par les mots : " les établissements publics de spectacle " ;
 
 18° A l'article R. 312-34, les mots : " le préfet du département du lieu où l'expert exerce son activité " et les mots : " le préfet du département du lieu où il exerce son activité " sont remplacés par les mots : " le haut-commissaire de la République en Nouvelle-Calédonie " ;
 
 19° L'article R. 312-36 est ainsi rédigé :
 
-" Art. R. 312-36.-L'expert informe le haut-commissaire de la République en Nouvelle-Calédonie en cas de changement du lieu de son activité et, le cas échéant, le représentant de l'Etat dans le département de métropole ou d'outre-mer ou dans la collectivité d'outre-mer de son nouveau domicile dans le délai d'un mois après changement de ce lieu. " ;
+" Art. R. 312-36. - L'expert informe le haut-commissaire de la République en Nouvelle-Calédonie en cas de changement du lieu de son activité et, le cas échéant, le représentant de l'Etat dans le département de métropole ou d'outre-mer ou dans la collectivité d'outre-mer de son nouveau domicile dans le délai d'un mois après changement de ce lieu. " ;
 
-20° (Abrogé)
+20° (Abrogé) ;
 
 21° A l'article R. 312-40 :
 
@@ -104,7 +104,7 @@ c) Au dernier alinéa, les mots : " le préfet du département où les intéress
 
 22° (Supprimé) ;
 
-22° bis A l'article R. 312-43-1, au premier alinéa du I après les mots : “, d'associations affiliées à la fédération française de ball-trap et de tir à balle ” sont ajoutés les mots : “, ou d'une fédération sportive territoriale compétente en ce domaine en application des dispositions applicables localement ; ”
+22° bis A l'article R. 312-43-1, au premier alinéa du I après les mots : “affiliées à la fédération française de tir, la fédération française de ski ou la fédération française de ball-trap et tir à balle” sont ajoutés les mots : “, ou d'une fédération sportive territoriale compétente en ce domaine en application des dispositions applicables localement ; ”
 
 23° A l'article R. 312-47 :
 
@@ -132,13 +132,13 @@ Art. R. 312-48. - “Le fabricant ou commerçant à qui est remise cette autoris
 
 25° L'article R. 312-49 est ainsi rédigé :
 
-" Art. R. 312-49.-Nul ne peut détenir plus de 1 000 munitions par arme. Nul ne peut en acquérir plus de 1 000 par arme au cours de douze mois consécutifs, sous réserve du recomplètement prévu au 3° de l'article R. 312-47 " ;
+" Art. R. 312-49. - Nul ne peut détenir plus de 1 000 munitions par arme. Nul ne peut en acquérir plus de 1 000 par arme au cours de douze mois consécutifs, sous réserve du recomplètement prévu au 3° de l'article R. 312-47 " ;
 
 26° (supprimé) ;
 
 27° A l'article R. 312-52 :
 
-a) Au premier alinéa, les mots : " prévues aux articles R. 312-53 à R. 312-58-1 " sont remplacés par les mots : " prévues aux articles R. 312-54 à R. 312-58-1 et au 27° de l'article R. 345-4 " ;
+a) Au premier alinéa, les mots : " prévues aux articles R. 312-53 à R. 312-59 " sont remplacés par les mots : " prévues aux articles R. 312-54 à R. 312-59 et au 27° de l'article R. 345-4 " ;
 
 b) Le deuxième alinéa est ainsi rédigé :
 
@@ -166,25 +166,35 @@ e) Au dernier alinéa, les mots : " en application du code du sport. " sont remp
 
 31° Aux articles R. 312-54, R. 312-55, R. 312-56, R. 312-72, R. 313-22 et R. 313-24, la référence à l'article R. 312-53 est remplacée par la référence au 27° de l'article R. 345-4 ;
 
-32° Le premier alinéa de l'article R. 312-56 est remplacé par les dispositions suivantes :
+32° Au premier alinéa de l'article R. 312-56, les mots : “Toute personne physique qui acquiert en France auprès d'un armurier, ou d'un particulier en présence d'un armurier ou par l'intermédiaire d'un courtier agréé,” sont remplacés par les mots : “Toute personne physique qui acquiert en Nouvelle-Calédonie, auprès d'un armurier ou d'un particulier en présence d'un armurier,” et aux troisième et quatrième alinéas les mots : ou le courtier agréé sont supprimés ;
 
-" Toute personne physique qui acquiert en Nouvelle-Calédonie auprès d'un armurier ou d'un particulier en présence d'un armurier une arme ou un élément d'arme de la catégorie C procède à une déclaration sur l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6. " ;
+33° L'article R. 312-58 est ainsi modifié :
 
-33° A l'article R. 312-58, les mots : “ préfet du département dans lequel se trouve situé le siège de l'association, de l'entreprise, ou du lieu d'élection de domicile, au sens de l'article L. 264-1 du code de l'action sociale et des familles ” et les mots : “ préfet du département du lieu d'exercice de l'activité pour laquelle cette arme ou cet élément d'arme est susceptible d'être utilisé ” sont remplacés par les mots : “ haut-commissaire de la République en Nouvelle-Calédonie ” ;
+a) Au 2°, les mots : “Les théâtres nationaux ainsi que lesˮ sont remplacés par le mot : “Lesˮ ;
 
-34° A l'article R. 312-58-1, les mots : “, ainsi que les théâtres nationaux ” sont supprimés ;
+b) Au 3°, les mots : “préfet du département du lieu d'implantation du siège socialˮ sont remplacés par les mots : “haut-commissaire de la République en Nouvelle-Calédonieˮ ;
+
+34° L'article R. 312-59 est ainsi modifié :
+
+a) Au premier alinéa, les mots : “auprès d'un particulier en présence d'un armurier ou auprès d'un armurier ou par l'intermédiaire d'un courtier agréé” sont remplacés par les mots : “auprès d'un armurier ou d'un particulier en présence d'un armurier” ;
+
+b) Au premier alinéa du 1°, les mots : “ou au courtier agréé” sont supprimés ;
+
+c) Au a du 2°, les mots : “ou le courtier agréé” sont supprimés ;
+
+d) Au b du 2°, les mots : “ou le courtier agréé” sont supprimés et les mots : “au préfet du département dans lequel se trouve situé le siège de l'association, de l'entreprise, ou du lieu d'élection de domicile, au sens de l'article L. 264-1 du code de l'action sociale et des familles, de l'exploitant du stand de tir forain” sont remplacés par les mots : “au haut-commissaire de la République en Nouvelle-Calédonie” ;
 
 35° L'article R. 312-60 est ainsi rédigé :
 
-" Art. R. 312-60.-L'acquisition de munitions et éléments de munition classés dans le 8° de la catégorie C se fait sur présentation du récépissé de déclaration ou d'enregistrement de l'arme légalement détenue et d'un permis de chasser délivré sur le territoire de la République ou à l'étranger, ou de toute autre pièce tenant lieu de permis de chasser étranger accompagné d'un titre de validation, annuel ou temporaire, du titre de validation annuel de l'année précédente ou de la licence de tir, de ball-trap ou de biathlon en cours de validité. " ;
+" Art. R. 312-60. - L'acquisition de munitions et éléments de munition classés dans le 8° de la catégorie C se fait sur présentation du récépissé de déclaration ou d'enregistrement de l'arme légalement détenue et d'un permis de chasser délivré sur le territoire de la République ou à l'étranger, ou de toute autre pièce tenant lieu de permis de chasser étranger accompagné d'un titre de validation, annuel ou temporaire, du titre de validation annuel de l'année précédente ou de la licence de tir, de ball-trap ou de biathlon en cours de validité. " ;
 
 36° L'article R. 312-61 est ainsi rédigé :
 
-" Art. R. 312-61.-L'acquisition des munitions et éléments de munition classés dans les 6° et 7° de la catégorie C se fait sur présentation du récépissé de déclaration de l'arme légalement détenue et d'un permis de chasser accompagné d'un titre de validation, annuel ou temporaire, du titre de validation annuel de l'année précédente ou de la licence de tir en cours de validité. " ;
+" Art. R. 312-61. - L'acquisition des munitions et éléments de munition classés dans les 6° et 7° de la catégorie C se fait sur présentation du récépissé de déclaration de l'arme légalement détenue et d'un permis de chasser accompagné d'un titre de validation, annuel ou temporaire, du titre de validation annuel de l'année précédente ou de la licence de tir en cours de validité. " ;
 
 37° L'article R. 312-63 est ainsi rédigé :
 
-" Art. R. 312-63.-Nul ne peut détenir plus de 1 000 munitions quel que soit le nombre d'armes détenues de catégorie C.
+" Art. R. 312-63. - Nul ne peut détenir plus de 1 000 munitions quel que soit le nombre d'armes détenues de catégorie C.
 
 " Nul ne peut détenir de munitions classées dans les 6°, 7° et 8° de la catégorie C sans détenir l'arme correspondante. " ;
 
@@ -210,11 +220,11 @@ a) Au a du 2°, après les mots : " l'Espace économique européen, ", sont ajou
 
 b) Le b du 2° est ainsi rédigé :
 
-“b) Soit d'un certificat de qualification professionnelle élaboré par la branche professionnelle de l'armurerie, agréé par le haut-commissaire de la République en Nouvelle-Calédonie et correspondant aux activités auxquelles le demandeur entend se livrer ;ˮ
+“b) Soit d'une certification professionnelle élaborée par la branche professionnelle de l'armurerie, agréée par le haut-commissaire de la République en Nouvelle-Calédonie et correspondant aux activités auxquelles le demandeur entend se livrer ;ˮ
 
 41° A l'article R. 313-4, le II est ainsi rédigé :
 
-“II. - Les certificats de qualification professionnelle sont élaborés, délivrés et agréés dans les conditions suivantes : ils sont élaborés et délivrés par la branche professionnelle et agréés, pour une durée maximale de cinq ans, par le haut-commissaire de la République en Nouvelle-Calédonie au regard d'un cahier des charges qu'il définit.
+“II. - Les certifications professionnelles sont élaborées, délivrées et agréées dans les conditions suivantes : elles sont élaborées et délivrées par la branche professionnelle et agréées, pour une durée maximale de cinq ans, par le haut-commissaire de la République en Nouvelle-Calédonie au regard d'un cahier des charges qu'il définit.
 
 " L'agrément peut être retiré dans les mêmes formes si la formation dispensée ne respecte pas le cahier des charges. " ;
 
@@ -252,15 +262,19 @@ c) Au 2°, les mots : " autres que celles définies par l'article L. 762-2 du co
 
 48° A l'article 314-10, les mots : " à compter du 6 septembre 2013 " sont remplacés par les mots : " à compter de la date d'entrée en vigueur du décret n° 2015-130 du 5 février 2015 modifiant certaines dispositions du code de la sécurité intérieure (partie réglementaire) relatives aux armes et munitions en Polynésie française et en Nouvelle-Calédonie " ;
 
-49° Le premier alinéa de l'article R. 314-19 est remplacé par les dispositions suivantes :
+48° bis Aux a et b du I et au premier alinéa du II de l'article R. 314-17, les mots : “ou le courtier agréé” sont supprimés ;
 
-" Toute personne physique qui transfère en Nouvelle-Calédonie à un armurier, ou à un particulier en présence d'un armurier, la propriété d'une arme ou d'un élément d'arme de la catégorie C procède à une déclaration sur l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6. " ;
+49° (Abrogé) ;
 
 50° A l'article R. 315-2 :
 
 a) Aux 1° et 2°, les mots : " le permis de chasser délivré en France " sont remplacés par les mots : " un permis de chasser délivré sur le territoire de la République " ;
 
 b) Au 3°, après les mots : " pour la pratique du tir ", sont ajoutés les mots : " ou par une fédération sportive territoriale compétente en ce domaine en application des dispositions applicables localement, " ;
+
+c) Au 5°, après les mots : “du ball-trap” sont insérés les mots : “ou de la fédération sportive territoriale compétente en ce domaine en application des dispositions applicables localement,” ;
+
+d) Au 6°, après les mots “du biathlon” sont insérés les mots : “ou de la fédération sportive territoriale compétente en ce domaine en application des dispositions applicables localement,” ;
 
 51° A l'article R. 315-6, les mots : " en France " sont remplacés par les mots : " en Nouvelle-Calédonie " ;
 
@@ -270,15 +284,15 @@ b) Au 3°, après les mots : " pour la pratique du tir ", sont ajoutés les mots
 
 54° Le III de l'article R. 316-29 est remplacé par les dispositions suivantes :
 
-“ III.-Lorsque l'importation des armes, munitions et de leurs éléments mentionnés au I est à destination de la Nouvelle-Calédonie, les personnes mentionnées au II présentent une demande d'autorisation d'importation auprès du haut-commissaire de la République en Nouvelle-Calédonie, par écrit ou, le cas échéant, sous format électronique. Les modalités de présentation de cette demande sont définies par arrêté du haut-commissaire de la République en Nouvelle-Calédonie.
+“ III. - Lorsque l'importation des armes, munitions et de leurs éléments mentionnés au I est à destination de la Nouvelle-Calédonie, les personnes mentionnées au II présentent une demande d'autorisation d'importation auprès du haut-commissaire de la République en Nouvelle-Calédonie, par écrit ou, le cas échéant, sous format électronique. Les modalités de présentation de cette demande sont définies par arrêté du haut-commissaire de la République en Nouvelle-Calédonie.
 
-“ IV.-Lorsque la demande d'autorisation concerne des armes, munitions et leurs éléments mentionnés au I destinés à être transbordés dans les ports ou les aérodromes de France, elle est établie comme une autorisation de transit mentionnée à l'article R. 316-51. ” ;
+“ IV. - Lorsque la demande d'autorisation concerne des armes, munitions et leurs éléments mentionnés au I destinés à être transbordés dans les ports ou les aérodromes de France, elle est établie comme une autorisation de transit mentionnée à l'article R. 316-51. ” ;
 
 55° Les I et III de l'article R. 316-30 sont remplacés par les dispositions suivantes :
 
-“ I.-Les autorisations d'importation mentionnées au II de l'article R. 316-29 sont accordées par le chef du service des autorisations de mouvements internationaux d'armes après avis favorable, en fonction de leurs attributions respectives, du ministre de l'intérieur ou du ministre des affaires étrangères, et les autorisations d'importation mentionnées au III de l'article R. 316-29 sont accordées par le haut-commissaire de la République en Nouvelle-Calédonie.
+“ I. - Les autorisations d'importation mentionnées au II de l'article R. 316-29 sont accordées par le chef du service des autorisations de mouvements internationaux d'armes après avis favorable, en fonction de leurs attributions respectives, du ministre de l'intérieur ou du ministre des affaires étrangères, et les autorisations d'importation mentionnées au III de l'article R. 316-29 sont accordées par le haut-commissaire de la République en Nouvelle-Calédonie.
 
-“ III.-Les autorisations d'importation d'armes, de munitions et de leurs éléments destinés au ministère de la défense, au ministère de l'intérieur et au ministère chargé des douanes sont délivrées sur simple demande adressée :
+“ III. - Les autorisations d'importation d'armes, de munitions et de leurs éléments destinés au ministère de la défense, au ministère de l'intérieur et au ministère chargé des douanes sont délivrées sur simple demande adressée :
 
 “ 1° Au chef du service des autorisations de mouvements internationaux d'armes, lorsqu'elles sont mentionnées au II de l'article R. 316-29 ;
 
@@ -286,7 +300,7 @@ b) Au 3°, après les mots : " pour la pratique du tir ", sont ajoutés les mots
 
 56° L'article R. 316-35 est remplacé par les dispositions suivantes :
 
-“ Art. R. 316-35.-I.-L'autorisation d'importation peut être suspendue, modifiée, abrogée ou retirée, pour l'un des motifs mentionnés au IV de l'article L. 2335-1 du code de la défense :
+“ Art. R. 316-35. - I. - L'autorisation d'importation peut être suspendue, modifiée, abrogée ou retirée, pour l'un des motifs mentionnés au IV de l'article L. 2335-1 du code de la défense :
 
 “ 1° Par le chef du service des autorisations de mouvements internationaux d'armes après avis favorable, en fonction de leurs attributions respectives, du ministre de l'intérieur, ou du ministre des affaires étrangères, pour les autorisations mentionnées au II de l'article R. 316-29 ;
 
@@ -294,13 +308,13 @@ b) Au 3°, après les mots : " pour la pratique du tir ", sont ajoutés les mots
 
 “ En cas d'urgence, l'autorisation d'importation peut être suspendue sans délai.
 
-“ II.-La modification, l'abrogation ou le retrait de l'autorisation d'importation ne peut intervenir qu'après que le titulaire de l'autorisation a été mis à même de faire valoir ses observations, dans un délai de quinze jours, selon les modalités prévues aux articles L. 121-1, L. 121-2 et L. 122-1 du code des relations entre le public et l'administration.
+“ II. - La modification, l'abrogation ou le retrait de l'autorisation d'importation ne peut intervenir qu'après que le titulaire de l'autorisation a été mis à même de faire valoir ses observations, dans un délai de quinze jours, selon les modalités prévues aux articles L. 121-1, L. 121-2 et L. 122-1 du code des relations entre le public et l'administration.
 
 “ La décision portant suspension, modification, abrogation ou retrait de l'autorisation d'importation est notifiée au titulaire par le chef du service des autorisations de mouvements internationaux d'armes pour les autorisations mentionnées au II de l'article R. 316-29 et par le. haut-commissaire de la République en Nouvelle-Calédonie pour les autorisations mentionnées au III de l'article R. 316-29. ”
 
 57° L'article R. 316-41 est remplacé par les dispositions suivantes :
 
-“ Art. R. 316-41.-L'autorisation d'exportation mentionnée au I de l'article R. 316-40 est sollicitée auprès du chef du service des autorisations de mouvements internationaux d'armes par écrit ou, le cas échéant, par voie électronique. Les caractéristiques du formulaire de demande d'autorisation, la liste des pièces à fournir et les conditions techniques et financières à satisfaire par les demandeurs de l'autorisation sont définies par arrêté du ministre chargé des douanes.
+“ Art. R. 316-41. - L'autorisation d'exportation mentionnée au I de l'article R. 316-40 est sollicitée auprès du chef du service des autorisations de mouvements internationaux d'armes par écrit ou, le cas échéant, par voie électronique. Les caractéristiques du formulaire de demande d'autorisation, la liste des pièces à fournir et les conditions techniques et financières à satisfaire par les demandeurs de l'autorisation sont définies par arrêté du ministre chargé des douanes.
 
 “ Lorsque l'exportation des armes à feu, munitions et de leurs éléments est en provenance de la Nouvelle-Calédonie, l'autorisation d'exportation mentionnée au I de l'article R. 316-40 est sollicitée auprès du haut-commissaire de la République en Nouvelle-Calédonie par écrit ou, le cas échéant, par voie électronique. Les caractéristiques du formulaire de demande d'autorisation, la liste des pièces à fournir et les conditions techniques et financières à satisfaire par les demandeurs de l'autorisation sont définies par arrêté du haut-commissaire de la République en Nouvelle-Calédonie. ” ;
 
@@ -316,7 +330,7 @@ b) Au 3°, après les mots : " pour la pratique du tir ", sont ajoutés les mots
 
 59° L'article R. 316-48 est remplacé par les dispositions suivantes :
 
-“ Art. R. 316-48.-I.-La licence d'exportation est suspendue, modifiée, abrogée ou retirée, lorsque les conditions d'octroi ne sont pas ou plus satisfaites :
+“ Art. R. 316-48. - I. - La licence d'exportation est suspendue, modifiée, abrogée ou retirée, lorsque les conditions d'octroi ne sont pas ou plus satisfaites :
 
 “ 1° Par le chef du service des autorisations de mouvements internationaux d'armes après avis favorable, en fonction de leurs attributions respectives, du ministre de l'intérieur, ou du ministre des affaires étrangères, pour les autorisations mentionnées au premier alinéa de l'article R. 316-41 ;
 
@@ -328,17 +342,17 @@ b) Au 3°, après les mots : " pour la pratique du tir ", sont ajoutés les mots
 
 “ La modification, l'abrogation ou le retrait de la licence d'exportation ne peut intervenir qu'après que le titulaire de l'autorisation a été mis à même de faire valoir ses observations, dans un délai de quinze jours, selon les modalités prévues aux articles L. 121-1, L. 121-2 et L. 122-1 du code des relations entre le public et l'administration.
 
-“ II.-La licence d'exportation peut être suspendue, modifiée, abrogée ou retirée dans les mêmes conditions que celles définies au I, pour des raisons de respect des engagements internationaux de la France ou de protection des intérêts essentiels d'ordre public ou de sécurité nationale.
+“ II. - La licence d'exportation peut être suspendue, modifiée, abrogée ou retirée dans les mêmes conditions que celles définies au I, pour des raisons de respect des engagements internationaux de la France ou de protection des intérêts essentiels d'ordre public ou de sécurité nationale.
 
 “ En cas d'urgence, l'autorisation d'exportation peut être suspendue sans délai.
 
 “ La modification, l'abrogation ou le retrait de la licence d'exportation ne peut intervenir qu'après que le titulaire de l'autorisation a été mis à même de faire valoir ses observations, dans un délai de quinze jours, selon les modalités prévues aux articles L. 121-1, L. 121-2 et L. 122-1 du code des relations entre le public et l'administration.
 
-“ III.-Lorsque les décisions de suspension, de modification, de retrait et d'abrogation sont prises par le chef du service des autorisations de mouvements internationaux d'armes, ces décisions, ainsi que l'appréciation finale des autorités françaises au terme de la période de suspension, sont notifiées aux autorités compétentes des autres Etats membres par le ministre des affaires étrangères. ” ;
+“ III. - Lorsque les décisions de suspension, de modification, de retrait et d'abrogation sont prises par le chef du service des autorisations de mouvements internationaux d'armes, ces décisions, ainsi que l'appréciation finale des autorités françaises au terme de la période de suspension, sont notifiées aux autorités compétentes des autres Etats membres par le ministre des affaires étrangères. ” ;
 
 60° A l'article R. 317-1, les mots : " à quatrième alinéas de l'article R. 312-52. " sont remplacés par les mots : " à septième alinéas de l'article R. 312-52. " ;
 
-60° bis Au 2° de l'article R. 317-3-2, après les mots : “ fédération française de ball-trap et de tir à balle ”, sont ajoutés les mots : “ ou d'une fédération sportive territoriale compétente en ce domaine en application des dispositions applicables localement. ”
+60° bis A l'article R. 317-3-2, après les mots : “ni de personnes morales affiliées à la fédération française de ski ayant pour objet la pratique du biathlon” sont insérés les mots : “ni d'une fédération sportive territoriale compétente en ce domaine en application des dispositions applicables localementˮ ;
 
 61° A l'article R. 317-4 :
 
@@ -358,7 +372,7 @@ c) Il est ajouté un 5° ainsi rédigé :
 
 64° L'article R. 317-8 est remplacé par les dispositions suivantes :
 
-" Art. R. 317-8.-Est puni de l'amende prévue pour les contraventions de la quatrième classe le fait, en violation des dispositions du 3° de l'article R. 312-47 et du 36° de l'article R. 345-4, pour :
+" Art. R. 317-8. - Est puni de l'amende prévue pour les contraventions de la quatrième classe le fait, en violation des dispositions du 3° de l'article R. 312-47 et du 36° de l'article R. 345-4, pour :
 
 " 1° Toute personne de détenir plus de 1 000 munitions quel que soit le nombre d'armes détenues de catégories B, C et du 1° de la catégorie D ;
 

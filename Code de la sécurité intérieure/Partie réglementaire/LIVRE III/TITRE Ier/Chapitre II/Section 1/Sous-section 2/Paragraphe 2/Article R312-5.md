@@ -16,13 +16,9 @@ c) Le nombre des membres inscrits ;
 
 4° Pour les autorisations mentionnées au 2° de l'article R. 312-40 :
 
-a) Extrait d'acte de naissance avec mentions marginales datant de moins de trois mois ;
+a) Extrait d'acte de naissance avec mentions marginales ou certificat de non-inscription au répertoire civil et au répertoire civil annexe délivré par le service central d'état civil pour les personnes physiques majeures ou émancipées n'ayant pas d'acte de naissance français, datant de moins de trois mois ;
 
-b) Licence en cours de validité, d'une fédération sportive ayant reçu, au titre de l'article L. 131-14 du code du sport, délégation du ministre chargé des sports pour la pratique du tir. Cette licence dispense de la production du certificat médical prévu à l'article L. 312-6 du présent code lorsque :
-
--sa délivrance ou son renouvellement a nécessité la production d'un certificat médical datant de moins d'un an et mentionnant l'absence de contre-indication à la pratique du tir ;
-
--et qu'elle est tamponnée par un médecin ou accompagnée dudit certificat médical ;
+b) Licence en cours de validité, d'une fédération sportive ayant reçu, au titre de l'article L. 131-14 du code du sport, délégation du ministre chargé des sports pour la pratique du tir. Cette licence dispense de la production du certificat médical prévu à l'article L. 312-6 du présent code lorsque sa délivrance ou son renouvellement a nécessité la production d'un certificat médical datant de moins d'un an et mentionnant l'absence de contre-indication à la pratique du tir ;
 
 c) Avis favorable concernant l'acquisition et la détention d'armes à l'exclusion de leurs éléments, délivré par une fédération sportive ayant reçu, au titre de l'article L. 131-14 du code du sport, délégation du ministre chargé des sports pour la pratique du tir. Cet avis favorable est subordonné à la pratique régulière du tir. Un arrêté conjoint du ministre de l'intérieur, du ministre chargé de l'outre-mer et du ministre chargé des sports précise la liste des fédérations, les conditions et les modalités de délivrance des avis favorables, en distinguant la première délivrance et les renouvellements d'autorisation de détention d'armes ;
 

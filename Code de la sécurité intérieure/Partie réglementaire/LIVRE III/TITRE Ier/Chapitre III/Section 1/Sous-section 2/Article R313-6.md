@@ -2,9 +2,9 @@
 
 L'agrément est refusé au demandeur :
 
-1° Qui fait l'objet d'une mesure de protection juridique en application de l' article 425 du code civil ;
+1° Qui fait l'objet d'une mesure de protection juridique en application de l'article 425 du code civil ;
 
-2° Qui a fait ou fait l'objet d'une admission en soins psychiatriques en application de l' article 706-135 du code de procédure pénale ;
+2° Qui a fait ou fait l'objet d'une admission en soins psychiatriques en application de l'article 706-135 du code de procédure pénale ;
 
 3° Qui a été ou est hospitalisé sans son consentement en raison de troubles mentaux en application des articles L. 3212-1 à L. 3213-11 du code de la santé publique ;
 

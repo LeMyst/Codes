@@ -4,4 +4,4 @@ Si le tribunal estime que les objets placés sous la main de la justice sont uti
 
 Dans ce cas, le jugement n'est susceptible d'aucun recours.
 
-Le tribunal peut refuser la restitution lorsque celle-ci présente un danger pour les personnes ou les biens ou lorsque le bien saisi est l'instrument ou le produit direct ou indirect de l'infraction.
+Le tribunal peut refuser la restitution lorsque celle-ci présente un danger pour les personnes ou les biens ou lorsque le bien saisi est l'instrument ou le produit direct ou indirect de l'infraction, y compris en valeur.

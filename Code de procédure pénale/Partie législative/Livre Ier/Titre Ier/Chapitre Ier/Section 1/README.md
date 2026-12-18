@@ -12,6 +12,7 @@
 - [Article 15-3-1-1](Article%2015-3-1-1.md)
 - [Article 15-3-2](Article%2015-3-2.md)
 - [Article 15-3-2-1](Article%2015-3-2-1.md)
+- [Article 15-3-2-3](Article%2015-3-2-3.md)
 - [Article 15-3-3](Article%2015-3-3.md)
 - [Article 15-3-4](Article%2015-3-4.md)
 - [Article 15-4](Article%2015-4.md)

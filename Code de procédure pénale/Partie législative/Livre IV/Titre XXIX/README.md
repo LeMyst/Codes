@@ -7,3 +7,4 @@
 - [Chapitre V : Des saisies sans dépossession](Chapitre%20V/README.md)
 - [Article 706-141](Article%20706-141.md)
 - [Article 706-141-1](Article%20706-141-1.md)
+- [Article 706-141-2](Article%20706-141-2.md)

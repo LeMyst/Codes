@@ -2,7 +2,7 @@
 
 Le ministère public et les parties poursuivent l'exécution de la sentence chacun en ce qui le concerne.
 
-Néanmoins, les poursuites pour le recouvrement des amendes et l'exécution des confiscations en valeur sont faites au nom du procureur de la République par le comptable public compétent ou, dans les cas où la confiscation en valeur s'exécute sur des biens préalablement saisis, par l'Agence de gestion et de recouvrement des avoirs saisis et confisqués.
+Néanmoins, les poursuites pour le recouvrement des amendes sont faites au nom du procureur de la République par le comptable public compétent ou, dans les cas où la confiscation en valeur s'exécute sur des biens préalablement saisis, par l'Agence de gestion et de recouvrement des avoirs saisis et confisqués.
 
 L'exécution des autres confiscations est réalisée au nom du procureur de la République par l'Agence de gestion et de recouvrement des avoirs saisis et confisqués lorsqu'elles portent sur des biens meubles ou immeubles mentionnés aux 1° et 2° de l'article 706-160, même s'ils ne lui ont pas été préalablement confiés. L'agence est également compétente pour la gestion des biens non restitués en application du troisième alinéa de l'article 41-4 et pour la mise en œuvre du dernier alinéa du même article 41-4. Sauf cas d'affectation, l'Agence de gestion et de recouvrement des avoirs saisis et confisqués procède à la vente de ces biens, s'il y a lieu, aux formalités de publication et, dans tous les cas, jusqu'à leur vente, aux actes d'administration nécessaires à leur conservation et à leur valorisation.
 

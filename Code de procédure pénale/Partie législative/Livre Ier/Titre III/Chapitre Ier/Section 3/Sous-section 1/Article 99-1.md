@@ -6,7 +6,7 @@ Lorsque les conditions du placement sont susceptibles de rendre l'animal dangere
 
 Il en est de même lorsque les conditions du placement d'un animal entraînent des frais conservatoires supérieurs à sa valeur économique. Le juge d'instruction, lorsqu'il est saisi, le président du tribunal judiciaire ou un magistrat du siège délégué par lui peut, par ordonnance motivée prise sur les réquisitions du procureur de la République et après avis d'un expert agricole, ordonner qu'il sera cédé à titre onéreux ou confié à un tiers ou qu'il sera procédé à son euthanasie.
 
-Cette ordonnance est notifiée au propriétaire s'il est connu, qui peut la déférer au premier président de la cour d'appel ou au conseiller désigné par lui dans les conditions prévues aux cinquième et sixième alinéas de l'article 99.
+Cette ordonnance est notifiée au propriétaire s'il est connu, qui peut la déférer au premier président de la cour d'appel ou au magistrat du siège de la cour d'appel désigné par lui dans les conditions prévues aux cinquième et sixième alinéas de l'article 99.
 
 Le produit de la vente de l'animal est consigné pendant une durée de cinq ans. Lorsque l'instance judiciaire qui a motivé la saisie se conclut par un non-lieu ou par une décision de relaxe, le produit de la vente est restitué à la personne qui était propriétaire de l'animal au moment de la saisie si celle-ci en fait la demande. Dans le cas où l'animal a été confié à un tiers, son propriétaire peut saisir le magistrat désigné au deuxième alinéa d'une requête tendant à la restitution de l'animal.
 

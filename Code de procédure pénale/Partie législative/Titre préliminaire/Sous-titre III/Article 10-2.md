@@ -10,7 +10,7 @@ Les officiers et les agents de police judiciaire ou, sous leur contrôle, les as
 
 4° D'être aidées par un service relevant d'une ou de plusieurs collectivités publiques ou par une association d'aide aux victimes agréée dans des conditions définies par décret ;
 
-5° De saisir, le cas échéant, la commission d'indemnisation des victimes d'infraction, lorsqu'il s'agit d'une infraction mentionnée aux articles 706-3 ou 706-14 du présent code ;
+5° De saisir, le cas échéant, la commission d'indemnisation des victimes d'infraction, lorsqu'il s'agit d'une infraction mentionnée aux articles 706-3 ou 706-14 du présent code, ou l'Agence de gestion et de recouvrement des avoirs saisis et confisqués, dans les conditions définies à l'article 706-164 ;
 
 6° D'être informées sur les mesures de protection dont elles peuvent bénéficier, notamment les ordonnances de protection prévues au titre XIV du livre Ier du code civil. Les victimes sont également informées des peines encourues par les auteurs des violences et des conditions d'exécution des éventuelles condamnations qui pourraient être prononcées ;
 

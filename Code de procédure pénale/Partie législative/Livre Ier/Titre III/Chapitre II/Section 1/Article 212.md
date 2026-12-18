@@ -4,4 +4,4 @@ Si la chambre de l'instruction estime que les faits ne constituent ni crime, ni 
 
 Les personnes mises en examen qui sont provisoirement détenues sont remises en liberté. L'arrêt met fin au contrôle judiciaire ou à une assignation à résidence avec surveillance électronique.
 
-La chambre de l'instruction statue par le même arrêt sur la restitution des objets placés sous main de justice. Elle peut refuser la restitution lorsque celle-ci présente un danger pour les personnes ou les biens ou lorsque ces biens constituent l'instrument ou le produit direct ou indirect de l'infraction.
+La chambre de l'instruction statue par le même arrêt sur la restitution des objets placés sous main de justice. Elle peut refuser la restitution lorsque celle-ci présente un danger pour les personnes ou les biens ou lorsque ces biens constituent l'instrument ou le produit direct ou indirect de l'infraction, y compris en valeur.

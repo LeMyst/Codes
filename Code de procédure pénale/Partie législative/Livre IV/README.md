@@ -40,5 +40,6 @@
 - [Titre XXIX : Des saisies spéciales](Titre%20XXIX/README.md)
 - [Titre XXX : De l'agence de gestion et de recouvrement des avoirs saisis et confisqués.](Titre%20XXX/README.md)
 - [Titre XXXI : Des mesures conservatoires](Titre%20XXXI/README.md)
+- [Titre XXXI BIS : DE LA CONFISCATION DE BIENS APPARTENANT À UNE PERSONNE CONDAMNÉE S'ÉTANT DÉLIBÉRÉMENT RENDUE INTROUVABLE](Titre%20XXXI%20BIS/README.md)
 - [TITRE XXXII : DE LA PROCÉDURE APPLICABLE AUX INFRACTIONS RELATIVES À LA PROLIFÉRATION D'ARMES DE DESTRUCTION MASSIVE ET DE LEURS VECTEURS](TITRE%20XXXII/README.md)
 - [Titre XXXIII : De la procédure applicable en cas d'accident collectif](Titre%20XXXIII/README.md)

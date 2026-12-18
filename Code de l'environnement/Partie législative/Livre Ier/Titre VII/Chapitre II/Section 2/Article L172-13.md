@@ -1,8 +1,8 @@
 # Article L172-13
 
-I.- Lorsqu'ils les ont saisis, les fonctionnaires et agents mentionnés à l'article L. 172-4 peuvent procéder ou faire procéder à la destruction des végétaux et des animaux morts ou non viables.
+I. - Lorsqu'ils les ont saisis, les fonctionnaires et agents mentionnés à l'article L. 172-4 peuvent procéder ou faire procéder à la destruction des végétaux et des animaux morts ou non viables.
 
-II.-Sur autorisation du procureur de la République délivrée par tout moyen, les fonctionnaires et agents mentionnés à l'article L. 172-4 peuvent procéder ou faire procéder au placement des animaux et végétaux viables saisis dans un lieu de dépôt prévu à cet effet.
+II. - Sur autorisation du procureur de la République délivrée par tout moyen, les fonctionnaires et agents mentionnés à l'article L. 172-4 peuvent procéder ou faire procéder au placement des animaux et végétaux viables saisis dans un lieu de dépôt prévu à cet effet.
 
 Lorsque leur conservation n'est plus nécessaire à la manifestation de la vérité, les fonctionnaires et agents mentionnés au même article L. 172-4 peuvent procéder ou faire procéder :
 
@@ -12,6 +12,6 @@ Lorsque leur conservation n'est plus nécessaire à la manifestation de la véri
 
 3° Lorsque l'animal ne relève pas des 1° et 2° du présent II, à l'application des dispositions prévues à l'article 99-1 du code de procédure pénale ;
 
-4° Sur autorisation du procureur de la République, à la destruction des biens mentionnés au quatrième alinéa de l'article 41-5 du même code qui ne relèvent pas des 1°, 2° et 3° du présent II, dans les conditions prévues au cinquième alinéa de l'article 41-5 du code de procédure pénale.
+4° Sur autorisation du procureur de la République, à la destruction des biens mentionnés au quatrième alinéa de l'article 41-5 du même code qui ne relèvent pas des 1°, 2° et 3° du présent II, dans les conditions prévues au sixième alinéa de l'article 41-5 du code de procédure pénale.
 
-III.-Le placement, la remise dans le milieu naturel et la destruction sont constatés par procès-verbal.
+III. - Le placement, la remise dans le milieu naturel et la destruction sont constatés par procès-verbal.

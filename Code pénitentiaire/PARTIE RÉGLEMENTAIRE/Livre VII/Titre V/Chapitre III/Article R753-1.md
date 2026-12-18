@@ -14,6 +14,7 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 | R. 221-4 à R. 223-7 |  |
 | R. 223-12 à R. 223-19 | Décret n° 2026-622 du 10 juillet 2026 |
 | R. 223-20 à R. 223-27 | Décret n° 2026-1165 du 11 décembre 2026 |
+| R. 223-28 à R. 223-36 | Décret n° 2026-1188 du 2026-1188 |
 | R. 224 et R. 224 bis | Décret n° 2025-620 du 8 juillet 2025 |
 | R. 224-1 à R. 224-25 |  |
 | R. 224-26 à R. 224-46 | Décret n° 2025-620 du 8 juillet 2025 |

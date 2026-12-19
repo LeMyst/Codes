@@ -18,6 +18,8 @@ Les articles R. 121-23 et R. 125-1 dans leur rédaction résultant du décret n�
 
 Les articles R. 125-2 à R. 125-5 et R. 125-7 dans leur rédaction résultant du décret n° 2019-992 du 26 septembre 2019 ;
 
+Les articles R. 126-1 à R. 126-13 dans leur rédaction résultant du décret n° 2026-967 du 20 octobre 2026.
+
 L'article R. 131-2 dans sa rédaction résultant du décret n° 2017-891 du 6 mai 2017 ;
 
 L'article R. 151-2 dans sa rédaction résultant du décret n° 2019-1333 du 11 décembre 2019 ;
@@ -51,4 +53,6 @@ Le 2° de l'article R. 523-3 et l'article R. 523-4 dans leur rédaction résulta
 L'article R. 523-9 dans sa rédaction résultant du décret n° 2026-96 du 16 février 2026.
 
 NOTA:
-Conformément au I de l'article 9 du décret n° 2026-96 du 16 février 2026, ces dispositions dans leur rédaction issue dudit décret, entrent en vigueur le 1<sup>er</sup> avril 2026.
+Conformément à l'article 5 du décret n° 2026-967 du 20 octobre 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur à une date fixée par arrêté du ministre de la justice et au plus tard le 31 décembre 2026.
+
+Conformément à l'article 3 de l'arrêté du 20 octobre 2026 (NOR : ECOC2627938A), ces dispositions entrent en vigueur le lendemain de la publication dudit arrêté, à savoir le 19 décembre 2026.

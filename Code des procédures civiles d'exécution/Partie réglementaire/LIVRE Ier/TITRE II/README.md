@@ -5,3 +5,4 @@
 - [Chapitre III : Les tiers](Chapitre%20III/README.md)
 - [Chapitre IV : Les personnes chargées du recouvrement amiable des créances](Chapitre%20IV/README.md)
 - [Chapitre V : La procédure simplifiée de recouvrement des petites créances](Chapitre%20V/README.md)
+- [Chapitre VI : Procédure de recouvrement des créances commerciales incontestées](Chapitre%20VI/README.md)

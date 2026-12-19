@@ -6,15 +6,11 @@ Pour l'application en Guadeloupe, en Guyane, en Martinique, à La Réunion et à
 
 2° A l'article L. 201-3, avant les mots : “ de l'article L. 251-3 ”, sont insérés les mots : “ du I ” ;
 
-3° L'article L. 201-4 est ainsi modifié :
+3° Le II de l'article L. 201-4 est remplacé par les dispositions suivantes :
 
-a) Le premier alinéa est remplacé par les dispositions suivantes :
+“II. - L'autorité administrative prend toutes les mesures de prévention, de surveillance ou de lutte relatives aux dangers phytosanitaires mentionnés aux 1°, 2° et 5° du I de l'article L. 251-3. Elle peut prendre de telles mesures pour les dangers phytosanitaires mentionnés aux 3° et 6° du même I.
 
-“ I.-L'autorité administrative prend toutes mesures de prévention, de surveillance ou de lutte relatives aux dangers mentionnés au 3° du I et au 1° du II de l'article L. 201-1 et aux dangers phytosanitaires mentionnés aux 1°, 2° et 5° du I de l'article L. 251-3. Elle peut prendre de telles mesures pour les dangers phytosanitaires mentionnés aux 3° et 6° de l'article L. 251-3. ” ;
-
-b) Le II est remplacé par les dispositions suivantes :
-
-“ II.-Les conditions dans lesquelles sont mises en œuvre les mesures relatives aux dangers phytosanitaires sont précisées par décret en Conseil d'Etat. ” ;
+Les conditions dans lesquelles sont mises en œuvre les mesures relatives aux dangers phytosanitaires sont précisées par décret en Conseil d'Etat.” ;
 
 4° L'article L. 201-5 est ainsi modifié :
 

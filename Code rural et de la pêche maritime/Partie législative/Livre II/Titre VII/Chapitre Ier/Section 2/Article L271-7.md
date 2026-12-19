@@ -14,7 +14,7 @@ Pour l'application en Guadeloupe, en Guyane, en Martinique, à La Réunion et à
 
 “ 4° La définition des opérateurs professionnels applicable en métropole en vertu du point 9 du même article, sous réserve du remplacement de la référence au territoire de l'Union par une référence à l'espace phytosanitaire d'outre-mer. ” ;
 
-2° L'article L. 251-3 est ainsi modifié :
+2° L' article L. 251-3 est ainsi modifié :
 
 a) Au début du premier alinéa, il est inséré un “ I.-” ;
 
@@ -134,9 +134,15 @@ e) L'article est complété par les dispositions suivantes :
 
 “ Les opérateurs enregistrés sont tenus, dans des conditions fixées par voie réglementaire, d'assurer l'enregistrement de certaines opérations ou de garantir leur traçabilité. ” ;
 
-11° Le premier alinéa de l'article L. 251-14 est remplacé par les dispositions suivantes :
+11° L'article L. 251-14 est ainsi modifié :
+
+a) Le premier alinéa est remplacé par les dispositions suivantes :
 
 “ Dans le cadre des contrôles officiels sur les végétaux, produits végétaux et autres objets introduits ou mis en circulation dans un espace phytosanitaire d'outre-mer, lorsqu'est suspectée ou constatée la présence d'un organisme nuisible réglementé mentionné aux 1°, 2°, 3° ou 5° du I de l'article L. 251-3, ou lorsque les végétaux, produits végétaux ou autres objets ne respectent pas les exigences fixées en application du présent titre ou du titre préliminaire, les agents habilités peuvent ordonner la destruction, la consignation, le retrait ou le rappel de tout ou partie du lot ou toutes autres mesures qu'ils jugent appropriées pour s'assurer du respect de ces exigences dans un délai qu'ils déterminent. Le cas échéant, ils peuvent annuler et retirer le passeport phytosanitaire de l'unité commerciale concernée, ou le certificat phytosanitaire. ” ;
+
+b) Au deuxième alinéa, les mots : “mentionnés au paragraphe 1 de l'article 59 du règlement (UE) 2016/2031 du 26 octobre 2016” sont supprimés et les mots : “prévues par ce paragraphe” sont remplacés par les mots : “phytosanitaires fixées par voie réglementaire” ;
+
+11° bis A l'article L. 251-14-2, les mots : “l'Union” sont remplacés par les mots : “l'espace phytosanitaire d'outre-mer” ;
 
 12° Sont rétablis deux articles L. 251-15 et L. 251-16 ainsi rédigés :
 
@@ -156,10 +162,14 @@ e) L'article est complété par les dispositions suivantes :
 
 “ 1° Le fait de contrevenir à une interdiction édictée en application du dernier alinéa de l'article L. 251-4 lorsqu'elle concerne un organisme mentionné aux 1°, 2° ou 5° du I de l'article L. 251-3 ;
 
-“ 2° Le fait d'importer sur le territoire d'un espace phytosanitaire d'outre-mer des végétaux, produits végétaux ou autres objets faisant l'objet d'une mesure d'interdiction en application du I de l'article L. 251-12 ou n'ayant pas été présentés au contrôle officiel dans un poste de contrôle frontalier en méconnaissance des dispositions de l'article L. 251-12-2.
+“ 2° Le fait d'importer sur le territoire d'un espace phytosanitaire d'outre-mer des végétaux, produits végétaux ou autres objets faisant l'objet d'une mesure d'interdiction en application du I de l'article L. 251-12 ou n'ayant pas été présentés au contrôle officiel dans un poste de contrôle frontalier en méconnaissance des dispositions de l'article L. 251-12-2 ou de l'article L. 251-14-1 ;
+
+3° Le fait d'importer sur le territoire d'un espace phytosanitaire d'outre-mer des végétaux, produits végétaux ou autres objets en méconnaissance de l'interdiction d'entrée prévue au paragraphe 1 de l'article 66 du règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017.
 
 “ II.-Est puni de six mois d'emprisonnement et de 150 000 € d'amende :
 
-“ 1° Le fait de ne pas respecter les prescriptions édictées en application du II de l'article L. 201-4 ou des articles L. 250-7, L. 251-4 et L. 251-14 ;
+“ 1° Le fait de ne pas respecter les prescriptions édictées en application des articles L. 251-14 ou L. 251-14-2 ;
 
-“ 2° Le fait de ne pas respecter les obligations d'enregistrement et de traçabilité imposées en application de l'article L. 251-13-1. ”
+“ 2° (Abrogé) ;”
+
+3° Le fait de ne pas déférer dans le délai imparti à une injonction adressée en application de l'article L. 250-10.

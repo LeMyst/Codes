@@ -1,0 +1,3 @@
+# Article L250-5-1
+
+Les agents habilités à procéder à l'inspection et au contrôle en vue d'assurer le respect des mesures édictées en application du présent titre, du II de l'article L. 201-4, des dispositions réglementaires prises pour leur application et des dispositions du droit de l'Union européenne ayant le même objet, et les agents de l'administration fiscale peuvent se communiquer, spontanément ou sur demande, les informations et documents détenus ou recueillis dans le cadre de l'exercice de leurs missions respectives et nécessaires à l'exercice de ces missions, sans que puissent y faire obstacle les dispositions relatives au secret professionnel.

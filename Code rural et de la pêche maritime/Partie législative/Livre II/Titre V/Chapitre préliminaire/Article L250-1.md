@@ -1,6 +1,6 @@
 # Article L250-1
 
-I.-Les dispositions du présent chapitre s'appliquent, sans préjudice des dispositions spécifiques prévues par les chapitres Ier à VIII du présent titre, à la recherche et à la constatation des manquements aux dispositions prévues par le droit de l'Union européenne, le présent titre, le titre III du livre V du code de l'environnement et les textes réglementaires pris pour leur application, dans les domaines :
+I. - Les dispositions du présent chapitre s'appliquent, sans préjudice des dispositions spécifiques prévues par les chapitres Ier à VIII du présent titre, à la recherche et à la constatation des manquements aux dispositions prévues par le droit de l'Union européenne, le II de l'article L. 201-4 du présent code, le présent titre, le titre III du livre V du code de l'environnement et les textes réglementaires pris pour leur application, dans les domaines :
 
 1° De la dissémination dans l'environnement d'organismes végétaux génétiquement modifiés ;
 
@@ -16,4 +16,4 @@ I.-Les dispositions du présent chapitre s'appliquent, sans préjudice des dispo
 
 7° De la culture des variétés rendues tolérantes aux herbicides.
 
-II.-Les dispositions du présent chapitre s'appliquent également aux autres activités officielles au sens du règlement (UE) 2017/625 du 15 décembre 2017, notamment celles réalisées dans le cadre de la surveillance biologique du territoire définie à l'article L. 251-1.
+II. - Les dispositions du présent chapitre s'appliquent également aux autres activités officielles au sens du règlement (UE) 2017/625 du 15 mars 2017, notamment celles réalisées dans le cadre de la surveillance biologique du territoire définie à l'article L. 251-1.

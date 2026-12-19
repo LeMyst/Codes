@@ -14,7 +14,7 @@ Sont déterminés, en tant que de besoin, par décret en Conseil d'Etat pris apr
 
 6° La durée et le contenu de la formation et de l'expérience pratique dont doivent justifier les personnes qualifiées mentionnées aux articles L. 5142-1-1 et L. 5142-1-2 ;
 
-7° Les modalités de présentation et le contenu des déclarations prévues aux articles L. 5142-1-3 à L. 5142-1-5 ;
+7° (Abrogé) ;
 
 8° Les modalités de présentation des demandes tendant à obtenir les autorisations de préparer les autovaccins prévues à l'article L. 5142-1-1 et celles prévues à l'article L. 5142-1-2, le contenu du dossier présenté à l'appui de ces demandes, ainsi que les conditions dans lesquelles interviennent les décisions accordant, modifiant, renouvelant, suspendant ou supprimant ces autorisations ;
 

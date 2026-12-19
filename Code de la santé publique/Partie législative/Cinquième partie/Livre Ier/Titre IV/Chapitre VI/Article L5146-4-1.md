@@ -1,6 +1,6 @@
 # Article L5146-4-1
 
-Les agents mentionnés aux 2°, 3° et au 4° du I de l'article L. 5146-1 peuvent ordonner la dénaturation immédiate ou la destruction, par toute filière agréée d'élimination, des produits suivants :
+Les agents mentionnés aux 1° à 4° du I de l'article L. 5146-1 peuvent ordonner la dénaturation immédiate ou la destruction, par toute filière agréée d'élimination, des produits suivants :
 
 1° Les médicaments vétérinaires périmés ou dépourvus de date de péremption placés dans le stock utilisable ;
 

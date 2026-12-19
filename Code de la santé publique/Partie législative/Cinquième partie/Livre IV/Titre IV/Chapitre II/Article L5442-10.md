@@ -1,6 +1,6 @@
 # Article L5442-10
 
-I.-Est puni de deux ans d'emprisonnement et de 150 000 euros d'amende :
+I. - Est puni de deux ans d'emprisonnement et de 150 000 euros d'amende :
 
 1° Le fait, pour toute personne, de prescrire des médicaments vétérinaires ou des aliments médicamenteux à des animaux auxquels elle ne donne pas personnellement des soins ou dont la surveillance sanitaire et le suivi régulier ne lui sont pas confiés, ou sans rédiger une ordonnance dans les cas et selon les modalités prévus aux articles L. 5143-5 et L. 5143-6, ou sans respecter les restrictions de prescription édictées en application du 18° de l'article L. 5141-16 ;
 
@@ -24,15 +24,17 @@ I.-Est puni de deux ans d'emprisonnement et de 150 000 euros d'amende :
 
 a) Dont les substances pharmacologiquement actives :
 
--ne sont pas autorisées à leur être administrées, en vertu du paragraphe 4 de l'article 113 ou du paragraphe 6 de l'article 114 du règlement (UE) 2019/6 du 11 décembre 2018 ;
+- ne sont pas autorisées à leur être administrées, en vertu du paragraphe 4 de l'article 113 ou du paragraphe 6 de l'article 114 du règlement (UE) 2019/6 du 11 décembre 2018 ;
 
--et, s'agissant des équidés non exclus de la consommation humaine, ne figurent pas sur la liste des substances qui sont essentielles pour le traitement des équidés, prévue au paragraphe 5 de l'article 115 du règlement (UE) 2019/6 du 11 décembre 2018 ;
+- et, s'agissant des équidés non exclus de la consommation humaine, ne figurent pas sur la liste des substances qui sont essentielles pour le traitement des équidés, prévue au paragraphe 5 de l'article 115 du règlement (UE) 2019/6 du 11 décembre 2018 ;
 
 b) Sans respect des temps d'attente :
 
--fixés par l'autorisation de mise sur le marché du médicament ;
+- fixés par l'autorisation de mise sur le marché du médicament ;
 
--ou prévus par l'article 115 du règlement (UE) 2019/6 du 11 décembre 2018, en cas d'usage en dehors des termes de cette autorisation.
+- ou prévus par l'article 115 du règlement (UE) 2019/6 du 11 décembre 2018, en cas d'usage en dehors des termes de cette autorisation.
+
+11° Le fait d'utiliser des médicaments contenant des antimicrobiens en méconnaissance des paragraphes 3 à 7 de l'article 107 du règlement (UE) 2019/6 du 11 décembre 2018.
 
 Les peines sont portées à cinq ans d'emprisonnement et à 750 000 euros d'amende lorsque les délits prévus au présent I :
 
@@ -42,7 +44,7 @@ Les peines sont portées à cinq ans d'emprisonnement et à 750 000 euros d'amen
 
 3° Concernent des médicaments vétérinaires contenant des substances classées psychotropes.
 
-II.-Est puni de cinq ans d'emprisonnement et de 375 000 € d'amende le fait pour toute personne de ne pas respecter les conditions d'importation, de fabrication, d'acquisition, de détention, de délivrance, de vente ou de cession à titre gratuit des substances mentionnées à l'article L. 5144-1, prévues par les articles 94 et 95 du règlement (UE) 2019/6 du 11 décembre 2018 ou fixées en application des articles L. 5144-1 à L. 5144-3.
+II. - Est puni de cinq ans d'emprisonnement et de 375 000 € d'amende le fait pour toute personne de ne pas respecter les conditions d'importation, de fabrication, d'acquisition, de détention, de délivrance, de vente ou de cession à titre gratuit des substances mentionnées à l'article L. 5144-1, prévues par les articles 94 et 95 du règlement (UE) 2019/6 du 11 décembre 2018 ou fixées en application des articles L. 5144-1 à L. 5144-3.
 
 Les peines sont portées à sept ans d'emprisonnement et à 750 000 € d'amende lorsque :
 
@@ -52,9 +54,9 @@ Les peines sont portées à sept ans d'emprisonnement et à 750 000 € d'amende
 
 3° Les délits de vente ou de cession à titre gratuit prévus au premier alinéa du présent II ont été commis sur un réseau de télécommunication à destination d'un public non déterminé.
 
-III.-La tentative des délits prévus aux I et II du présent article est punie des mêmes peines.
+III. - La tentative des délits prévus aux I et II du présent article est punie des mêmes peines.
 
-IV.-Pour les infractions pénales mentionnées au présent article, les personnes physiques encourent également les peines complémentaires suivantes :
+IV. - Pour les infractions pénales mentionnées au présent article, les personnes physiques encourent également les peines complémentaires suivantes :
 
 1° L'affichage ou la diffusion de la décision prononcée, dans les conditions prévues à l'article 131-35 du code pénal ;
 
@@ -62,4 +64,4 @@ IV.-Pour les infractions pénales mentionnées au présent article, les personne
 
 3° La confiscation de la chose qui a servi ou était destinée à commettre l'infraction ou de la chose qui en est l'objet ou le produit, en application de l'article 131-21 du même code.
 
-V.-Les personnes morales déclarées responsables pénalement, dans les conditions prévues par l'article 121-2 du code pénal, des infractions définies au présent chapitre encourent, outre l'amende suivant les modalités prévues par l'article 131-38 du code pénal, les peines prévues aux 2° à 9° de l'article 131-39 du même code.
+V. - Les personnes morales déclarées responsables pénalement, dans les conditions prévues par l'article 121-2 du code pénal, des infractions définies au présent chapitre encourent, outre l'amende suivant les modalités prévues par l'article 131-38 du code pénal, les peines prévues aux 2° à 9° de l'article 131-39 du même code.

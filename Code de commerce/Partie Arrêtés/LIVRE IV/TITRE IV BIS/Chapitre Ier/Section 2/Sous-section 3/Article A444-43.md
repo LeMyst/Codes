@@ -1,6 +1,6 @@
 # Article A444-43
 
-Les prestations figurant aux numéros 151 à 203 du tableau 3-3 donnent lieu à la perception par l'huissier de justice des émoluments suivants :
+Les prestations figurant aux numéros 151 à 203 et 208 à 239 du tableau 3-3 donnent lieu à la perception par l'huissier de justice des émoluments suivants :
 
 | Numéro de<br>la prestation (tableau 3-3 de l'article annexe 4-7) | Désignation de la prestation | Emolument |
 | -- | -- | -- |
@@ -57,3 +57,4 @@ Les prestations figurant aux numéros 151 à 203 du tableau 3-3 donnent lieu à 
 | 201 | Notification de la modification ou de la mainlevée de la demande | 15,05 € |
 | 202 | Inventaire en cas de succession vacante | 53,74 € |
 | 203 | Délivrance d'une copie de l'inventaire dressé en cas de succession vacante | 21,50 € |
+| 239 | Requête en apposition de la formule exécutoire prévue aux articles L. 126-4 et R. 126-4 du code des procédures civiles d'exécution | 13,66 € |

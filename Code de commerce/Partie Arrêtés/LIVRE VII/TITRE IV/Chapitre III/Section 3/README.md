@@ -9,5 +9,6 @@
 - [Sous-section 7 : Procédures de liquidation hors sauvegarde et redressement judiciaires](Sous-section%207/README.md)
 - [Sous-section 8 : Procédure de redressement professionnel](Sous-section%208/README.md)
 - [Sous-section 9 : Transmissions](Sous-section%209/README.md)
+- [Sous-section 9 : Procédure de recouvrement des créances commerciales incontestées](Sous-section%209%20%282%29/README.md)
 - [Sous-section 10 : Remboursement des frais et débours](Sous-section%2010/README.md)
 - [Article A743-8](Article%20A743-8.md)

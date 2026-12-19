@@ -6,7 +6,7 @@ I. – Relèvent du régime forestier, constitué des dispositions du présent l
 
 2° Les bois et forêts susceptibles d'aménagement, d'exploitation régulière ou de reconstitution qui appartiennent aux collectivités et personnes morales suivantes, ou sur lesquels elles ont des droits de propriété indivis, et auxquels ce régime a été rendu applicable dans les conditions prévues à l'article L. 214-3 :
 
-a) Les régions, la collectivité territoriale de Corse, les départements, les communes ou leurs groupements, les sections de communes ;
+a) Les collectivités territoriales, leurs groupements et les sections de communes ;
 
 b) Les établissements publics ;
 

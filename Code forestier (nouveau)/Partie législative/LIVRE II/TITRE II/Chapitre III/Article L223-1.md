@@ -4,7 +4,7 @@ Les ressources de l'Office national des forêts doivent permettre de faire face 
 
 1° Les produits des bois et forêts de l'Etat mentionnés au 1° du I de l'article L. 211-1 ainsi que le produit des réparations, restitutions, dommages-intérêts, recettes d'ordre et produits divers afférents à ces bois et forêts ;
 
-2° Les frais de garderie et d'administration fixés dans les conditions prévues par l'article L. 224-1 et versés par les collectivités et autres personnes morales mentionnées au 2° du I de l'article L. 211-1 ;
+2° Les contributions obligatoires prévues par l'article L. 224-1 et versées par les collectivités et autres personnes morales mentionnées au 2° du I de l'article L. 211-1 ;
 
 3° Une subvention du budget général dans le cas où le montant des ressources prévues à l'article L. 224-1 n'atteindrait pas la valeur réelle des dépenses de l'office résultant de ses interventions de conservation et de régie dans les bois et forêts de ces collectivités et autres personnes morales ;
 

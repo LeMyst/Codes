@@ -13,7 +13,7 @@ Sous la seule réserve des adaptations prévues par le présent livre et sauf me
 | Dans la deuxième partie : |  |
 | L. 2211-1, L. 2221-1, L. 2222-6, L. 2222-7 |  |
 | L. 2222-8 | Résultant de la loi n° 2023-703 du 1er août 2023 relative à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense |
-| L. 2222-9 | Résultant de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic |
+| L. 2222-9 | Résultant de la loi n° 2026-1185 du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire |
 | L. 2222-10 | Résultant de la loi n° 2016-1087 du 8 août 2016 |
 | L. 2222-12 à L. 2222-15, L. 2222-17 et L. 2222-18 |  |
 | L. 2222-21 et L. 2222-22 | Résultant de la loi n° 2006-1640 du 21 décembre 2006 |

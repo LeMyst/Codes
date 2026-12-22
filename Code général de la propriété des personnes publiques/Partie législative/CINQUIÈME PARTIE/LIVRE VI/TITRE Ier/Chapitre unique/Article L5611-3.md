@@ -16,7 +16,7 @@ Sous la seule réserve des adaptations prévues par le présent livre et sauf me
 | L. 2132-26 à L. 2132-29 et L. 2141-1 |  |
 | L. 2141-2 | Résultant de l'ordonnance n° 2017-562 du 19 avril 2017 |
 | L. 2141-3, |  |
-| L. 2222-9 | Résultant de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic |
+| L. 2222-9 | Résultant de la loi n° 2026-1185 du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire |
 | L. 2311-1, L. 2312-1 et L. 2321-3 |  |
 | L. 2321-4 | Résultant de la loi n° 2008-561 du 17 juin 2008 |
 | L. 2321-5 et L. 2322-4 |  |

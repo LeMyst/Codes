@@ -12,7 +12,7 @@ Sous la seule réserve des adaptations prévues par le présent livre et sauf me
 | L. 1127-1, L. 1212-1, L. 1212-2, L. 1212-4 à L. 1212-6, L. 1212-8 et L. 1221-1 |  |
 | Dans la deuxième partie |  |
 | L. 2211-1, L. 2212-1, L. 2221-1, L. 2222-1 à L. 2222-3, L. 2222-6 et L. 2222-7 |  |
-| L. 2222-9 | Résultant de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic |
+| L. 2222-9 | Résultant de la loi n° 2026-1185 du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire |
 | L. 2222-10 | Résultant de la loi n° 2016-1087 du 8 août 2016 |
 | L. 2222-12 à L. 2222-14, L. 2222-17, L. 2222-18, L. 2311-1, L. 2312-1 et L. 2321-3 |  |
 | L. 2321-4 | Résultant de la loi n° 2008-561 du 17 juin 2008 |

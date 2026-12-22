@@ -5,7 +5,7 @@
 - [Article L232-22-1](Article%20L232-22-1.md)
 - [Article L232-23](Article%20L232-23.md)
 - [Article L232-23-1](Article%20L232-23-1.md)
-- [Article L232-23-2](Article%20L232-23-2.md)
+- [Article L232-23-3-2](Article%20L232-23-3-2.md)
 - [Article L232-23-3-3](Article%20L232-23-3-3.md)
 - [Article L232-23-3-4](Article%20L232-23-3-4.md)
 - [Article L232-23-3-5](Article%20L232-23-3-5.md)

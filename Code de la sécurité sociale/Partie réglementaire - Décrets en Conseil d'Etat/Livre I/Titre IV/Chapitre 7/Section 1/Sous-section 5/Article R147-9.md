@@ -14,11 +14,8 @@ a) De manquement aux règles de facturation et de cotation des actes et prestati
 
 b) D'inobservation des règles de prise en charge mentionnées à l'article L. 162-1-7, à l'exception des actes, produits ou prestations déjà pris en charge par une des dotations mentionnées aux articles L. 162-22-4 et L. 162-22-5 ;
 
-3° Ayant empêché ou tenté d'empêcher l'exercice des activités de contrôle d'un organisme d'assurance maladie par le refus d'accès à une information, l'absence de réponse ou la réponse fausse, incomplète ou abusivement tardive à toute demande de pièce justificative, d'information, d'accès à une information, ou à une convocation, émanant d'un organisme local d'assurance maladie ou du service du contrôle médical, dès lors que la demande est nécessaire à l'exercice du contrôle, de l'enquête ou de la mise sous accord préalable prévus aux articles L. 315-1, L. 114-9 à L. 114-21 et L. 162-1-17 ;
+3° Ayant empêché ou tenté d'empêcher l'exercice des activités de contrôle d'un organisme d'assurance maladie par le refus d'accès à une information, l'absence de réponse ou la réponse fausse, incomplète ou abusivement tardive à toute demande de pièce justificative, d'information, d'accès à une information, ou à une convocation, émanant d'un organisme local d'assurance maladie ou du service du contrôle médical, dès lors que la demande est nécessaire à l'exercice du contrôle, de l'enquête ou de la mise sous accord préalable prévus aux articles L. 315-1 et L. 114-9 à L. 114-21 ;
 
 4° N'ayant pas respecté les formalités administratives de facturation, notamment les formalités prévues à la section 4 du chapitre Ier du titre VI du livre Ier relatives aux modalités de présentation des documents auxquels sont subordonnées la constatation des soins et l'ouverture du droit aux prestations de l'assurance maladie ou n'ayant pas respecté, de manière répétée, l'obligation faite à tout établissement de santé délivrant des médicaments relevant des listes I et II et des médicaments stupéfiants d'apposer sur l'ordonnance les mentions relatives aux délivrances telles que prévues à l'article R. 5132-13 du code de la santé publique. ;
 
 5° Pour les faits mentionnés à l'article R. 147-8 du fait de leurs salariés.
-
-NOTA:
-Conformément à l'article 3 du décret n° 2024-1267 du 31 décembre 2024, ces dispositions entrent en vigueur immédiatement, soit le 1er janvier 2025.

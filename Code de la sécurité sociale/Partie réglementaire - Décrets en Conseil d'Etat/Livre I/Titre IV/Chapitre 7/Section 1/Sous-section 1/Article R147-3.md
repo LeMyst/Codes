@@ -16,7 +16,7 @@ Ne peuvent être membres d'une commission, pour une durée de cinq ans, ni le de
 
 Le président de la commission est élu par ses membres. Les représentants des professionnels de santé, des établissements de santé, des centres de santé, des établissements d'hébergement pour personnes âgées dépendantes, des laboratoires de biologie médicale, des fournisseurs et des autres prestataires de services prennent part à l'élection du président de la formation de la commission à laquelle ils participent.
 
-Les membres de la commission ne peuvent siéger lorsqu'ils ont un intérêt personnel ou direct à l'affaire qui est examinée ou lorsqu'ils font l'objet d'une plainte déposée par un organisme d'assurance maladie, d'une action devant une juridiction ordinale à l'initiative d'un organisme d'assurance maladie, d'une procédure conventionnelle, d'une pénalité ou d'une mise sous accord préalable prévue aux articles L. 162-1-15 et L. 162-1-17.
+Les membres de la commission ne peuvent siéger lorsqu'ils ont un intérêt personnel ou direct à l'affaire qui est examinée ou lorsqu'ils font l'objet d'une plainte déposée par un organisme d'assurance maladie, d'une action devant une juridiction ordinale à l'initiative d'un organisme d'assurance maladie, d'une procédure conventionnelle, d'une pénalité ou d'une mise sous accord préalable en application de l'article L. 162-1-15.
 
 Des suppléants en nombre égal au nombre de titulaires sont désignés dans les mêmes conditions que ceux-ci. Ils siègent lorsque les membres titulaires dont ils sont les suppléants sont empêchés ou intéressés par une affaire.
 
@@ -33,6 +33,3 @@ Les membres de la commission sont soumis au secret des délibérations.
 II.-La commission mentionnée à l'article L. 114-17-2 constituée au sein de la caisse chargée de la prévention et de la tarification des accidents du travail et des maladies professionnelles compétente pour prononcer la pénalité est composée de deux représentants des assurés sociaux et de deux représentants des employeurs issus du conseil de cette caisse et désignés par les membres mentionnés aux deuxième et troisième alinéas de l'article L. 215-2 du présent code ou aux 2° et 3° de l'article L. 723-15 du code rural et de la pêche maritime.
 
 Les dispositions de l'article R. 114-12, à l'exception de son premier alinéa, sont applicables à cette commission.
-
-NOTA:
-Conformément à l'article 3 du décret n° 2024-1267 du 31 décembre 2024, ces dispositions entrent en vigueur immédiatement, soit le 1er janvier 2025.

@@ -1,0 +1,3 @@
+# Article R174-2-1-1
+
+En vue du remboursement des prestations d'hospitalisation, des médicaments et des produits et prestations fondé sur la valorisation des données d'activité, prévu au deuxième alinéa de l'article L. 162-27, les établissements mentionnés aux a à c de l'article L. 162-22 transmettent à l'agence régionale de santé, dans les conditions définies à l'article L. 6113-8 du code de la santé publique et dans les délais fixés par l'arrêté mentionné au deuxième alinéa de l'article L. 162-27, les données relatives aux prestations d'hospitalisation réalisées, y compris celles relatives à la consommation des spécialités pharmaceutiques et des produits et prestations, selon les modalités de financement applicables à l'activité concernée.

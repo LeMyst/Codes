@@ -28,13 +28,13 @@ Lorsqu'il est envisagé d'appliquer la pénalité prévue au deuxième alinéa d
 
 Lorsqu'une infraction mentionnée à l'article L. 8221-1 du code du travail a été constatée, la lettre d'observations mentionne en outre, le cas échéant :
 
-1° La référence au document prévu à l'article R. 133-1 ou les différents éléments listés au premier alinéa de cet article lorsque l'infraction a été constatée à l'occasion du contrôle réalisé par eux ;
+1° La référence au procès-verbal prévu à l'article R. 133-1 lorsque l'infraction a été constatée à l'occasion du contrôle réalisé par eux ;
 
-2° La référence au document mentionné à l'article R. 133-1 ainsi que les faits constatés par les agents de contrôle mentionnés à l'article L. 8271-1-2 du code du travail lorsque le constat d'infraction de travail dissimulé a été transmis en application des dispositions de l'article L. 8271-6-4 du code du travail.
+2° La référence au procès-verbal mentionné à l'article R. 133-1 ainsi que les faits constatés par les agents de contrôle mentionnés à l'article L. 8271-1-2 du code du travail lorsque le constat d'infraction de travail dissimulé a été transmis en application des dispositions de l'article L. 8271-6-4 du code du travail.
 
 Les observations sont motivées par chef de redressement. A ce titre, elles comprennent les considérations de droit et de fait qui constituent leur fondement et, le cas échéant, l'indication du montant des assiettes correspondant, ainsi que pour les cotisations et contributions sociales l'indication du mode de calcul et du montant des redressements et des éventuelles majorations et pénalités définies aux articles L. 243-7-2, L. 243-7-6 et L. 243-7-7 qui sont envisagés. Les observations sont faites au regard des éléments déclarés à la date d'envoi de l'avis de contrôle.
 
-Le montant des redressements indiqué dans la lettre d'observations peut être différent du montant évalué le cas échéant dans le document mentionné à l'article R. 133-1. S'il est inférieur, il est procédé sans délai à la mainlevée des éventuelles mesures conservatoires prises en application de l'article R. 133-1-1 à hauteur de la différence entre ces deux montants. S'il est supérieur, l'organisme peut engager des mesures conservatoires complémentaires dans les conditions prévues au même article à hauteur de la différence entre ces deux montants.
+Le montant des redressements indiqué dans la lettre d'observations peut être différent du montant évalué le cas échéant dans le procès-verbal mentionné à l'article R. 133-1. S'il est inférieur, il est procédé sans délai à la mainlevée des éventuelles mesures conservatoires prises en application de l'article R. 133-1-1 à hauteur de la différence entre ces deux montants. S'il est supérieur, l'organisme peut engager des mesures conservatoires complémentaires dans les conditions prévues au même article à hauteur de la différence entre ces deux montants.
 
 En cas de réitération, postérieure soit à la mise en demeure mentionnée au premier alinéa de l'article L. 244-2 soit à la réception des observations mentionnées au deuxième alinéa du présent IV, d'une pratique ayant déjà fait l'objet d'une observation ou d'un redressement lors d'un précédent contrôle, la lettre d'observations précise les éléments caractérisant le constat d'absence de mise en conformité défini à l'article L. 243-7-6.
 
@@ -44,7 +44,7 @@ Dans sa réponse, la personne contrôlée peut indiquer toute précision ou tout
 
 Lorsque la personne contrôlée répond avant la fin du délai imparti, l'agent chargé du contrôle est tenu de répondre. Chaque observation exprimée de manière circonstanciée par la personne contrôlée fait l'objet d'une réponse motivée. Cette réponse détaille, par motif de redressement, les montants qui, le cas échéant, ne sont pas retenus et les redressements qui demeurent envisagés.
 
-La période contradictoire prend fin, en l'absence de réponse de la personne contrôlée, au terme des délais prévus au huitième alinéa du présent III ou à la date d'envoi de la réponse de l'agent chargé du contrôle mentionnée au dixième alinéa du même III.
+La période contradictoire prend fin, en l'absence de réponse de la personne contrôlée, au terme des délais prévus au neuvième alinéa du présent III ou à la date d'envoi de la réponse de l'agent chargé du contrôle mentionnée au onzième alinéa du même III.
 
 IV.-A l'issue de la période contradictoire, afin d'engager la mise en recouvrement des cotisations, des majorations et pénalités faisant l'objet du redressement, l'agent chargé du contrôle transmet à l'organisme effectuant le recouvrement le rapport de contrôle faisant état des échanges prévus au III.
 
@@ -57,4 +57,4 @@ Les dispositions du chapitre II du titre IV du livre Ier sont applicables aux ob
 V.-Les documents mentionnés au présent article sont adressés à la personne contrôlée selon les modalités définies au troisième alinéa du I.
 
 NOTA:
-Conformément à l'article 4 du décret n° 2025-1338 du 26 décembre 2025, ces dispositions, dans leur rédaction résultant du a du 4° de l'article 1er du décret précité, entrent en vigueur au 1<sup>er</sup> janvier 2026 et s'appliquent aux procédures engagées à compter de cette date.
+Conformément au 2° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du 2° de l'article 2 du décret précité, s'appliquent aux contrôles engagés à compter du 1<sup>er</sup> janvier 2027.

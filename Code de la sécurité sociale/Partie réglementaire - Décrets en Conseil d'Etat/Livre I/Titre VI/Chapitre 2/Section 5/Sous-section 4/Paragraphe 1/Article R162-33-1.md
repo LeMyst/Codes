@@ -34,11 +34,8 @@ c) De la mise à disposition de l'ensemble des moyens nécessaires à l'accueil 
 
 La prise en charge des frais occasionnés par ces prestations est assurée par des forfaits ;
 
-6° Les soins non suivis d'une hospitalisation dispensés dans les établissements de santé, représentatifs de la mise à disposition des moyens nécessaires à l'utilisation d'un secteur opératoire ou l'observation du patient dans un environnement hospitalier. La prise en charge des frais résultant de l'utilisation de ces moyens est assurée par des forfaits facturés pour chaque passage à l'exception des cas où le passage est réalisé dans les conditions du 2° ou du 4° du présent article ;
+6° Les soins non suivis d'une hospitalisation dispensés dans les établissements de santé, représentatifs de la mise à disposition des moyens nécessaires à l'utilisation d'un secteur opératoire ou l'observation du patient dans un environnement hospitalier. La prise en charge des frais résultant de l'utilisation de ces moyens est assurée par des forfaits facturés pour chaque passage à l'exception des cas où le passage est réalisé dans les conditions du 3° ou du 5° du présent article ;
 
 7° Les soins non suivis d'une hospitalisation dispensés dans les établissements de santé, représentatifs de la mise à disposition de l'ensemble des moyens nécessaires à l'administration, en environnement hospitalier, des spécialités pharmaceutiques inscrites sur la liste mentionnée à l'article L. 162-22-7 ou de produits et prestations mentionnés à l'article L. 165-1, à l'exception des moyens faisant l'objet d'une prise en charge distincte en application des dispositions de l'article R. 162-33-2.
 
 La prise en charge des frais occasionnés par ces prestations est assurée par des forfaits facturés pour chaque administration d'un ou plusieurs produits, prestations ou spécialités pharmaceutiques mentionnées au précédent alinéa.
-
-NOTA:
-Conformément à l'article 5 du décret n° 2025-1390 du 28 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2026.

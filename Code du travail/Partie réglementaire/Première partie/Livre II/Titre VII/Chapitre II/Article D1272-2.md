@@ -4,7 +4,7 @@ Le recours à un dispositif simplifié par les employeurs mentionnés au 1° et 
 
 1° Formalités prévues par les articles D. 4622-1 à D. 4622-4, relatifs aux services de santé au travail, et R. 4624-10 à R. 4624-14, relatifs à l'examen d'embauche ;
 
-2° Déclarations auprès de l'ensemble des administrations ou organismes intéressés au titre des articles R. 1234-9 à R. 1234-12, relatifs à l'attestation d'emploi, et R. 5422-5 à R. 5422-8, relatifs aux obligations d'assurance contre le risque de privation d'emploi et de déclaration des rémunérations ;
+2° Déclarations auprès de l'ensemble des administrations ou organismes intéressés au titre des articles R. 1234-9 à R. 1234-12, relatifs au document d'assurance chômage, et R. 5422-5 à R. 5422-8, relatifs aux obligations d'assurance contre le risque de privation d'emploi et de déclaration des rémunérations ;
 
 3° Déclaration auprès des administrations ou organismes intéressés au titre de l'article L. 3141-32, relatif aux caisses de congés payés ;
 

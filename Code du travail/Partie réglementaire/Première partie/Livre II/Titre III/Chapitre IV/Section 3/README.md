@@ -1,4 +1,4 @@
-# Sous-section 3 : Attestation d'assurance chômage
+# Section 3 : Document d'assurance chômage
 
 - [Article R1234-9](Article%20R1234-9.md)
 - [Article R1234-10](Article%20R1234-10.md)

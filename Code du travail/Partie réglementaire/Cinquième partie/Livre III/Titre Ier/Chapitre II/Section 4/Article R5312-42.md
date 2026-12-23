@@ -8,7 +8,7 @@ a) Les données d'identification et de contacts ;
 
 b) Les données relatives aux refus de contrats à durée indéterminée en application des articles L. 1243-11-1 et L. 1251-33-1 ;
 
-c) Les données de la déclaration sociale nominative nécessaires à l'édition de l'attestation d'employeur mentionnée à l'article R. 1234-9, au relevé de mission de travail temporaire mentionné à l'article L. 1251-46, au recouvrement des contributions des employeurs, à la proposition du contrat de sécurisation professionnelle, au développement d'une expertise sur l'évolution des emplois, des parcours professionnels et des compétences et à l'évaluation des résultats des actions d'accompagnement ;
+c) Les données de la déclaration sociale nominative nécessaires à la réalisation des formalités prévues à l'article R. 1234-9, au relevé de mission de travail temporaire mentionné à l'article L. 1251-46, au recouvrement des contributions des employeurs, à la proposition du contrat de sécurisation professionnelle, au développement d'une expertise sur l'évolution des emplois, des parcours professionnels et des compétences et à l'évaluation des résultats des actions d'accompagnement ;
 
 d) Les données relatives au compte personnel de formation ;
 
@@ -115,6 +115,3 @@ b) Les données relatives à la composition du foyer ainsi qu'à la perception d
 12° Les données de connexion et de traçabilité.
 
 Les données relatives aux membres du foyer des bénéficiaires du revenu de solidarité active, à l'exclusion de celles relatives aux conjoint, concubin ou partenaire auquel ils sont liés par un pacte civil de solidarité, ne peuvent être traitées pour cibler des opérations de contrôle des engagements des demandeurs d'emploi et de lutte contre la fraude.
-
-NOTA:
-Conformément à l'article 19 du décret n° 2024-1268 du 31 décembre 2024, ces dispositions entrent en vigueur immédiatement, soit le 1er janvier 2025.

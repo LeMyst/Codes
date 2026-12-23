@@ -9,4 +9,4 @@ Sous réserve des dispositions particulières du présent article, les demandes 
 L'ordonnance rendue est insusceptible d'appel et de pourvoi. Elle peut être modifiée ou rapportée en référé en cas de circonstances nouvelles.
 
 NOTA:
-Conformément au 4° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du c du 1° de l'article 2 du décret précité, s'appliquent aux contraintes notifiées à compter du 1<sup>er</sup> janvier 2027
+Conformément au 4° de l'article 5 du décret n° 2026-1213 du 18 décembre 2026, ces dispositions, dans leur rédaction issue du c du 1° de l'article 2 du décret précité, s'appliquent aux contraintes notifiées à compter du 1<sup>er</sup> janvier 2027.

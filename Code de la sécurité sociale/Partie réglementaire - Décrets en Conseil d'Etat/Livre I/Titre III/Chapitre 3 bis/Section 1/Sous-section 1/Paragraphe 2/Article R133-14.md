@@ -26,7 +26,7 @@ IV. – La transmission de la déclaration sociale nominative permet aux employe
 
 1° L'attestation mentionnée aux articles R. 323-10 et R. 441-4 du présent code et celle jointe à la déclaration prévue à l'article L. 751-26 du code rural et de la pêche maritime servant à déterminer les revenus d'activité antérieurs pour le calcul des prestations en espèces de l'assurance maladie, maternité et paternité ou le salaire journalier servant au calcul des indemnités journalières dues au titre du risque accident du travail et maladies professionnelles ;
 
-2° La fourniture des éléments couverts par l'attestation mentionnée au premier alinéa de l'article R. 1234-9 ainsi que le formulaire prévu à l'article L. 1251-46 du code du travail s'il a effectué pour le salarié concerné une déclaration sociale nominative au titre des salaires versés au cours de la période de référence servant à déterminer l'allocation mentionnée à l'article L. 5422-1 du même code, ainsi que la déclaration de l'événement mentionné au 2° du I de l'article R. 133-13 du présent code ;
+2° La fourniture des éléments couverts par le document d'assurance chômage prévu à l'article R. 1234-9 du code du travail ainsi que le formulaire prévu à l'article L. 1251-46 du même code s'il a effectué pour le salarié concerné une déclaration sociale nominative au titre des salaires versés au cours de la période de référence servant à déterminer l'allocation mentionnée à l'article L. 5422-1 du même code, ainsi que la déclaration de l'événement mentionné au 2° du I de l'article R. 133-13 du présent code ;
 
 3° La déclaration prévue à l'article L. 1221-16 du code du travail et celle prévue à l'article L. 1221-18 du même code ;
 
@@ -91,6 +91,3 @@ m) Les données relatives à la prévoyance, dont les éléments relatifs à l'i
 4° Les données techniques nécessaires à la gestion de la déclaration sociale nominative.
 
 VI. – Lorsque son contenu, tel que défini par la norme mentionnée au III de l'article R. 133-13, le rend possible, la déclaration sociale nominative permet en outre aux employeurs de transmettre les informations prévues par les dispositions conventionnelles ou contractuelles prises pour la mise en œuvre des garanties collectives dont bénéficient leurs salariés en application des dispositions de l'article L. 911-1 du présent code, ou des droits à congés de leurs salariés en application des dispositions de l'article L. 3141-32, du code du travail-aux organismes chargés de cette mise en œuvre.
-
-NOTA:
-Conformément au premier alinéa de l’article 5 du décret n°2026-425 du 30 mars 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur le 1er juillet 2026.

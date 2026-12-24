@@ -12,7 +12,7 @@ Elle indique, le cas échéant, le classement du médicament dans les catégorie
 
 3° Médicament soumis à prescription restreinte en application des dispositions de l'article R. 5121-77.
 
-Pour un médicament classé dans une des catégories de médicaments mentionnées au 1°, 2°, 3° ou 4° de l'article R. 5121-77, elle comporte, le cas échéant, la mention " Article R. 5121-96 du code de la santé publique " et désigne les utilisateurs habilités. Pour un médicament classé dans la catégorie des médicaments à prescription réservée à certains médecins spécialistes, elle indique la ou les spécialités requises pour pouvoir le prescrire.
+Pour un médicament classé dans une des catégories de médicaments mentionnées au 1°, 2°, 3° ou 4° de l'article R. 5121-77, elle comporte, le cas échéant, la mention " Article R. 5121-96 du code de la santé publique " et désigne les utilisateurs habilités. Pour un médicament classé dans la catégorie des médicaments à prescription réservée à certains médecins, elle indique la ou les spécialités ou compétences complémentaires requises dans les conditions prévues au 1° de l'article R. 5121-91 pour pouvoir le prescrire.
 
 Elle indique le cas échéant que le médicament ne peut être délivré qu'aux professionnels de santé habilités à les prescrire et à les administrer en vertu de l'article R. 5121-80.
 

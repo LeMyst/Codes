@@ -8,15 +8,12 @@ L'autorisation de mise sur le marché, l'autorisation d'accès précoce au titre
 
 3° Médicament à prescription initiale hospitalière ;
 
-4° Médicament à prescription réservée à certains médecins spécialistes ;
+4° Médicament à prescription réservée à certains médecins ;
 
 5° Médicament nécessitant une surveillance particulière pendant le traitement.
 
-Le classement d'un médicament dans la catégorie mentionnée au 5° ne fait pas obstacle à son classement dans une autre catégorie de médicaments soumis à prescription restreinte.
+Le classement d'un médicament dans la catégorie mentionnée au 4° ou au 5° ne fait pas obstacle à son classement dans une autre catégorie de médicaments soumis à prescription restreinte.
 
 L'autorisation de mise sur le marché, l'autorisation d'accès précoce ou compassionnel ou le cadre de prescription compassionnelle ou l'autorisation d'importation d'un médicament soumis à prescription restreinte peut, pour tout ou partie des risques liés à son utilisation, imposer au prescripteur de mentionner sur l'ordonnance qu'il a informé le patient de ces risques.
 
 Lorsque la spécialité de référence d'une spécialité générique est classée dans une catégorie de médicaments soumis à prescription restreinte, l'autorisation de mise sur le marché de la spécialité générique procède au même classement.
-
-NOTA:
-Conformément à l’article 4 du décret n° 2021-869 du 30 juin 2021, ces dispositions entrent en vigueur le 1er juillet 2021 sous réserve des dispositions mentionnées au présent article.

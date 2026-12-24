@@ -18,6 +18,6 @@ c) La mention : " Usage professionnel " ;
 
 5° Pour un médicament classé dans la catégorie des médicaments à prescription hospitalière ou dans celle des médicaments à prescription initiale hospitalière, le nom de l'établissement ou du service de santé et le nom du prescripteur ayant effectué la prescription ou la prescription initiale ;
 
-6° Pour un médicament classé dans la catégorie des médicaments à prescription réservée à certains médecins spécialistes, la spécialité du prescripteur telle que définie à l'article R. 5121-91.
+6° Pour un médicament classé dans la catégorie des médicaments à prescription réservée à certains médecins, la spécialité du prescripteur et, lorsqu'elles sont requises pour effectuer la prescription en application du 1° de l'article R. 5121-91, ses compétences complémentaires.
 
 Les registres ou les enregistrements informatisés sont conservés pendant une durée de dix ans et sont tenus à la disposition des autorités de contrôle pendant la durée prescrite. Ces enregistrements doivent pouvoir être édités sur papier et être classés par patient, par médicament et par ordre chronologique. Ils sont mis à la disposition des autorités de contrôle à leur demande.

@@ -2,7 +2,7 @@
 
 La prescription de médicaments ou produits destinés à la médecine humaine mentionnés à la présente section est établie, après examen du malade, sur une ordonnance et indique lisiblement :
 
-1° Les nom et prénoms, la qualité et, le cas échéant, le titre, ou la spécialité du prescripteur telle que définie à l'article R. 5121-91, son identifiant lorsqu'il existe, son adresse professionnelle précisant la mention " France ", ses coordonnées téléphoniques précédées de l'indicatif international " + 33 " et son adresse électronique, sa signature, la date à laquelle l'ordonnance a été établie, et pour les médicaments à prescription hospitalière ou pour les médicaments à prescription initiale hospitalière, le nom de l'établissement ou du service de santé ;
+1° Les nom et prénoms, la qualité et, le cas échéant, le titre ou la spécialité du prescripteur et, lorsqu'elles sont requises pour effectuer la prescription en application du 1° de l'article R. 5121-91, ses compétences complémentaires, son identifiant lorsqu'il existe, son adresse professionnelle précisant la mention " France ", ses coordonnées téléphoniques précédées de l'indicatif international " + 33 " et son adresse électronique, sa signature, la date à laquelle l'ordonnance a été établie, et pour les médicaments à prescription hospitalière ou pour les médicaments à prescription initiale hospitalière, le nom de l'établissement ou du service de santé ;
 
 2° La dénomination du médicament ou du produit prescrit, ou le principe actif du médicament désigné par sa dénomination commune, la posologie et le mode d'emploi, et, s'il s'agit d'une préparation, la formule détaillée ;
 

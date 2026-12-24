@@ -1,3 +1,4 @@
 # Section 6 : Dispositions communes
 
-- [Article R566-18](Article%20R566-18.md)
+- [Sous-section 1 : Coordination transfrontalière](Sous-section%201/README.md)
+- [Sous-section 2 : Réserve d'ingénierie](Sous-section%202/README.md)

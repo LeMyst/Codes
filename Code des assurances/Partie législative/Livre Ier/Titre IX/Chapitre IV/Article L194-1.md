@@ -10,6 +10,8 @@ Les articles L. 113-14, L. 113-15 et L. 113-15-2 sont applicables dans les îles
 
 L'article L. 112-10 est applicable dans les îles Wallis et Futuna dans sa rédaction résultant de l'ordonnance n° 2026-2 du 5 janvier 2026.
 
+L'article L. 121-8 est applicable dans les îles Wallis et Futuna dans sa rédaction résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité.
+
 L'article L. 121-19 est applicable dans les îles Wallis et Futuna dans sa rédaction résultant de la loi n° 2026-403 du 26 mai 2026 de simplification de la vie économique.
 
 Les articles L. 122-7 et L. 125-1 à L. 125-6 sont applicables dans les îles Wallis et Futuna dans leur rédaction en vigueur le 1er juillet 2000, à l'exception du quatrième alinéa de l'article L. 125-6 et sous réserve des adaptations suivantes :
@@ -33,6 +35,4 @@ Le titre VII du présent livre est applicable dans les îles Wallis et Futuna.
 Les articles L. 160-6 et L. 160-7 sont applicables dans les îles Wallis et Futuna dans leur rédaction résultant de la loi n° 2023-703 du 1er août 2023 relative à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense.
 
 NOTA:
-Conformément au I de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 19 juin 2026.
-
-Conformément au II de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, les contrats en cours au 19 juin 2026 restent régis par les dispositions pertinentes du code des assurances, du code de la consommation, du code monétaire et financier, du code de la mutualité et du code de la sécurité sociale dans leur rédaction antérieure à l'entrée en vigueur de l'ordonnance précitée.
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

@@ -11,5 +11,7 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 | L. 223-21 à L. 223-31 | la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic |
 | L. 224-1 à L. 224-3 |  |
 | L. 224-4 à L. 224-11 | la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic |
-| L. 225-1 à L. 231-3 |  |
+| L. 225-1 à L. 226-2 |  |
+| L. 227-1 | la loi n° 2026-1237 du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions |
+| L. 227-2 à L. 231-3 |  |
 | L. 231-4 | La loi n° 2023-1059 du 20 novembre 2023 d'orientation et de programmation du ministère de la justice 2023-2027 |

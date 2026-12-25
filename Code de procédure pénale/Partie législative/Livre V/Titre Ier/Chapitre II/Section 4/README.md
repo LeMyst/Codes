@@ -2,6 +2,8 @@
 
 - [Article 712-16](Article%20712-16.md)
 - [Article 712-16-1](Article%20712-16-1.md)
+- [Article 712-16-1-1](Article%20712-16-1-1.md)
+- [Article 712-16-1-2](Article%20712-16-1-2.md)
 - [Article 712-16-2](Article%20712-16-2.md)
 - [Article 712-16-3](Article%20712-16-3.md)
 - [Article 712-17](Article%20712-17.md)

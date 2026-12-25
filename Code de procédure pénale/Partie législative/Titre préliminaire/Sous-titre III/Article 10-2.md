@@ -14,6 +14,8 @@ Les officiers et les agents de police judiciaire ou, sous leur contrôle, les as
 
 6° D'être informées sur les mesures de protection dont elles peuvent bénéficier, notamment les ordonnances de protection prévues au titre XIV du livre Ier du code civil. Les victimes sont également informées des peines encourues par les auteurs des violences et des conditions d'exécution des éventuelles condamnations qui pourraient être prononcées ;
 
+6° bis D'être informées, sauf opposition de leur part et dans les conditions prévues par le présent code, avant toute libération ou cessation, même temporaire, de l'incarcération de l'auteur ou de l'auteur présumé de l'infraction ;
+
 7° Pour les victimes qui ne comprennent pas la langue française, de bénéficier d'un interprète et d'une traduction des informations indispensables à l'exercice de leurs droits ;
 
 8° D'être accompagnées chacune, à leur demande, à tous les stades de la procédure, par leur représentant légal et par la personne majeure de leur choix, y compris par un avocat, sauf décision contraire motivée prise par l'autorité judiciaire compétente ;

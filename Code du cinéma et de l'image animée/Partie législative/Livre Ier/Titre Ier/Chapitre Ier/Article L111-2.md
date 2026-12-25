@@ -8,7 +8,7 @@ a) Il recueille toutes informations utiles, notamment commerciales et financièr
 
 b) Il organise des concertations avec les représentants des secteurs professionnels intéressés sur les sujets entrant dans le cadre de ses missions ;
 
-2° De contribuer, dans l'intérêt général, au financement et au développement du cinéma et des autres arts et industries de l'image animée et d'en faciliter l'adaptation à l'évolution des marchés et des technologies. A cette fin, il soutient, notamment par l'attribution d'aides financières :
+2° De contribuer, dans l'intérêt général et en tenant compte, le cas échéant, du respect d'exigences environnementales, au financement et au développement du cinéma et des autres arts et industries de l'image animée et d'en faciliter l'adaptation à l'évolution des marchés et des technologies. A cette fin, il soutient, notamment par l'attribution d'aides financières :
 
 a) La création, la production, la distribution, la diffusion et la promotion des œuvres cinématographiques et audiovisuelles et des œuvres multimédia, ainsi que la diversité des formes d'expression et de diffusion cinématographique, audiovisuelle et multimédia ;
 
@@ -35,6 +35,3 @@ h) Les œuvres sociales, ainsi que les organisations et syndicats professionnels
 6° De participer à la lutte contre la contrefaçon des œuvres cinématographiques et audiovisuelles et des œuvres multimédia.
 
 En outre, le Centre national du cinéma et de l'image animée peut, dans le cadre de conventions conclues avec l'Etat, les établissements publics de l'Etat et avec toute association et organisme soumis au contrôle de la Cour des comptes, assurer la centralisation de tout ou partie des crédits ouverts à leurs budgets, consacrés à la création, à la production et à la diffusion d'œuvres cinématographiques et audiovisuelles et d'œuvres multimédia.
-
-NOTA:
-Conformément à l'article 29 de l’ordonnance n° 2018-1125 du 12 décembre 2018, ces dispositions entrent en vigueur en même temps que le décret n° 2019-536 du 29 mai 2019 pris pour l'application de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés au 1er juin 2019.

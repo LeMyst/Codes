@@ -20,7 +20,7 @@ Le président du Centre national du cinéma et de l'image animée dispose en pro
 
 9° Il délivre l'agrément préalable à la constitution des groupements et ententes de programmation cinématographique et homologue les engagements de programmation, conformément aux articles L. 212-19 à L. 212-26 ;
 
-10° Il délivre l'agrément préalable à la mise en place des formules d'accès au cinéma donnant droit à des entrées multiples, conformément aux articles L. 212-27 à L. 212-31 ;
+10° Il homologue les contrats-types d'association à une formule d'accès au cinéma donnant droit à des entrées multiples conformément à l'article L. 212-30 ;
 
 11° Il accorde l'autorisation relative à l'organisation de séances de spectacles cinématographiques en plein air, conformément à l'article L. 214-6 ;
 
@@ -33,6 +33,3 @@ Le président du Centre national du cinéma et de l'image animée dispose en pro
 15° Il habilite ou commissionne les agents du Centre national du cinéma et de l'image animée mentionnés aux articles L. 115-2 et L. 411-1 et désigne ceux compétents pour l'application des articles L. 331-2 et L. 331-19 du code de la propriété intellectuelle ;
 
 16° Il exerce les actions en justice relatives aux prérogatives mentionnées au 2° et aux 6° à 15°.
-
-NOTA:
-Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.

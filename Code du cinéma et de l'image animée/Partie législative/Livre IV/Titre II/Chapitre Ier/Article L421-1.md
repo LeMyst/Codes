@@ -10,9 +10,11 @@ Dans les conditions prévues par le présent titre, des sanctions administrative
 
 4° Des dispositions des articles L. 212-19 à L. 212-26 relatives à l'agrément des groupements et ententes de programmation cinématographique et aux engagements de programmation cinématographique ainsi que des textes et décisions pris pour leur application ;
 
-5° Des dispositions des articles L. 212-27 à L. 212-31 relatives à l'agrément des formules d'accès au cinéma donnant droit à des entrées multiples ainsi que des textes et décisions pris pour leur application ;
+5° Des dispositions des articles L. 212-27 à L. 212-31 relatives aux formules d'accès au cinéma donnant droit à des entrées multiples ainsi que des textes et décisions pris pour leur application ;
 
 6° Des dispositions de l'article L. 212-32, des deux premiers alinéas de l'article L. 212-33 et de l'article L. 212-34 relatives au contrôle des recettes des œuvres cinématographiques dans les établissements de spectacles cinématographiques ainsi que des textes et décisions pris pour leur application ;
+
+6° bis Des dispositions de l'article L. 212-36 encadrant la diffusion de certaines œuvres cinématographiques d'art et d'essai par les distributeurs ainsi que des textes et des décisions pris pour leur application ;
 
 7° Des dispositions des articles L. 213-9 à L. 213-13 relatives aux conditions de concession des droits de représentation cinématographique ;
 

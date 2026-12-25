@@ -6,7 +6,7 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des dispositi
 | -- | -- |
 | L. 511-51 à L. 511-53-1 | l'ordonnance n° 2026-255 du 8 avril 2026 |
 | L. 511-54 | l'ordonnance n° 2014-158 du 20 février 2014 |
-| L. 511-55 | l'ordonnance n° 2026-255 du 8 avril 2026 |
+| L. 511-55 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 511-56 | l'ordonnance n° 2014-158 du 20 février 2014 |
 | L. 511-57 | l'ordonnance n° 2020-1635 du 21 décembre 2020 |
 | L. 511-58 | l'ordonnance n° 2026-255 du 8 avril 2026 |
@@ -56,4 +56,4 @@ II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
 3° A l'article L. 511-86, au second alinéa, les mots : " Sous réserve du respect des dispositions du V de l'article 4 de la loi n° 2011-1416 du 2 novembre 2011 de finances rectificative pour 2011, " sont supprimés.
 
 NOTA:
-Conformément à l'article 32 de l'ordonnance n° 2023-1142 du 6 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

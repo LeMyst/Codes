@@ -6,7 +6,8 @@ I.-Sont applicables en Polynésie française, sous réserve des adaptations ment
 | -- | -- |
 | L. 420-1 | l'ordonnance n° 2017-1107 du 22 juin 2017 |
 | L. 420-2 | l'ordonnance n° 2016-827 du 23 juin 2016 |
-| L. 420-3 à L. 420-5 | l'ordonnance n° 2017-1107 du 22 juin 2017 |
+| L. 420-3 | la loi n° 2026-1234 du 23 décembre 2026 |
+| L. 420-4 et L. 420-5 | l'ordonnance n° 2017 1107 du 22 juin 2017 |
 | L. 420-6 et L. 420-7 | l'ordonnance n° 2016-827 du 23 juin 2016 |
 | L. 420-8 | l'ordonnance n° 2021-796 du 23 juin 2021 |
 | L. 420-9 | l'ordonnance n° 2016-827 du 23 juin 2016 |
@@ -38,4 +39,4 @@ III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
 4° A l'article L. 420-11, les références au droit de l'Union européenne sont remplacées par les références aux règlements mentionnés à l'article L. 712-7 et les références aux méthodologies de calcul énoncées par les normes techniques adoptées par la Commission européenne sont remplacées par les références aux méthodologies de calcul employées en France métropolitaine.
 
 NOTA:
-Conformément à l'article 16 de l'ordonnance n° 2021-1652 du 15 décembre 2021, ces dispositions entrent en vigueur le 28 février 2022.
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

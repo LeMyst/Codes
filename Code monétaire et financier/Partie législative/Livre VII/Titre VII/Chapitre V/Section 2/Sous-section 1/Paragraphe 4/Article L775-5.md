@@ -10,7 +10,9 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des dispositi
 | L. 511-38 à l'exception de la dernière phrase | l'ordonnance n° 2014-158 du 20 février 2014 |
 | L. 511-39 | l'ordonnance n° 2015-558 du 21 mai 2015 |
 | L. 511-41 | la loi n° 2022-401 du 21 mars 2022 |
-| L. 511-41-1-A à L. 511-41-1-C | l'ordonnance n° 2026-255 du 8 avril 2026 |
+| L. 511-41-1-A | l'ordonnance n° 2026-255 du 8 avril 2026 |
+| L. 511-41-1-B | la loi n° 2026-1234 du 23 décembre 2026 |
+| L. 511-41-1-C | l'ordonnance n° 2026-255 du 8 avril 2026 |
 | L. 511-41-1 à l'exception de son deuxième alinéa et L. 511-41-2 | l'ordonnance n° 2014-158 du 20 février 2014 |
 | L. 511-41-3 et L. 511-41-4 | l'ordonnance n° 2026-255 du 8 avril 2026 |
 | L. 511-41-5 | l'ordonnance n° 2021-796 du 23 juin 2021 |
@@ -37,3 +39,6 @@ II.-Pour l'application du I :
 7° Au I de l'article L. 511-45, les mots : "au sens de l'article 238-0 du code général des impôts" sont remplacés par les mots : "définis par arrêté du ministre chargé des finances" ;
 
 8° A l'article L. 511-48, au 1° du II, les mots : "taxables au titre de l'article 235 ter ZD bis du code général des impôts" sont remplacés par les mots : "constituées par le fait d'adresser à titre habituel des ordres, en ayant recours à un dispositif de traitement automatisé, caractérisé par l'envoi, la modification ou l'annulation d'ordres successifs sur un titre donné, séparés d'un délai inférieur à une seconde".
+
+NOTA:
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

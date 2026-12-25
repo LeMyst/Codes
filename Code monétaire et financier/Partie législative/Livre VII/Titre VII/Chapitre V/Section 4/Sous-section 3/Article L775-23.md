@@ -19,7 +19,7 @@ I. - Sous réserve des dispositions prévues au II, sont applicables dans les î
 | L. 532-30 à L. 532-32, le I du L. 532-34, le I du L. 532-36, L. 532-41 et L. 532-45 à l'exception de son 1° | l'ordonnance n° 2013-676 du 25 juillet 2013 |
 | L. 532-47 et L. 532-48 | la loi n° 2019-486 du 22 mai 2019 |
 | L. 532-49 | l'ordonnance n° 2016-827 du 23 juin 2016 |
-| L. 532-50 | l'ordonnance n° 2026-255 du 8 avril 2026 |
+| L. 532-50 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 532-51 | l'ordonnance n° 2021-796 du 23 juin 2021 |
 | L. 532-52 | la loi n° 2019-486 du 22 mai 2019 |
 | L. 532-53 | l'ordonnance n° 2021-796 du 23 juin 2021 |
@@ -67,3 +67,6 @@ Tout litige survenant entre l'Autorité des marchés financiers et le gestionnai
 10° A l'article L. 532-48, la référence au droit de l'Union européenne est remplacée par la référence au droit français ;
 
 11° Au II de l'article L. 532-50, la référence : L. 420-18 est remplacée par la référence : L. 420-17 .
+
+NOTA:
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

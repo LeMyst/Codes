@@ -5,7 +5,7 @@ I. - Sous réserve des dispositions prévues au II et au III, sont applicables e
 | Articles applicables | Dans leur rédaction résultant de |
 | -- | -- |
 | L. 533-1 | l'ordonnance n° 2007-544 du 12 avril 2007 |
-| L. 533-2 | l'ordonnance n° 2017-1107 du 22 juin 2017 |
+| L. 533-2 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 533-2-1 à L. 533-2-3 | l'ordonnance n° 2021-796 du 23 juin 2021 |
 | L. 533-3, | l'ordonnance n° 2017-1107 du 22 juin 2017 |
 | L. 533-4 à l'exception de ses deuxième et cinquième alinéas | l'ordonnance n° 2021-796 du 23 juin 2021 |
@@ -16,9 +16,11 @@ I. - Sous réserve des dispositions prévues au II et au III, sont applicables e
 | L. 533-7 | l'ordonnance n° 2017-1107 du 22 juin 2017 |
 | L. 533-8 | l'ordonnance n° 2007-544 du 12 avril 2007 |
 | L. 533-9 | l'ordonnance n° 2021-1652 du 15 décembre 2021 |
-| L. 533-10 | l'ordonnance n° 2021-796 du 23 juin 2021 |
+| L. 533-10 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 533-10-1 | l'ordonnance n° 2017-1107 du 22 juin 2017 |
-| L. 533-10-2 à L. 533-10-8 | l'ordonnance n° 2016-827 du 23 juin 2016 |
+| L. 533-10-2 et L. 533-10-3 | l'ordonnance n° 2016-827 du 23 juin 2016 |
+| L. 533-10-4 | la loi n° 2026-1234 du 23 décembre 2026 |
+| L. 533-10-5 à L. 533-10-8 | l'ordonnance n° 2016-827 du 23 juin 2016 |
 | L. 533-11 | l'ordonnance n° 2017-1107 du 22 juin 2017 |
 | L. 533-12 | la loi n° 2024-364 du 22 avril 2024 portant diverses dispositions d'adaptation au droit de l'Union européenne en matière d'économie, de finances, de transition écologique, de droit pénal, de droit social et en matière agricole |
 | L. 533-12-1 à L. 533-12-3 | l'ordonnance n° 2017-1107 du 22 juin 2017 |
@@ -106,3 +108,6 @@ a) Au premier alinéa du I, les mots : " en application de l'article 3 du règle
 a) Au second alinéa du II, les mots : ", en cohérence avec la stratégie nationale bas-carbone mentionnée à l'article L. 222-1 B du code de l'environnement " sont supprimés ;
 
 10° Au IV de l'article L. 533-22-2, les mots : ", par dérogation à l'article L. 1331-2 du code du travail, " sont supprimés .
+
+NOTA:
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

@@ -32,6 +32,11 @@ I. - Le ministre chargé de l'économie arrête, à Saint-Pierre-et-Miquelon, en
 
 13° bis Le règlement (UE) 2023/1114 du Parlement européen et du Conseil du 31 mai 2023 sur les marchés de crypto-actifs, et modifiant les règlements (UE) 1093/2010 et (UE) 1095/2010 et les directives 2013/36/ UE et (UE) 2019/1937 ;
 
-14° Le règlement (UE) 2024/1623 du Parlement européen et du Conseil du 31 mai 2024 modifiant le règlement (UE) n° 575/2013 en ce qui concerne les exigences pour risque de crédit, risque d'ajustement de l'évaluation de crédit, risque opérationnel et risque de marché et le plancher de fonds propres.
+14° Le règlement (UE) 2024/1623 du Parlement européen et du Conseil du 31 mai 2024 modifiant le règlement (UE) n° 575/2013 en ce qui concerne les exigences pour risque de crédit, risque d'ajustement de l'évaluation de crédit, risque opérationnel et risque de marché et le plancher de fonds propres ;
+
+15° Le règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) 2016/1011.
 
 II. - Les actes juridiques de l'Union européenne modifiant les règlements mentionnés au I, les actes délégués et les actes d'exécution, notamment les normes techniques, adoptés par la Commission européenne pour l'application des règlements mentionnés ci-dessus, sont rendus applicables par arrêté du ministre chargé de l'économie, de telle sorte que ces dispositions y aient des effets identiques à ceux produits en France métropolitaine.
+
+NOTA:
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

@@ -1,18 +1,20 @@
 # Article L764-4
 
-I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations mentionnées au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations mentionnées au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
 | Articles applicables | Dans leur rédaction résultant de |
 | -- | -- |
 | L. 421-1 | l'ordonnance n° 2016-827 du 23 juin 2016 |
 | L. 421-2 | l'ordonnance n° 2024-936 du 15 octobre 2024 |
-| L. 421-3 à L. 421-7-2 | l'ordonnance n° 2016-827 du 23 juin 2016 |
+| L. 421-3 | l'ordonnance n° 2016-827 du 23 juin 2016 |
+| L. 421-4 | la loi n° 2026-1234 du 23 décembre 2026 |
+| L. 421-5 à L. 421-7-2 | l'ordonnance n° 2016-827 du 23 juin 2016 |
 | L. 421-7-3 | la loi n° 2019-486 du 22 mai 2019 |
 | L. 421-7-4 et L. 421-7-5 | L'ordonnance n° 2016-827 du 23 juin 2016 |
 | L. 421-8 | l'ordonnance n° 2007-544 du 12 avril 2007 |
 | L. 421-9 | l'ordonnance n° 2016-827 du 23 juin 2016 |
 | L. 421-10 | la loi n° 2023-171 du 9 mars 2023 portant diverses dispositions d'adaptation au droit de l'Union européenne dans les domaines de l'économie, de la santé, du travail, des transports et de l'agriculture |
-| L. 421-11 | l'ordonnance n° 2017-1107 du 22 juin 2017 |
+| L. 421-11 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 421-12 | la loi n° 2021-1308 du 8 octobre 2021 |
 | L. 421-14 à l'exception de son II | la loi n° 2016-1691 du 9 décembre 2016 |
 | L. 421-15 | l'ordonnance n° 2016-827 du 23 juin 2016 |
@@ -21,7 +23,7 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
 | L. 421-18 | l'ordonnance n° 2007-544 du 12 avril 2007 |
 | L. 421-19 | l'ordonnance n° 2016-827 du 23 juin 2016 |
 
-II.-Pour l'application du I :
+II. - Pour l'application du I :
 
 1° A l'article L. 421-2, les mots : " sur le territoire de la France métropolitaine ou des départements d'outre-mer ou du Département-Région de Mayotte ou de Saint-Martin " sont remplacés par les mots : " en France " ;
 
@@ -38,4 +40,4 @@ a) Le premier alinéa du II est ainsi rédigé : " En cas de circonstances excep
 b) Au III, les mots : " prévues à l'article 23 du règlement (UE) n° 236/2012 du Parlement européen et du Conseil, du 14 mars 2012, sur la vente à découvert et certains aspects des contrats d'échange sur risque de crédit, " sont remplacés par les mots : ", lorsque le prix d'un instrument financier sur une plate-forme de négociation a, en une seule journée de négociation, accusé, sur cette plateforme, une baisse significative par rapport au prix de clôture de la journée de négociations précédente ".
 
 NOTA:
-Conformément au VII de l'article 52 de la loi n° 2025-797 du 11 août 2025, ces dispositions, dans leur rédaction résultant du titre VI de ladite loi, entrent en vigueur à une date fixée par décret, et au plus tard le 1<sup>er</sup> janvier 2026.
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

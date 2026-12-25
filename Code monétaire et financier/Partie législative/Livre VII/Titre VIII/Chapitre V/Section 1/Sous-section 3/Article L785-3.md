@@ -23,7 +23,7 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
 | L. 613-35 | l'ordonnance n° 2020-1636 du 21 décembre 2020 |
 | L. 613-36 | l'ordonnance n° 2015-1024 du 20 août 2015 |
 | L. 613-37, à l'exception des IV à VII | la loi n° 2016-1691 du 9 décembre 2016 |
-| L. 613-38 | l'ordonnance n° 2020-1636 du 21 décembre 2020 |
+| L. 613-38 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 613-39 à l'exception de son II | l'ordonnance n° 2015-1024 du 20 août 2015 |
 | L. 613-40 à l'exception de son IV et des deux derniers alinéas de son V | l'ordonnance n° 2020-1636 du 21 décembre 2020 |
 | L. 613-40-2 | l'ordonnance n° 2015-1024 du 20 août 2015 |
@@ -137,3 +137,6 @@ b) Le 2° du III est ainsi rédigé :
 17° Aux II et VIII de l'article L. 613-62, les références à l'article L. 621-59-1 sont supprimées ;
 
 18° Au b) du 2° du I de l'article L. 613-62-1, les mots : et que cet établissement de crédit ou entreprise d'investissement ne sera soumis dans un délai raisonnable dans le pays où il est établi à aucune des mesures mentionnées à l'article L. 613-31-2 sont supprimés.
+
+NOTA:
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

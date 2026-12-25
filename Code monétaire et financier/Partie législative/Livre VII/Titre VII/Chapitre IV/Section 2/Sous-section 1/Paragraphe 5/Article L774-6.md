@@ -6,7 +6,7 @@ I.-Sont applicables en Polynésie française, sous réserve des dispositions pr�
 | -- | -- |
 | L. 511-51 à L. 511-53-1 | l'ordonnance n° 2026-255 du 8 avril 2026 |
 | L. 511-54 | l'ordonnance n° 2014-158 du 20 février 2014 |
-| L. 511-55 | l'ordonnance n° 2026-255 du 8 avril 2026 |
+| L. 511-55 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 511-56 | l'ordonnance n° 2014-158 du 20 février 2014 |
 | L. 511-57 | l'ordonnance n° 2020-1635 du 21 décembre 2020 |
 | L. 511-58 | l'ordonnance n° 2026-255 du 8 avril 2026 |
@@ -62,4 +62,4 @@ Sans préjudice des compétences de l'organe délibérant, ce comité est notamm
 Il émet une recommandation sur les commissaires aux comptes proposés à la désignation par l'assemblée générale ou l'organe exerçant une fonction analogue. Il rend compte régulièrement à l'organe collégial délibérant de l'exercice de ses missions et l'informe sans délai de toute difficulté rencontrée. Ce comité assure également le suivi de la politique, des procédures et des systèmes de gestion des risques. "
 
 NOTA:
-Conformément à l'article 32 de l'ordonnance n° 2023-1142 du 6 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

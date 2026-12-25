@@ -28,7 +28,7 @@ III. – Les plan préventifs de résolution comprennent, en les quantifiant, ch
 
 2° Un résumé des modifications importantes intervenues à l'intérieur de la personne concernée ou du groupe auquel elle appartient depuis la dernière mise à jour du plan ;
 
-3° Un descriptif des modalités selon lesquelles les fonctions critiques et les activités fondamentales pourraient être juridiquement et économiquement dissociées des autres fonctions, dans la mesure nécessaire pour assurer leur continuité en cas de défaillance de la personne ou du groupe ;
+3° Un descriptif des modalités selon lesquelles les fonctions critiques et les activités fondamentales pourraient être juridiquement et économiquement dissociées des autres fonctions, dans la mesure nécessaire pour assurer leur continuité et la résilience opérationnelle numérique en cas de défaillance de la personne ou du groupe ;
 
 4° Un calendrier de mise en œuvre du plan ;
 
@@ -62,7 +62,7 @@ III. – Les plan préventifs de résolution comprennent, en les quantifiant, ch
 
 16° Lorsque le collège de résolution exige qu'une partie de l'exigence minimale mentionnée au 15° soit remplie au moyen de fonds propres ou d'instruments éligibles subordonnés, le calendrier de mise en œuvre de cette exigence par la personne concernée ;
 
-17° Une description des principaux systèmes et opérations permettant de maintenir le fonctionnement permanent des processus opérationnels de la personne concernée ou du groupe ;
+17° Une description des principaux systèmes et opérations permettant de maintenir le fonctionnement permanent des processus opérationnels de la personne concernée ou du groupe, y compris celui des réseaux et des systèmes d'information mentionnés dans le règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) 2016/1011 ;
 
 18° Le cas échéant, tout avis exprimé par la personne concernée ou par le groupe à l'égard du plan préventif de résolution.
 
@@ -103,4 +103,4 @@ Aux fins d'établissement des plans préventifs de résolution de groupe, il est
 VIII. – Le contenu, la périodicité, les informations transmises et les conditions d'élaboration et de mise à jour des plans préventifs de résolution et les modalités de financement et de répartition de la charge des mesures de résolution de groupe sont précisés par un arrêté du ministre chargé de l'économie.
 
 NOTA:
-Conformément au I de l'article 15 de l'ordonnance n° 2020-1636 du 21 décembre 2020, ces dispositions entrent en vigueur le 28 décembre 2020.
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi. Toutefois, ces dispositions, dans leur rédaction résultant de l'article 60 de la loi précitée, ne sont applicables aux sociétés de financement qu'à compter du 1<sup>er</sup> janvier 2028.

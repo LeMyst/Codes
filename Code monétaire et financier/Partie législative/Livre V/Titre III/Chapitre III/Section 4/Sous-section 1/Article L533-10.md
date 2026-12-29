@@ -1,6 +1,6 @@
 # Article L533-10
 
-I.-Les sociétés de gestion de portefeuille :
+I. - Les sociétés de gestion de portefeuille :
 
 1° Mettent en place des règles et procédures permettant de garantir le respect des dispositions qui leur sont applicables, y compris celles prévues par l'article 11 du règlement (UE) n° 648/2012 du Parlement européen et du Conseil du 4 juillet 2012 sur les produits dérivés de gré à gré, les contreparties centrales et les référentiels centraux ;
 
@@ -10,9 +10,11 @@ I.-Les sociétés de gestion de portefeuille :
 
 4° Prennent des mesures raisonnables en utilisant des ressources et des procédures appropriées et proportionnées pour garantir la continuité et la régularité de la fourniture des services d'investissement, notamment lorsqu'elles confient à des tiers des fonctions opérationnelles importantes ;
 
-5° Conservent un enregistrement de tout service qu'elles fournissent et de toute transaction qu'elles effectuent, permettant à l'Autorité des marchés financiers de contrôler le respect de leurs obligations et, en particulier, de toutes leurs obligations à l'égard des clients, notamment des clients potentiels.
+5° Conservent un enregistrement de tout service qu'elles fournissent et de toute transaction qu'elles effectuent, permettant à l'Autorité des marchés financiers de contrôler le respect de leurs obligations et, en particulier, de toutes leurs obligations à l'égard des clients, notamment des clients potentiels ;
 
-II.-Les prestataires de services d'investissement autres que les sociétés de gestion de portefeuille :
+6° Mettent en place des procédures administratives et comptables saines, des dispositifs de contrôle et de sauvegarde dans le domaine du traitement électronique des données, y compris des réseaux et des systèmes d'information mis en place et gérés conformément au règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 sur la résilience opérationnelle numérique du secteur financier et modifiant les règlements (CE) n° 1060/2009, (UE) n° 648/2012, (UE) n° 600/2014, (UE) n° 909/2014 et (UE) 2016/1011. Le présent 6° n'est pas applicable aux sociétés de gestion de portefeuille qui gèrent des fonds d'investissement alternatifs relevant du IV de l'article L. 532-9 ou du I de l'article L. 214-167.
+
+II. - Les prestataires de services d'investissement autres que les sociétés de gestion de portefeuille :
 
 1° Mettent en place des règles et procédures permettant de garantir le respect des dispositions qui leur sont applicables, y compris celles prévues à l'article 11 du règlement (UE) n° 648/2012 du Parlement européen et du Conseil du 4 juillet 2012 sur les produits dérivés de gré à gré, les contreparties centrales et les référentiels centraux ;
 
@@ -22,9 +24,9 @@ II.-Les prestataires de services d'investissement autres que les sociétés de g
 
 Lorsque ces mesures ne suffisent pas à garantir, avec une certitude raisonnable, que le risque de porter atteinte aux intérêts des clients sera évité, les prestataires informent clairement ceux-ci, avant d'agir pour leur compte, de la nature générale et de la source de ces conflits d'intérêts, ainsi que des mesures prises pour atténuer ces risques. Cette information est effectuée sur un support durable et comporte des détails suffisants, compte tenu de la nature du client, pour lui permettre de prendre en connaissance de cause une décision relative au service dans le cadre duquel apparaît le conflit d'intérêts ;
 
-4° Prennent des mesures raisonnables, en utilisant des systèmes, des ressources et des procédures appropriées et proportionnées, pour garantir la continuité, la régularité et le caractère satisfaisant de la fourniture des services d'investissement, notamment lorsqu'ils confient à des tiers des fonctions ou d'autres tâches opérationnelles essentielles ou importantes. Dans ce cas, ils prennent des mesures raisonnables pour éviter une aggravation indue du risque opérationnel ;
+4° Prennent des mesures raisonnables, en utilisant des systèmes appropriés et proportionnés, y compris des systèmes de technologies de l'information et de la communication mis en place et gérés conformément à l'article 7 du règlement (UE) 2022/2554 du Parlement européen et du Conseil du 14 décembre 2022 précité, des ressources et des procédures appropriées et proportionnées, pour garantir la continuité, la régularité et le caractère satisfaisant de la fourniture des services d'investissement, notamment lorsqu'ils confient à des tiers des fonctions ou d'autres tâches opérationnelles essentielles ou importantes. Dans ce cas, ils prennent des mesures raisonnables pour éviter une aggravation indue du risque opérationnel ;
 
-5° Disposent de mécanismes de sécurité solides pour garantir la sécurité et l'authentification des moyens de transfert de l'information, réduire au minimum le risque d'altération de données et d'accès non autorisé et empêcher les fuites d'informations afin de maintenir en permanence la confidentialité des données ;
+5° Disposent de mécanismes de sécurité solides pour garantir, conformément au même règlement, la sécurité et l'authentification des moyens de transfert de l'information, pour réduire au minimum le risque d'altération de données et d'accès non autorisé et pour empêcher les fuites d'informations afin de maintenir en permanence la confidentialité des données ;
 
 6° Conservent un enregistrement de tout service qu'ils fournissent et de toute transaction qu'ils effectuent, permettant à l'Autorité des marchés financiers d'exercer ses missions de surveillance et de contrôler le respect par les prestataires de toutes leurs obligations professionnelles, y compris à l'égard de leurs clients ou clients potentiels et concernant l'intégrité du marché ;
 
@@ -36,7 +38,7 @@ Lorsque ces mesures ne suffisent pas à garantir, avec une certitude raisonnable
 
 Un arrêté du ministre chargé de l'économie pris conformément à l'article L. 611-3 précise les conditions d'application des 4° et 8°.
 
-III.-Les enregistrements mentionnés au 6° du II incluent l'enregistrement des conversations téléphoniques ou des communications électroniques en rapport, au moins, avec les transactions conclues dans le cadre d'une négociation pour compte propre et la prestation de services relatifs aux ordres de clients qui concernent la réception, la transmission et l'exécution d'ordres de clients. Ils incluent également l'enregistrement des conversations téléphoniques ou des communications électroniques destinées à donner lieu à des transactions conclues dans le cadre d'une négociation pour compte propre ou la fourniture de services relatifs aux ordres de clients concernant la réception, la transmission et l'exécution d'ordres de clients, même si ces conversations et communications ne donnent pas lieu à la conclusion de telles transactions ou à la fourniture de services relatifs aux ordres de clients.
+III. - Les enregistrements mentionnés au 6° du II incluent l'enregistrement des conversations téléphoniques ou des communications électroniques en rapport, au moins, avec les transactions conclues dans le cadre d'une négociation pour compte propre et la prestation de services relatifs aux ordres de clients qui concernent la réception, la transmission et l'exécution d'ordres de clients. Ils incluent également l'enregistrement des conversations téléphoniques ou des communications électroniques destinées à donner lieu à des transactions conclues dans le cadre d'une négociation pour compte propre ou la fourniture de services relatifs aux ordres de clients concernant la réception, la transmission et l'exécution d'ordres de clients, même si ces conversations et communications ne donnent pas lieu à la conclusion de telles transactions ou à la fourniture de services relatifs aux ordres de clients.
 
 Ces enregistrements sont transmis aux clients concernés à leur demande. Ils sont conservés pendant une durée de cinq ans et, lorsque l'Autorité de contrôle prudentiel et de résolution ou l'Autorité des marchés financiers l'estime utile, pendant une durée pouvant aller jusqu'à sept ans.
 
@@ -53,4 +55,4 @@ Les prestataires concernés :
 Les clients peuvent passer des ordres par d'autres voies, à condition que ces communications soient effectuées au moyen d'un support durable. De tels ordres sont considérés comme équivalant à des ordres transmis par téléphone.
 
 NOTA:
-Conformément à l’article 10 de l’ordonnance n° 2021-796 du 23 juin 2021, ces dispositions entrent en vigueur le 26 juin 2021.
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

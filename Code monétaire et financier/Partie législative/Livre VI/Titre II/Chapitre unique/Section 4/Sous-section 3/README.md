@@ -4,6 +4,7 @@
 - [Article L621-9-1](Article%20L621-9-1.md)
 - [Article L621-9-2](Article%20L621-9-2.md)
 - [Article L621-9-3](Article%20L621-9-3.md)
+- [Article L621-9-4](Article%20L621-9-4.md)
 - [Article L621-10](Article%20L621-10.md)
 - [Article L621-10-1](Article%20L621-10-1.md)
 - [Article L621-10-2](Article%20L621-10-2.md)

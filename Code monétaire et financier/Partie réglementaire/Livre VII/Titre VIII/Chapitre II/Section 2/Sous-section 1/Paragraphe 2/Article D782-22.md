@@ -4,7 +4,7 @@ I.-Sont applicables en Nouvelle-Calédonie les dispositions des articles mention
 
 | Articles applicables | Dans leur rédaction résultant du décret |
 | -- | -- |
-| D. 621-27 | n° 2025-169 du 21 février 2025 |
+| D. 621-27 | n° 2026-1256 du 25 décembre 2026 |
 | D. 621-28 | n° 2018-1327 du 28 décembre 2018 |
 | D. 621-29 | n° 2025-169 du 21 février 2025 |
 | D. 621-29-1 | n° 2020-1768 du 30 décembre 2020 |

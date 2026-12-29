@@ -26,6 +26,7 @@ I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des disposi
 | L. 612-23 | l'ordonnance n° 2016-301 du 14 mars 2016 |
 | L. 612-23-1, à l'exception du II | l'ordonnance n° 2026-255 du 8 avril 2026 |
 | L. 612-24, à l'exception du huitième alinéa | l'ordonnance n° 2021-796 du 23 juin 2021 |
+| L. 612-24-1 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 612-25 | la loi n° 2013-672 du 26 juillet 2013 |
 | L. 612-26 et L. 612-27 | l'ordonnance n° 2015-378 du 2 avril 2015 |
 | L. 612-28 | l'ordonnance n° 2014-1332 du 6 novembre 2014 |
@@ -50,7 +51,7 @@ I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des disposi
 | L. 612-46 | l'ordonnance n° 2017-1608 du 27 novembre 2017 |
 | L. 612-47 à L. 612-50 | la loi n° 2013-672 du 26 juillet 2013 |
 
-II.- Pour l'application du I :
+II. - Pour l'application du I :
 
 1° Ne sont pas applicables :
 
@@ -66,7 +67,7 @@ b) Les références aux fonds de garantie mentionnées aux articles L. 421-1 et 
 
 5° Les dispositions des articles L. 612-16, L. 612-28 et L. 612-42 sont applicables aux manquements passibles de sanctions prononcées en application des 4° et 5° du II du présent article.
 
-III.- Pour l'application des articles mentionnés dans le tableau ci-dessus :
+III. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 1° A l'article L. 612-1 :
 
@@ -79,6 +80,8 @@ b) Au 8° du II, les mots : " des dispositions qui leur sont applicables des art
 2° Au dernier alinéa du A du I de l'article L. 612-2, les mots : " la Banque de France " sont remplacés par les mots : " l'Institut d'émission d'outre-mer " et les mots : " de la Banque de France, au titre des missions de surveillance du bon fonctionnement et de la sécurité des systèmes de paiement, qui lui sont conférées par le I de l'article L. 141-4 " sont remplacés par les mots : " de l'Institut d'émission d'outre-mer, au titre des missions de surveillance du bon fonctionnement et de la sécurité des systèmes de paiement, qui lui sont conférées par l'article L. 721-20 " ;
 
 3° A l'article L. 612-19, la référence à l'article L. 142-9 est supprimée ;
+
+3° bis A l'article L. 612-24-1, les références à la directive (UE) 2022/2555 du Parlement européen et du Conseil du 14 décembre 2022 concernant des mesures destinées à assurer un niveau élevé commun de cybersécurité dans l'ensemble de l'Union, modifiant le règlement (UE) n° 910/2014 et la directive (UE) 2018/1972, et abrogeant la directive (UE) 2016/1148 (directive SRI 2) sont remplacées par les références aux dispositions applicables en métropole en application de la même directive ;
 
 4° Au dernier alinéa de l'article L. 612-26, les mots : " soit, pour les contrôles dans un Etat partie à l'accord sur l'Espace économique européen, en application de l'article L. 632-12, soit, pour les autres Etats " sont supprimés ;
 
@@ -103,3 +106,6 @@ b) A la deuxième phrase, les références au règlement (UE) 2019/1238 du Parle
 11° A l'article L. 612-44 :
 
 Le deuxième alinéa du I est remplacé par les dispositions suivantes : " L'Autorité de contrôle prudentiel et de résolution peut également transmettre aux commissaires aux comptes des personnes mentionnées au précédent alinéa, des FIA relevant des paragraphes 1,2 et 6 de la sous-section 2, du paragraphe 2 ou du sous-paragraphe 1 du paragraphe 1 de la sous-section 3, ou de la sous-section 4 de la section 2 du chapitre IV du titre Ier du livre II et de leurs sociétés de gestion les informations nécessaires à l'accomplissement de leur mission. "
+
+NOTA:
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

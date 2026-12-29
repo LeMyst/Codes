@@ -15,6 +15,7 @@ I. - Sous réserve des adaptations prévues au II et au III, sont applicables en
 | L. 621-9-1 | la loi n° 2010-1249 du 22 octobre 2010 |
 | L. 621-9-2 | l'ordonnance n° 2021-1735 du 22 décembre 2021 |
 | L. 621-9-3 | la loi n° 2003-706 du 1er août 2003 |
+| L. 621-9-4 | la loi n° 2026-1234 du 23 décembre 2026 |
 | L. 621-10 | la décision QPC n° 2017-646/647 du 21 juillet 2017 |
 | L. 621-10-1 | la loi n° 2013-672 du 26 juillet 2013 |
 | L. 621-10-2 | l'ordonnance n° 2024-936 du 15 octobre 2024 |
@@ -61,8 +62,13 @@ d) Au 19° du II, après les mots : " contribuant à sa définition ", le reste 
 
 e) Le dernier alinéa n'est pas applicable ;
 
+3° bis A l'article L. 621-9-4, la référence à la directive (UE) 2022/2555 du Parlement européen et du Conseil du 14 décembre 2022 concernant des mesures destinées à assurer un niveau élevé commun de cybersécurité dans l'ensemble de l'Union, modifiant le règlement (UE) n° 910/2014 et la directive (UE) 2018/1972, et abrogeant la directive (UE) 2016/1148 (directive SRI 2) est remplacée par les références aux dispositions applicables en métropole en application de la même directive ;
+
 4° A l'article L. 621-13-5, les mots : " et n'entrant pas dans le champ d'application des articles L. 532-16 à L. 532-22 " et les mots : " et n'entrent pas dans le champ d'application des articles L. 532-16 à L. 532-22 " sont supprimés ;
 
 4° bis. - A l'article L. 621-13-10, pour l'application du VI, les références aux procédures de sauvegarde, de redressement ou de liquidation judiciaire sont remplacées par les références aux dispositions applicables localement ayant le même objet ;
 
 5° Au III de l'article L. 621-14, les mots : " aux règlements européens, " sont supprimés.
+
+NOTA:
+Conformément au premier alinéa de l'article 69 de la loi n° 2026-1234 du 23 décembre 2026, ces dispositions, dans leur rédaction résultant du titre III de la loi précitée, entrent en vigueur le lendemain de la promulgation de ladite loi.

@@ -174,8 +174,6 @@ Liste des maisons de justice et du droit
 | Le Havre | Fécamp, Le Havre. |
 | Rouen | Elbeuf-sur-Seine, Canteleu, Rouen, Saint-Etienne-du-Rouvray. |
 | Cour d'appel de Toulouse |  |
-| Haute-Garonne |  |
-| Toulouse | Toulouse (Lalande), Toulouse (La Reynerie). |
 | Tarn |  |
 | Castres | Mazamet. |
 | Cour d'appel de Versailles |  |

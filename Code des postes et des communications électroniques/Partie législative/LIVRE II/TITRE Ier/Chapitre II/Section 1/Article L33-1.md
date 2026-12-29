@@ -2,7 +2,7 @@
 
 I. – L'établissement et l'exploitation des réseaux ouverts au public et la fourniture au public de services de communications électroniques sont libres sous réserve du respect de règles portant sur :
 
-a) Les conditions de permanence, de qualité, de disponibilité, de sécurité et d'intégrité du réseau et du service qui incluent des obligations de notification à l'autorité compétente des incidents de sécurité ayant eu un impact significatif sur leur fonctionnement ;
+a) Les conditions de permanence, de qualité, de disponibilité, de sécurité et d'intégrité du réseau et du service ;
 
 b) Les conditions de confidentialité et de neutralité au regard des messages transmis et des informations liées aux communications ;
 
@@ -48,7 +48,9 @@ Elle garantit les conditions de neutralité et de confidentialité mentionnées 
 
 q) La neutralité de l'internet, qui consiste à garantir l'accès à l'internet ouvert régi par le règlement (UE) 2015/2120 du Parlement européen et du Conseil du 25 novembre 2015 établissant des mesures relatives à l'accès à un internet ouvert et aux prix de détail pour les communications à l'intérieur de l'Union européenne réglementées et modifiant la directive 2002/22/ CE et le règlement (UE) n° 531/2012 ;
 
-Les fournisseurs de services de communications interpersonnelles non-fondés sur la numérotation ne sont concernés que par les règles énoncées aux a, b, c, e, f bis, g, k, l, n, n bis, n ter et o du présent I.
+r) Les prescriptions en matière de sécurité des systèmes d'information prévues par la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité.
+
+Les fournisseurs de services de communications interpersonnelles non-fondés sur la numérotation ne sont concernés que par les règles énoncées aux a, b, c, e, f bis, g, k, l, n, n bis, n ter, o et r du présent I.
 
 Un décret fixe les modalités d'application du présent article, notamment les informations visées aux n bis et n ter, et précise, en tant que de besoin, selon les différentes catégories de réseaux et de services, les règles mentionnées aux a à q.
 
@@ -74,7 +76,9 @@ VII.-1° Les dispositions du e du I sont applicables en Polynésie française, d
 
 2° Les dispositions du f bis du I sont applicables en Polynésie française et dans les îles Wallis et Futuna dans leur rédaction résultant de l'ordonnance n° 2021-650 du 26 mai 2021 précitée ;
 
-3° Les dispositions du f bis du I sont applicables en Nouvelle-Calédonie dans leur rédaction résultant de l'ordonnance n° 2021-650 du 26 mai 2021 précitée, sous réserve des compétences exercées par cette collectivité en application du statut qui la régit.
+3° Les dispositions du f bis du I sont applicables en Nouvelle-Calédonie dans leur rédaction résultant de l'ordonnance n° 2021-650 du 26 mai 2021 précitée, sous réserve des compétences exercées par cette collectivité en application du statut qui la régit ;
+
+4° Le r du I du présent article est applicable en Polynésie française, dans les îles Wallis et Futuna et en Nouvelle-Calédonie dans sa rédaction résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité.
 
 NOTA:
 Conformément au A du VIII de l’article 16 de la loi n° 2023-171 du 9 mars 2023, ces dispositions sont applicables aux produits mis sur le marché et aux services fournis après le 28 juin 2025. Se reporter aux B à E du même VIII.

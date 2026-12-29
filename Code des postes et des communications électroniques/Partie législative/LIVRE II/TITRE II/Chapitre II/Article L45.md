@@ -4,6 +4,8 @@ L'attribution et la gestion des noms de domaine rattachés à chaque domaine de 
 
 Le ministre chargé des communications électroniques désigne, par arrêté, l'office d'enregistrement de chaque domaine, après consultation publique, pour une durée fixée par voie réglementaire.
 
+Chaque office d'enregistrement est responsable du fonctionnement technique du domaine de premier niveau qui lui est attribué, dont l'exploitation de ses serveurs de noms de domaine, la maintenance de ses bases de données d'enregistrement et la distribution des fichiers de zone du domaine de premier niveau sur les serveurs de noms de domaine, qu'il effectue lui-même ces opérations ou qu'elles soient sous-traitées.
+
 Chaque office d'enregistrement établit chaque année un rapport d'activité, qu'il transmet au ministre chargé des communications électroniques.
 
 Le ministre chargé des communications électroniques veille au respect par les offices d'enregistrement des principes énoncés aux articles L. 45-1 à L. 45-6. En cas de méconnaissance par un office de ces dispositions ou d'incapacité financière ou technique à mener à bien ses missions, le ministre peut procéder au retrait de la désignation de cet office, après l'avoir mis à même de présenter ses observations.

@@ -8,7 +8,7 @@ Les dispositions du livre Ier mentionnées dans la colonne de gauche du tableau 
 | L. 110-1 | Résultant de l'ordonnance n° 2015-1341 |
 | L. 111-2 et L. 111-3 | Résultant de l'ordonnance n° 2015-1341 |
 | L. 112-1 à L. 112-3 | Résultant de l'ordonnance n° 2015-1341 |
-| L. 112-6 à L. 112-15 | Résultant de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique |
+| L. 112-6 à L. 112-15 | Résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité |
 | L. 113-4 | Résultant de l'ordonnance n° 2015-1341 |
 | L. 113-12 et L. 113-13 | Résultant de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l'action publique locale |
 | L. 114-1 à L. 114-5 | Résultant de l'ordonnance n° 2015-1341 |

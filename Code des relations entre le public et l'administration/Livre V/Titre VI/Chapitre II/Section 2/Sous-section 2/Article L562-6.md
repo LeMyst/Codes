@@ -10,8 +10,8 @@ Les dispositions du livre II mentionnées dans la colonne de gauche du tableau c
 | Titre Ier : |  |
 | L. 211-1 à L. 211-6 | Résultant de l'ordonnance n° 2015-1341 |
 | L. 212-1 | Résultant de la loi n° 2017-258 du 28 février 2017 relative à la sécurité publique |
-| L. 212-2 | Résultant de la loi n° 2018-778 du 10 septembre 2018 pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie |
-| L. 212-3 | Résultant de l'ordonnance n° 2015-1341 |
+| L. 212-2 | Résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité |
+| L. 212-3 | Résultant de la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité |
 | Titre II |  |
 | L. 221-1 | Résultant de l'ordonnance n° 2015-1341 |
 | L. 221-2, L. 221-3 et L. 221-7, en tant qu'elles concernent les décisions qui ne sont ni réglementaires ni individuelles et qui ne sont pas publiées au Journal officiel de la République française | Résultant de l'ordonnance n° 2015-1341 |

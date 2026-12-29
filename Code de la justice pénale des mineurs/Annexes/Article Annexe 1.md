@@ -74,6 +74,8 @@ La liste des quartiers pour mineurs prévue à l'article R. 124-9 est fixée com
 
 -quartier des mineurs du centre de semi-liberté de Maxéville (Meurthe-et-Moselle) ;
 
+- quartier des mineurs du centre pénitentiaire de Meaux-Chauconin-Neufmontiers (Seine-et-Marne) ;
+
 -quartier des mineurs du centre pénitentiaire de Metz (Moselle) ;
 
 -quartier des mineurs du centre pénitentiaire de Moulins-Yzeure (Allier) ;

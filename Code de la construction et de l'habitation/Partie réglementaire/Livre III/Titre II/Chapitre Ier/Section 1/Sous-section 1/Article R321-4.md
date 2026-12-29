@@ -2,7 +2,7 @@
 
 L'agence est gérée par un conseil d'administration.
 
-I.-Le conseil d'administration comprend trois collèges composés chacun des dix membres suivants :
+I. - Le conseil d'administration comprend trois collèges composés chacun des dix membres suivants :
 
 1. Collège des représentants de l'Etat et de ses établissements publics :
 
@@ -64,7 +64,9 @@ Des vice-présidents, au moins un par collège, sont élus pour la durée de leu
 
 Aucune délégation de pouvoir ni de signature ne peut être attribuée aux vice-présidents.
 
-II.-Le conseil d'administration est réuni, sur convocation de son président, au moins deux fois par an et, de plein droit, à la demande de la majorité des membres du conseil ou de l'un des ministres de tutelle, dans le mois suivant la demande.
+Les membres du conseil d'administration siègent valablement jusqu'à la désignation de leurs successeurs, qui intervient dans les six mois, à l'exclusion des membres du collège des représentants de l'Etat et de ses établissements publics mentionnés au 1).
+
+II. - Le conseil d'administration est réuni, sur convocation de son président, au moins deux fois par an et, de plein droit, à la demande de la majorité des membres du conseil ou de l'un des ministres de tutelle, dans le mois suivant la demande.
 
 L'ordre du jour des réunions est défini par l'autorité qui les convoque.
 

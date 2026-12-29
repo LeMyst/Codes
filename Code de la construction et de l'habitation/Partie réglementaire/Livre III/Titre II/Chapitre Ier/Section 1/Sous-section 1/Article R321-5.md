@@ -4,7 +4,7 @@ I. - Le conseil d'administration exerce notamment les attributions suivantes :
 
 1° Il vote le budget et approuve les comptes de l'agence ;
 
-2° Il arrête son règlement intérieur et délibère sur les moyens de fonctionnement que l'agence met à la disposition des commissions mentionnées à la présente sous-section ;
+2° Il arrête son règlement intérieur et délibère sur les moyens de fonctionnement que l'agence met à la disposition du comité et des commissions mentionnés à la présente sous-section ;
 
 3° Il établit le règlement général de l'agence, qui, une fois exécutoire, est publié au Journal officiel de la République française ;
 

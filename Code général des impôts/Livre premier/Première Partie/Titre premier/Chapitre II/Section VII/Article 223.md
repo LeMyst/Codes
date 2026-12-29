@@ -1,6 +1,6 @@
 # Article 223
 
-1. Les personnes morales et associations passibles de l'impôt sur les sociétés sont tenues de souscrire les déclarations prévues pour l'assiette de l'impôt sur le revenu en ce qui concerne les bénéfices industriels et commerciaux (régime de l'imposition d'après le bénéfice réel ou d'après le régime simplifié.
+1. Les personnes morales et associations passibles de l'impôt sur les sociétés sont tenues de souscrire les déclarations prévues pour l'assiette de l'impôt sur le revenu en ce qui concerne les bénéfices industriels et commerciaux (régime de l'imposition d'après le bénéfice réel ou d'après le régime simplifié).
 
 Toutefois, la déclaration du bénéfice ou du déficit est faite dans les trois mois de la clôture de l'exercice. Si l'exercice est clos le 31 décembre ou si aucun exercice n'est clos au cours d'une année, la déclaration est à déposer au plus tard le deuxième jour ouvré suivant le 1er mai.
 

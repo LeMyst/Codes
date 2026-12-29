@@ -5,4 +5,6 @@ Des lois pourront étendre le champ d'application de l'organisation de la sécur
 Restent soumises au régime résultant de leur statut actuel les professions agricoles et forestières.
 
 NOTA:
+Conformément à l’article 6 de l’ordonnance n° 2026-648 du 22 juillet 2026, le présent article, en ce qu'il rend applicable l'article L. 160-3 du code de la sécurité sociale, entre en vigueur à une date fixée par décret et au plus tard à compter du 1<sup>er</sup> janvier 2027.
+
 Conformément à l’article 7 de l’ordonnance n° 2026-648 du 22 juillet 2026, ces dispositions, dans leur rédaction résultant de ladite ordonnance, entrent en vigueur immédiatement, soit le 23 juillet 2026.

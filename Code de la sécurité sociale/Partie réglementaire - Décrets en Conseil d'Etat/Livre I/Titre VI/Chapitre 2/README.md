@@ -6,6 +6,7 @@
 - [Section 2 : Chirurgiens-dentistes, sages-femmes et auxiliaires médicaux](Section%202/README.md)
 - [Section 3 : Biologiste responsable et biologistes-coresponsables](Section%203/README.md)
 - [Section 4 : Pharmaciens, entreprises pharmaceutiques, médecins autorisés à exercer la propharmacie](Section%204/README.md)
+- [Section 4 bis : Représentativité des syndicats professionnels des entreprises du médicament et conditions de conclusion de l'accord-cadre](Section%204%20bis/README.md)
 - [Section 5 : Etablissements de santé](Section%205/README.md)
 - [Section 6 : Actions expérimentales](Section%206/README.md)
 - [Section 7 : Tarification des soins et agrément des appareils.](Section%207/README.md)

@@ -6,3 +6,4 @@
 - [Section 4 : Priorité d'appel dans les zones non interconnectées](Section%204/README.md)
 - [Section 5 : Acquisition de services de flexibilité et de services auxiliaires](Section%205/README.md)
 - [Section 6 : Plan de développement de réseau](Section%206/README.md)
+- [Section 7 : L'agrément et l'assermentation des agents des gestionnaires des réseaux publics de distribution d'électricité](Section%207/README.md)

@@ -34,7 +34,7 @@ III. - Dans le domaine de la gestion des milieux aquatiques et de prévention de
 
 3° Le recensement des digues existantes, l'identification des autres ouvrages ou infrastructures susceptibles de contribuer à la prévention des inondations conformément au II de l'article L. 566-12-1 du code de l'environnement et à la définition de systèmes d'endiguement et d'aménagements hydrauliques, au sens des articles R. 562-13 et R. 562-18 du même code, qui sont susceptibles d'être constitués à partir de ces ouvrages et infrastructures ;
 
-4° La mise en cohérence entre, d'une part, les actions de prévention des inondations décidées dans le cadre de l'exercice de la compétence de gestion des milieux aquatiques et de prévention des inondations définie au I bis de l'article L. 211-7 du code de l'environnement et, d'autre part, les autres actions concourant à la gestion des risques d'inondation conformément aux articles L. 566-2 et L. 566-8 du même code.
+4° La mise en cohérence entre, d'une part, les actions de prévention des inondations décidées dans le cadre de l'exercice de la compétence de gestion des milieux aquatiques et de prévention des inondations définie au I bis de l'article L. 211-7 du code de l'environnement et, d'autre part, les autres actions concourant à la gestion des risques d'inondation conformément à l'article L. 566-2 du même code.
 
 IV. - Dans le domaine de la voirie, qui, au sens de la présente section, comprend les chaussées, trottoirs, pistes cyclables, équipements routiers ouverts à la circulation publique et ouvrages d'art, l'assistance technique porte sur :
 

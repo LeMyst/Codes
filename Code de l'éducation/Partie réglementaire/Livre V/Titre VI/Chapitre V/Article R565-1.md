@@ -9,10 +9,10 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
 | R. 511-12-1 | Résultant du décret n° 2025-609 du 1er juillet 2025 |
 | R. 511-13 | Résultant du décret n° 2026-637 du 16 juillet 2026 |
 | R. 511-13-1 | Résultant du décret n° 2019-906 du 30 août 2019 |
-| R. 511-14 | Résultant du décret n° 2023-782 du 16 août 2023 |
+| R. 511-14 | Résultant du décret n° 2026-1280 du 26 décembre 2026 |
 | R. 511-19-1 | Résultant du décret n° 2011-728 du 24 juin 2011 |
 | R. 511-20 | Résultant du décret n° 2009-553 du 15 mai 2009 |
-| R. 511-20-1 | Résultant du décret n° 2023-782 du 16 août 2023 |
+| R. 511-20-1 | Résultant du décret n° 2026-1280 du 26 décembre 2026 |
 | R. 511-21 et R. 511-22 | Résultant du décret n° 2016-1228 du 16 septembre 2016 |
 | R. 511-26 | Résultant du décret n° 2023-782 du 16 août 2023 |
 | R. 511-27<br>R. 511-49<br>R. 511-53<br>R. 511-74 et R. 511-75<br>R. 552-2 | Résultant du décret n° 2009-553 du 15 mai 2009 |
@@ -46,4 +46,4 @@ c) Le 4° est complété par les mots : “ ou, à défaut, pour les collèges, 
 7° Aux articles R. 511-74 et R. 511-75, les mots : “ et privés sous contrat ” sont supprimés.
 
 NOTA:
-Conformément à l'article 3 du décret n° 2026-637 du 16 juillet 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux procédures disciplinaires engagées à raison de faits commis à compter de la prochaine rentrée scolaire.
+Conformément au I de l'article 7 du décret n° 2026-1280 du 26 décembre 2026, les procédures disciplinaires en cours, à la date de publication du décret précité, demeurent régies par les dispositions antérieurement applicables.

@@ -7,3 +7,5 @@ Toutefois, les opérateurs d'importance vitale qui gèrent exclusivement un éta
 Le ministre coordonnateur ou le préfet de département, selon le cas, notifie à l'opérateur son intention de le désigner comme opérateur d'importance vitale. L'opérateur dispose, pour présenter ses observations, d'un délai de deux mois à compter de la notification.
 
 Les arrêtés mentionnés au présent article ne sont pas publiés. Ils sont notifiés aux opérateurs d'importance vitale intéressés ainsi qu'à toutes les autorités administratives qui ont à en connaître. En application des articles L311-5 et suivants du code des relations entre le public et l'administration, ils ne sont pas communicables.
+
+Dans le cas prévu au dernier alinéa de l'article L. 1332-1, le ministre coordonnateur ou le préfet de département, selon le cas, informe sans délai la personne publique par tout moyen permettant de conférer date certaine à sa réception et dans le respect du secret de la défense nationale.

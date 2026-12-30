@@ -14,10 +14,10 @@ III. – Les fonds d'entraide sont destinés à :
 
 1° Couvrir les besoins occasionnels des cercles et des foyers sous la forme de prêt, d'avance de trésorerie ou d'allocation exceptionnelle ;
 
-2° Constituer les fonds propres initiaux lors de la création d'un organisme ;
+2° Constituer les fonds propres initiaux lors de la création d'un cercle ou foyer ;
 
-3° Financer les dépenses d'intérêt général de cohésion, à caractère socioculturel et de loisirs ainsi que les programmes communs d'investissement des organismes.
+3° Financer les dépenses d'intérêt général de cohésion, à caractère socioculturel et de loisirs ainsi que les programmes communs d'investissement des cercles et foyers.
 
 IV. – Les règles relatives à la constitution et au fonctionnement des fonds d'entraide sont fixées par instructions ministérielles.
 
-V. – Un cercle peut être désigné par l'autorité de tutelle pour recevoir et gérer les fonds d'entraide pour l'ensemble des cercles et des foyers d'une armée, des cercles et foyers interarmées ou des cercles et foyers de la gendarmerie.
+V. – Un cercle peut être désigné par l'autorité de tutelle pour recevoir et gérer les fonds d'entraide pour l'ensemble des cercles et des foyers d'une armée ou des cercles et foyers interarmées.

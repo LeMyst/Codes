@@ -18,7 +18,9 @@ Le directeur général dirige l'établissement dans le cadre des orientations d�
 
 8° Il pourvoit aux emplois et gère le personnel de l'établissement ;
 
-9° Il prépare le rapport annuel d'activité de l'établissement.
+9° Il prépare le rapport annuel d'activité de l'établissement ;
+
+10° Il peut, en qualité d'autorité administrative au sens de l'article L. 1339-2, faire usage de la mesure prévue au I du même article après accord du ministre de la défense, dans les conditions mentionnées aux articles R. 1339-8 à R. 1339-12.
 
 Par délégation du conseil d'administration, le directeur général peut conclure des transactions.
 

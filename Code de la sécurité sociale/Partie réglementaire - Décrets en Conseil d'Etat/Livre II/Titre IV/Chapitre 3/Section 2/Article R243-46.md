@@ -1,8 +1,8 @@
 # Article R243-46
 
-L'organisme chargé du recouvrement des cotisations demande l'inscription de son privilège dans le registre visé à l'article R. 521-1 du code de commerce, selon les modalités prévues aux articles R. 521-1 et suivants du même code, sous réserve des dispositions de la présente section.
+La durée des privilèges mentionnés aux articles L. 133-4-13 et L. 243-4 est de quatre ans.
 
-Pour les entreprises dont le siège social ou le principal établissement n'est pas situé sur le territoire métropolitain, l'inscription est effectuée au greffe du tribunal de commerce de Paris, en ce qui concerne les créances nées du fonctionnement de ces entreprises sur ce territoire.
+Cette durée court à compter de la date limite de paiement des sommes dues à l'organisme créancier ou, lorsque la créance a été constatée à l'occasion d'un contrôle réalisé en application des dispositions de l'article L. 243-7, à compter de la date de notification de l'avertissement ou de la mise en demeure prévus à l'article L. 244-2.
 
 NOTA:
-Conformément au I de l'article 15 du décret n° 2021-1887 du 29 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2023.
+Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.

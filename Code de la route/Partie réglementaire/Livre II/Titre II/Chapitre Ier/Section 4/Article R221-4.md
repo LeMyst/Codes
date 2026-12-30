@@ -30,6 +30,8 @@ Véhicules mentionnés à l'alinéa précédent attelés d'une remorque lorsque 
 
 Mêmes véhicules attelés d'une remorque lorsque le poids total autorisé en charge (PTAC) de la remorque est supérieur à 750 kilogrammes, sous réserve que la somme des poids totaux autorisés en charge (PTAC) du véhicule tracteur et de la remorque de l'ensemble n'excède pas 4 250 kilogrammes.
 
+Véhicules alimentés totalement ou partiellement par des carburants de substitution, au sens du IV de l'article R. 312-4, à l'exception des autocaravanes, dont le poids total autorisé en charge (PTAC) excède 3 500 kilogrammes sans dépasser 4 250 kilogrammes. Ces véhicules peuvent être attelés à une remorque, sous réserve que la somme des poids totaux autorisés en charge (PTAC) du véhicule tracteur et de la remorque de l'ensemble n'excède pas 5 000 kilogrammes.
+
 Catégorie C1 :
 
 Véhicules automobiles autres que ceux de la catégorie D et D1 dont le poids total autorisé en charge (PTAC) est supérieur à 3 500 kilogrammes sans excéder 7 500 kilogrammes et qui sont conçus et construits pour le transport de huit passagers au plus outre le conducteur.
@@ -57,6 +59,8 @@ Aux véhicules de cette catégorie peut être attelée une remorque dont le poid
 Catégorie BE :
 
 Véhicules relevant de la catégorie B auxquels est attelée une remorque ou une semi-remorque qui a un poids total autorisé en charge (PTAC) n'excédant pas 3 500 kilogrammes lorsque l'ensemble formé par le véhicule tracteur et la remorque ne relève pas de la catégorie B.
+
+Ensemble de véhicules couplés composé d'un véhicule à moteur alimenté totalement ou partiellement par des carburants de substitution, au sens du IV de l'article R. 312-4, dont le poids total autorisé en charge (PTAC) excède 3 500 kilogrammes sans dépasser 4 250 kilogrammes en tant que véhicule tracteur, auquel est attelée une remorque ou une semi-remorque qui a un poids total autorisé en charge (PTAC) n'excédant pas 3 500 kilogrammes.
 
 Catégorie C1E :
 

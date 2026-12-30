@@ -8,6 +8,8 @@ L'infirmier mentionne sur ses feuilles d'ordonnance et sur ses autres documents 
 
 3° Sa situation vis-à-vis des organismes d'assurance-maladie ;
 
-4° Son adhésion à une association agréée prévue à l'article 371M du code général des impôts.
+4° S'il exerce en pratique avancée, sa qualité d'infirmier en pratique avancée ainsi que son ou ses domaines d'intervention ;
+
+5° Son adhésion à une association agréée prévue à l'article 371M du code général des impôts, le cas échéant.
 
 Il peut également mentionner ses titres, diplômes et fonctions lorsqu'ils ont été reconnus par le conseil national de l'ordre, les distinctions honorifiques reconnues par la République français ainsi que toute autre indication en tenant compte des recommandations émises en la matière par le conseil national.

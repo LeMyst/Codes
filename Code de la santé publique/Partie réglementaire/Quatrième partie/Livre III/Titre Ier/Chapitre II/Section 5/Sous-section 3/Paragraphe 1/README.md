@@ -8,6 +8,7 @@
 - [Article R4312-71](Article%20R4312-71.md)
 - [Article R4312-72](Article%20R4312-72.md)
 - [Article R4312-73](Article%20R4312-73.md)
+- [Article R4312-73-1](Article%20R4312-73-1.md)
 - [Article R4312-74](Article%20R4312-74.md)
 - [Article R4312-75](Article%20R4312-75.md)
 - [Article R4312-76](Article%20R4312-76.md)

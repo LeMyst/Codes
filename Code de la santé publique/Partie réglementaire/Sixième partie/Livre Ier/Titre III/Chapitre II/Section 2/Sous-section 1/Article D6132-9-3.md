@@ -1,6 +1,6 @@
 # Article D6132-9-3
 
-I.-La commission médicale de groupement comprend, avec voix délibérative :
+I. - La commission médicale de groupement comprend, avec voix délibérative :
 
 1° Les présidents des commissions médicales d'établissement des établissements parties au groupement ;
 
@@ -12,13 +12,13 @@ I.-La commission médicale de groupement comprend, avec voix délibérative :
 
 La durée du mandat des membres mentionnés au 4° est de quatre ans.
 
-II.-Elle comprend également, avec voix consultative :
+II. - Elle comprend également, avec voix consultative :
 
 1° Le président du comité stratégique et les directeurs des établissements parties au groupement ou leur représentant ;
 
 2° Le président de la commission des soins infirmiers, de rééducation et médico-techniques du groupement hospitalier de territoire ;
 
-3° Les directeurs d'unité de formation et de recherche de médecine ou le président du comité de coordination de l'enseignement médical et, le cas échéant, le directeur d'unité de formation et de recherche de pharmacie et le directeur d'unité de formation et de recherche d'odontologie, si un centre hospitalier universitaire est partie au groupement ;
+3° Les directeurs d'unité de formation et de recherche de médecine ou le président du comité de coordination de l'enseignement médical et, le cas échéant, le directeur d'unité de formation et de recherche de pharmacie, le directeur d'unité de formation et de recherche d'odontologie et le directeur d'unité de formation et de recherche en maïeutique ou de l'une des composantes qui assurent ces formations au sens de l'article L. 713-4 du code de l'éducation, si un centre hospitalier universitaire est partie au groupement ;
 
 4° Un représentant des coordonnateurs de la gestion des risques associés aux soins mentionnés à l'article R. 6111-4, désigné par le directeur de l'établissement support ;
 
@@ -26,9 +26,6 @@ II.-Elle comprend également, avec voix consultative :
 
 La convention constitutive peut prévoir la présence, avec voix consultative, d'autres personnes exerçant des fonctions dans les établissements parties au groupement, dans une proportion qui ne peut dépasser dix pour cent du nombre total des membres de la commission.
 
-III.-Lorsqu'un hôpital des armées est associé au groupement hospitalier de territoire, la commission médicale de groupement comprend les personnels occupant des fonctions équivalentes ou des représentants des mêmes personnels désignés au sein des instances équivalentes à celles mentionnées aux I et II pour les établissements parties.
+III. - Lorsqu'un hôpital des armées est associé au groupement hospitalier de territoire, la commission médicale de groupement comprend les personnels occupant des fonctions équivalentes ou des représentants des mêmes personnels désignés au sein des instances équivalentes à celles mentionnées aux I et II pour les établissements parties.
 
-IV.-La commission médicale de groupement peut désigner, en concertation avec le président du comité stratégique, au plus cinq invités représentant des partenaires extérieurs coopérant avec le groupement ou avec les établissements parties dans la mise en œuvre d'actions de santé publique sur le territoire. Ces invités peuvent être permanents. Ils peuvent assister avec voix consultative aux séances de la commission médicale de groupement.
-
-NOTA:
-Conformément à l'article 7 du décret n° 2021-675 du 27 mai 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
+IV. - La commission médicale de groupement peut désigner, en concertation avec le président du comité stratégique, au plus cinq invités représentant des partenaires extérieurs coopérant avec le groupement ou avec les établissements parties dans la mise en œuvre d'actions de santé publique sur le territoire. Ces invités peuvent être permanents. Ils peuvent assister avec voix consultative aux séances de la commission médicale de groupement.

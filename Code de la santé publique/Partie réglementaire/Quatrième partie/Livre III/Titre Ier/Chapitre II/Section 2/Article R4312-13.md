@@ -6,6 +6,8 @@ Cette information est relative aux soins, moyens et techniques mis en œuvre, à
 
 L'information donnée par l'infirmier est loyale, adaptée et intelligible. Il tient compte de la personnalité du patient et veille à la compréhension des informations communiquées.
 
+L'information est délivrée dans les conditions de l'article L. 1111-2.
+
 Seules l'urgence ou l'impossibilité peuvent dispenser l'infirmier de son devoir d'information.
 
 La volonté de la personne de ne pas être informée doit être respectée.

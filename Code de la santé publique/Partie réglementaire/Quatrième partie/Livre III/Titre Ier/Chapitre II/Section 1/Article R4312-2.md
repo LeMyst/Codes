@@ -1,3 +1,3 @@
 # Article R4312-2
 
-Tout infirmier, lors de son inscription au tableau, doit affirmer devant le conseil départemental de l'ordre qu'il a eu connaissance du présent code de déontologie et s'engager sous serment et par écrit à le respecter.
+Tout infirmier, lors de son inscription au tableau, déclare sous serment et par écrit devant le conseil départemental ou interdépartemental dont il relève qu'il a pris connaissance du présent code de déontologie et qu'il s'engage à le respecter.

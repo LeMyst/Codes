@@ -1,6 +1,6 @@
 # Article D6132-13-3
 
-I.-La commission médicale unifiée de groupement comprend :
+I. - La commission médicale unifiée de groupement comprend :
 
 1° Des représentants élus des chefs de pôle d'activités cliniques et médico-techniques des établissements parties au groupement ;
 
@@ -16,11 +16,11 @@ I.-La commission médicale unifiée de groupement comprend :
 
 7° Des représentants des internes comprenant au moins un représentant pour les internes de médecine générale, un représentant pour les internes de médecine des autres spécialités, un représentant pour les internes de pharmacie et un représentant pour les internes en odontologie ;
 
-8° Un représentant des étudiants hospitaliers en second cycle des études de maïeutique, lorsque la structure de formation en maïeutique est rattachée à un centre hospitalier partie au groupement ;
+8° Un représentant des étudiants hospitaliers en maïeutique ;
 
 9° Des représentants élus des personnels enseignants et hospitaliers titulaires, lorsqu'un centre hospitalier et universitaire est partie au groupement.
 
-II.-Assistent en outre avec voix consultative :
+II. - Assistent en outre avec voix consultative :
 
 1° Le président du comité stratégique ainsi que les directeurs des autres établissements parties ou leurs représentants ;
 
@@ -32,15 +32,12 @@ II.-Assistent en outre avec voix consultative :
 
 5° Un représentant des pharmaciens hospitaliers désigné par le président du comité stratégique ;
 
-6° Les directeurs d'unité de formation et de recherche de médecine ou le président du comité de coordination de l'enseignement médical et, le cas échéant, le directeur d'unité de formation et de recherche de pharmacie et le directeur d'unité de formation et de recherche d'odontologie, si un centre hospitalier universitaire est partie au groupement ;
+6° Les directeurs d'unité de formation et de recherche de médecine ou le président du comité de coordination de l'enseignement médical et, le cas échéant, le directeur d'unité de formation et de recherche de pharmacie, le directeur d'unité de formation et de recherche d'odontologie et le directeur d'unité de formation et de recherche de maïeutique ou de l'une des composantes qui assurent ces formations au sens de l'article L. 713-4 du code de l'éducation, si un centre hospitalier universitaire est partie au groupement ;
 
 7° Un représentant des coordonnateurs de la gestion des risques associés aux soins mentionnés à l'article R. 6111-4, désigné par le directeur de l'établissement support ;
 
 8° Un professionnel médical représentant, le cas échéant, les communautés psychiatriques de territoire, désigné par elles.
 
-III.-La commission médicale unifiée de groupement peut désigner, en concertation avec le président du comité stratégique, au plus cinq invités représentant des partenaires extérieurs coopérant avec le groupement ou avec les établissements parties dans la mise en œuvre d'actions de santé publique sur le territoire. Ces invités peuvent être permanents. Ils peuvent assister avec voix consultative aux séances de la commission médicale de groupement.
+III. - La commission médicale unifiée de groupement peut désigner, en concertation avec le président du comité stratégique, au plus cinq invités représentant des partenaires extérieurs coopérant avec le groupement ou avec les établissements parties dans la mise en œuvre d'actions de santé publique sur le territoire. Ces invités peuvent être permanents. Ils peuvent assister avec voix consultative aux séances de la commission médicale de groupement.
 
-IV.-La durée du mandat des membres élus est de quatre ans. Le mandat est renouvelable.
-
-NOTA:
-Conformément à l'article 7 du décret n° 2021-675 du 27 mai 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
+IV. - La durée du mandat des membres élus est de quatre ans. Le mandat est renouvelable.

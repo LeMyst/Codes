@@ -1,3 +1,5 @@
 # Article R2212-4
 
-Les établissements publics définis aux articles L. 6132-1, L. 6132-2, L. 6141-1, L. 6141-2 et L. 6147-3 qui disposent de lits ou de places autorisés en gynécologie-obstétrique ou en chirurgie ne peuvent refuser de pratiquer des interruptions volontaires de grossesse.
+Pour pratiquer les interruptions volontaires de grossesse, les établissements de santé doivent être autorisés en gynécologie-obstétrique, en chirurgie ou en médecine.
+
+Pour les établissements de santé non autorisés en gynécologie-obstétrique ou en chirurgie mais autorisés en médecine, les conditions de réalisation applicables aux interruptions volontaires de grossesse sont celles prévues à la section 3 du présent chapitre.

@@ -1,3 +1,5 @@
 # Article R4312-16
 
+L'infirmier appelé à donner des soins à un mineur ou à un majeur faisant l'objet d'une mesure de protection juridique avec représentation relative à la personne s'efforce, sous réserve des dispositions de l'article L. 1111-5-1, de prévenir ses parents ou son représentant légal ou la personne chargée de la mesure de protection juridique et d'obtenir, selon le cas, leur consentement ou autorisation. La personne en charge de la mesure de représentation relative à la personne tient compte de l'avis du patient qu'elle représente. Sauf urgence, en cas de désaccord entre le majeur protégé et la personne chargée de sa protection, le juge autorise l'une ou l'autre à prendre la décision. En cas d'urgence, même lorsque les personnes mentionnées à la première phrase ne peuvent être jointes, l'infirmier donne les soins nécessaires.
+
 Le consentement du mineur ou du majeur faisant l'objet d'une mesure de protection juridique avec représentation relative à la personne doit être obtenu s'il est apte à exprimer sa volonté et à participer à la décision, au besoin avec l'assistance de la personne chargée de la mesure.

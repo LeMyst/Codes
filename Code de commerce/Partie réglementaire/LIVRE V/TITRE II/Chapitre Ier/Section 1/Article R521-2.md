@@ -28,7 +28,7 @@ Le registre régi par le présent chapitre assure la publicité :
 
 13° Du privilège du Trésor ;
 
-14° Des privilèges de la sécurité sociale et des régimes complémentaires prévus à l'article L. 243-5 du code de la sécurité sociale ;
+14° (Abrogé) ;
 
 15° Des warrants agricoles ;
 
@@ -37,3 +37,6 @@ Le registre régi par le présent chapitre assure la publicité :
 17° Des saisies pénales de fonds de commerce ;
 
 18° Des arrêtés pris en application des articles L. 184-1 ou L. 511-11 du code de la construction et de l'habitation portant sur un immeuble dans lequel est exploité un fonds de commerce à des fins d'hébergement.
+
+NOTA:
+Se reporter aux modalités d'application prévues par l'article 4 du décret n° 2026-1291 du 26 décembre 2026.

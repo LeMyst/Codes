@@ -1,8 +1,8 @@
 # Article R20-44-12
 
-L'agence est administrée par un conseil d'administration de dix-huit membres :
+L'agence est administrée par un conseil d'administration de vingt membres :
 
--six personnalités choisies en raison de leur compétence, dont le président ;
+-sept personnalités choisies en raison de leur compétence, dont le président ;
 
 -un représentant du ministre de la défense ;
 
@@ -23,6 +23,8 @@ L'agence est administrée par un conseil d'administration de dix-huit membres :
 -un représentant du ministre chargé des départements et territoires d'outre-mer ;
 
 -un représentant du ministre chargé de la communication ;
+
+-un représentant de l'Agence nationale de la sécurité des systèmes d'information ;
 
 -un représentant de l'Autorité de régulation de la communication audiovisuelle et numérique ;
 

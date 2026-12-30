@@ -20,6 +20,10 @@ Pour l'application des dispositions énumérées aux articles R. 288-1 et D. 288
 
 7° Les références aux dispositions du titre Ier du livre III du présent code sont supprimées ;
 
+7° bis A L'article R. 213-21 est ainsi rédigé :
+
+“Art. R. 213-21. - Les dispositifs mentionnés au I de l'article L. 213-2 qui constituent des matériels de guerre de la catégorie A2 sont conservés, lorsqu'ils ne sont pas utilisés, dans les conditions prévues à l'article R. 2337-1 du code de la défense. Les autres dispositifs qui constituent des armes sont conservés, lorsqu'ils ne sont pas utilisés, dans des coffres-forts ou des armoires fortes scellés dans les murs ou dans des chambres fortes. Ces locaux de stockage sont équipés d'un système d'alarme sonore audible sur la voie publique et relié à un service de télésurveillance.” ;
+
 7° bis Aux articles R. 224-1 et R. 224-2, la référence à l'article L. 264-1 du code de l'action sociale et des familles est remplacée par la référence à la réglementation applicable localement ;
 
 8° A l'article R. 252-7, les mots : " Dans chaque département " sont remplacés par les mots : " Dans les Terres australes et antarctiques françaises " ;

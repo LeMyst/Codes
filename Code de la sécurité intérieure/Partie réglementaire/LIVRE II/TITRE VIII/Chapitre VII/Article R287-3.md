@@ -28,6 +28,10 @@ Pour l'application des dispositions énumérées aux articles R. 287-1 et D. 287
 
 9° A l'article R. 211-24, les mots : " notamment quand il s'agit des manifestations sportives mentionnées à l'article D. 331-1 du code du sport, " sont supprimés ;
 
+9° bis A L'article R. 213-21 est ainsi rédigé :
+
+“Art. R. 213-21. - Les dispositifs mentionnés au I de l'article L. 213-2 qui constituent des matériels de guerre de la catégorie A2 sont conservés, lorsqu'ils ne sont pas utilisés, dans les conditions prévues à l'article R. 2337-1 du code de la défense. Les autres dispositifs qui constituent des armes sont conservés, lorsqu'ils ne sont pas utilisés, dans des coffres-forts ou des armoires fortes scellés dans les murs ou dans des chambres fortes. Ces locaux de stockage sont équipés d'un système d'alarme sonore audible sur la voie publique et relié à un service de télésurveillance.” ;
+
 9° bis Aux articles R. 224-1 et R. 224-2, la référence à l'article L. 264-1 du code de l'action sociale et des familles est remplacée par la référence à la réglementation applicable localement ;
 
 9° ter A.-A l'article R. 236-32, la référence à l'article D. 98-8 du code des postes et des communications électroniques est remplacée par la référence aux dispositions ayant le même objet applicables localement ;

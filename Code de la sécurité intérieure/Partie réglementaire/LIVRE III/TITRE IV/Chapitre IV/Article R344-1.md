@@ -155,7 +155,8 @@ Outre celles des sections 1 et 2 du présent chapitre, sont applicables en Polyn
 | R. 313-55 | Résultant du décret n° 2025-894 du 5 septembre 2025 |
 | R. 314-1, R. 314-2 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
 | R. 314-3 | Résultant du décret n° 2017-909 du 9 mai 2017 |
-| R. 314-4 et R. 314-5 | Résultant du décret n° 2018-542 du 29 juin 2018 |
+| R. 314-4 | Résultant du décret n° 2018-542 du 29 juin 2018 |
+| R. 314-5 | Résultant du décret n° 2026-1259 du 26 décembre 2026 relatif à la mise en œuvre, par les opérateurs d'importance vitale, de dispositifs de protection contre les menaces résultant d'aéronefs circulant sans personne à bord |
 | R. 314-6 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
 | R. 314-7 | Résultant du décret n° 2018-542 du 29 juin 2018 |
 | R. 314-8 | Résultant du décret n° 2026-1175 du 14 décembre 2026 |

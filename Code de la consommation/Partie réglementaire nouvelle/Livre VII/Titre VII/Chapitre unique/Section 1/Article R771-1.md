@@ -5,14 +5,21 @@ Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations 
 | ARTICLES APPLICABLES | DANS LEUR REDACTION |
 | -- | -- |
 | R. 711-2 | Résultant du décret n° 2016-884 du 29 juin 2016 |
-| R. 712-2 à R. 712-11 | Résultant du décret n° 2016-884 du 29 juin 2016 |
+| R. 712-2 à R. 712-8 | Résultant du décret n° 2016-884 du 29 juin 2016 |
+| R. 712-9 | Résultant du décret n° 2026-1272 du 26 décembre 2026 |
+| R. 712-10 et R. 712-11 | Résultant du décret n° 2016-884 du 29 juin 2016 |
 | R. 712-12 | Résultant du décret n° 2017-896 du 9 mai 2017 |
-| R. 712-13 à R. 712-19 | Résultant du décret n° 2016-884 du 29 juin 2016 |
+| R. 712-13 à R. 712-15 | Résultant du décret n° 2016-884 du 29 juin 2016 |
+| R. 712-15-1 | Résultant du décret n° 2026-1272 du 26 décembre 2026 |
+| R. 712-16 et R. 712-17 | Résultant du décret n° 2016-884 du 29 juin 2016 |
+| R. 712-18 et R. 712-19 | Résultant du décret n° 2026-1272 du 26 décembre 2026 |
 | R. 713-2 | Résultant du décret n° 2020-1452 du 27 novembre 2020 |
 | R. 713-3 | Résultant du décret n° 2016-884 du 29 juin 2016 |
 | Article R. 713-4 | Décret n° 2026-683 du 27 juillet 2026 |
 | Articles R. 713-5 à R. 713-11 | Résultant du décret n° 2016-884 du 29 juin 2016 |
-| R. 721-1 à R. 721-5 | Résultant du décret n° 2016-884 du 29 juin 2016 |
+| R. 721-1 | Résultant du décret n° 2016-884 du 29 juin 2016 |
+| R. 721-2 | Résultant du décret n° 2026-1272 du 26 décembre 2026 |
+| R. 721-3 à R. 721-5 | Résultant du décret n° 2016-884 du 29 juin 2016 |
 | R. 721-6 | Résultant du décret n° 2026-96 du 16 février 2026 |
 | R. 722-1 à l'exception de son dernier alinéa et R. 722-2 à R. 722-4 | Résultant du décret n° 2016-884 du 29 juin 2016 |
 | R. 722-5 | Résultant du décret n° 2017-896 du 9 mai 2017 |
@@ -58,6 +65,3 @@ Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations 
 | R. 761-1 | Résultant du décret n° 2016-884 du 29 juin 2016 |
 
 .
-
-NOTA:
-Conformément au 1° de l'article 21 du décret n° 2026-683 du 27 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> octobre 2026.

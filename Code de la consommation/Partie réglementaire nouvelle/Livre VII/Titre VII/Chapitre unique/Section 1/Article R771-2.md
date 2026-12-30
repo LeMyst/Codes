@@ -4,7 +4,7 @@ Pour l'application de l'article R. 771-1 :
 
 1° A l'article R. 712-5, les références aux dispositions de l'article L. 811-1 sont remplacées par les références à des dispositions applicables localement ayant le même objet ;
 
-2° Aux articles R. 712-6, R. 712-20 et R. 722-1, les références à la caisse d'allocations familiales ou à la caisse de mutualité sociale agricole sont remplacées par les références à des dispositions applicables localement ayant le même objet ;
+2° Aux articles R. 712-6, R. 712-15-1, R. 712-20 et R. 722-1, les références au fonds de solidarité logement et à la caisse d'allocations familiales ou à la caisse de mutualité sociale agricole sont remplacées par les références au fonds de solidarité logement et à des dispositions applicables localement ayant le même objet ;
 
 2° bis Pour l'application des articles R. 721-6, R. 722-6 et R. 724-5, le directeur des services de greffe judiciaires du tribunal de première instance est chargé de la procédure de saisie des rémunérations ;
 
@@ -27,6 +27,3 @@ Pour l'application de l'article R. 771-1 :
 11° Les dispositions relatives aux ventes d'immeubles, aux saisies immobilières, au juge chargé des saisies immobilières et au prix d'un immeuble ne sont pas applicables ;
 
 12° Pour l'application de l'article R. 752-2, les mots : “ la Banque de France ” sont remplacés par les mots : “ l'Institut d'émission d'outre-mer ”.
-
-NOTA:
-Conformément au I de l'article 6 du décret n° 2025-125 du 12 février 2025, ces dispositions entrent en vigueur le 1er juillet 2025.

@@ -5,3 +5,4 @@
 - [Chapitre III : Réalisation des actions de formation](Chapitre%20III/README.md)
 - [Chapitre IV : Sanctions financières](Chapitre%20IV/README.md)
 - [Chapitre V : Dispositions pénales](Chapitre%20V/README.md)
+- [Chapitre VI : Sanctions administratives](Chapitre%20VI/README.md)

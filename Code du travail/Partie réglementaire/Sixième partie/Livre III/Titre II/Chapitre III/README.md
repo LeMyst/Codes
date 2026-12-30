@@ -11,3 +11,4 @@
 - [Section 7 : Modalités d'alimentation supplémentaire du compte personnel de formation](Section%207/README.md)
 - [Section 8 : Modalités d'utilisation des droits acquis au titre d'une activité relevant du droit public](Section%208/README.md)
 - [Section 9 : Contribution du compte personnel de formation au droit individuel à la formation des élus locaux](Section%209/README.md)
+- [Section 10 : Reversement de sommes inscrites sur le compte personnel de formation et non susceptibles d'être utilisées](Section%2010/README.md)

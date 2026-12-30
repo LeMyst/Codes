@@ -1,0 +1,6 @@
+# Article R6323-46
+
+Lorsque le titulaire d'un compte remplit l'une des conditions mentionnées aux 1° à 3° de l'article L. 5421-4 ou lorsqu'il décède, les sommes inscrites sur son compte à la suite des abondements mentionnés à l'article L. 6333-2, à l'exception de ceux financés par le titulaire lui-même ou un tiers au titre du II de l'article L. 6323-4, à l'article L. 6333-3, à l'article L. 7342-3 et au II de l'article 12 de la loi n° 2016-1691 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique sont reversées, le cas échéant, dans la réserve de précaution de la Caisse des dépôts et des consignations prévue à l'article L. 6333-6. Toutefois, les sommes versées par un financeur tiers au titre du III de l'article L. 6323-4 sont reversées à ce financeur lorsque celui-ci a demandé le remboursement des sommes non utilisées dans les conditions prévues à l'article R. 6323-42-1.
+
+NOTA:
+Conformément au second alinéa de l'article 3 du décret n° 2026-1263 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, s'appliquent à l'ensemble des comptes personnels de formation, y compris ceux clôturés avant la date de publication dudit décret et ceux dont les titulaires ont rempli l'une des conditions mentionnées aux 1° à 3° de l'article L. 5421-4 avant cette date.

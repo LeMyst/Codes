@@ -4,7 +4,7 @@ L'accueil du salarié dans d'autres entreprises que celles qui l'emploie fait l'
 
 La convention précise notamment :
 
-1° Le titre, le diplôme ou le certificat de qualification professionnel préparé, la durée de la période d'accueil et la nature des tâches confiées au salarié ;
+1° Le titre, le diplôme, le ou les blocs de compétences de certification professionnelle ou le certificat de qualification professionnel préparé, la durée de la période d'accueil et la nature des tâches confiées au salarié ;
 
 2° Les horaires et les lieux de travail ;
 

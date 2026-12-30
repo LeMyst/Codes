@@ -7,3 +7,4 @@
 - [Article R5426-22](Article%20R5426-22.md)
 - [Article R5426-23](Article%20R5426-23.md)
 - [Article R5426-24](Article%20R5426-24.md)
+- [Article R5426-25](Article%20R5426-25.md)

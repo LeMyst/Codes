@@ -1,22 +1,24 @@
 # Article R562-11-6
 
-Le règlement détermine notamment les limitations au droit de construire dans les zones définies par le plan de prévention des risques. Pour ce qui concerne les constructions nouvelles, les limitations au droit de construire prévues au 3° de l'article R. 562-3 sont les suivantes :
+I. - Le règlement détermine notamment les limitations au droit de construire prévues au 3° de l'article R. 562-3 dans les zones définies par le plan de prévention des risques.
 
-I.-Dans les zones non urbanisées, dans les zones d'aléas de référence faible, modéré, fort ou très fort, le règlement du plan de prévention des risques interdit toute construction nouvelle ;
+II. - Dans les zones exposées à l'aléa de référence défini à l'article R. 562-11-3, les dispositions suivantes s'appliquent :
+
+A. - Dans les zones non urbanisées, dans les zones d'aléas de référence faible, modéré, fort ou très fort, le règlement du plan de prévention des risques interdit toute construction nouvelle ;
 
 Toutefois, dans les zones d'aléas de référence faible ou modéré, des exceptions peuvent être autorisées si elles répondent aux conditions définies à l'article R. 562-11-7 ; le règlement du plan de prévention des risques impose alors des prescriptions.
 
-II.-Dans les zones urbanisées, en dehors des centres urbains :
+B. - Dans les zones urbanisées, en dehors des centres urbains :
 
-1° Dans les zones d'aléa de référence faible et modéré, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles ;
+1° Dans les zones d'aléa de référence faible ou modéré, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles ;
 
-2° Dans les zones d'aléa de référence fort et très fort, le règlement du plan de prévention des risques impose des prescriptions aux constructions réalisées dans le cadre d'une opération de renouvellement urbain ayant pour effet de réduire la vulnérabilité sur le périmètre de l'opération. Toute autre construction nouvelle est interdite.
+2° Dans les zones d'aléa de référence fort ou très fort, le règlement du plan de prévention des risques impose des prescriptions aux constructions réalisées dans le cadre d'une opération de renouvellement urbain ayant pour effet de réduire la vulnérabilité sur le périmètre de l'opération. Toute autre construction nouvelle est interdite.
 
 Toutefois, dans les zones protégées par un système d'endiguement dont le niveau de protection est au moins égal à l'aléa de référence, des exceptions peuvent être autorisées si elles répondent aux conditions définies à l'article R. 562-11-7 ; le règlement du plan de prévention des risques impose alors des prescriptions.
 
-III.-Dans les centres urbains :
+C. - Dans les centres urbains :
 
-1° Dans les zones d'aléa de référence faible et modéré, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles ;
+1° Dans les zones d'aléa de référence faible ou modéré, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles ;
 
 2° Dans les zones d'aléa de référence fort, le règlement du plan de prévention des risques impose des prescriptions aux constructions nouvelles suivantes :
 
@@ -32,17 +34,23 @@ Toutefois, des exceptions peuvent être autorisées si elles répondent aux cond
 
 Toutefois, des exceptions peuvent être autorisées si elles répondent aux conditions définies à l'article R. 562-11-7 ; le règlement du plan de prévention des risques impose alors des prescriptions.
 
-IV.-Au sein des zones d'aléa de référence, le règlement du plan de prévention des risques peut également distinguer des zones particulières au regard du risque de débordement de cours d'eau et de submersion marine, dans lesquelles toute construction nouvelle est interdite.
+III. - Au sein des zones d'aléa de référence, le règlement du plan de prévention des risques peut également distinguer des zones particulières, dans lesquelles toute construction nouvelle est interdite.
 
-A l'intérieur ou en dehors des zones d'aléa de référence, le règlement du plan de prévention des risques peut également interdire :
+IV. - A l'intérieur ou en dehors des zones d'aléa de référence, le règlement du plan de prévention des risques prévoir des mesures d'interdiction ou des prescriptions applicables :
 
--les constructions nouvelles dont les caractéristiques ou l'usage rendent l'évacuation complexe ;
+- aux constructions nouvelles dont les caractéristiques, la localisation ou l'usage rendent l'évacuation complexe ;
 
--les constructions nécessaires à la gestion de crise ;
+- aux constructions nécessaires à la gestion de crise ;
 
--les constructions pouvant engendrer des pollutions en cas d'inondation.
+- aux constructions, ouvrages, travaux ou exploitations pouvant aggraver les risques ou en provoquer de nouveaux, notamment celles pouvant engendrer des pollutions en cas d'inondation.
 
-V.-Une reconstruction après sinistre n'est pas considérée comme une construction nouvelle au sens du présent article.
+V. - Dans les zones en principe inconstructibles en application du présent article, le règlement du plan de prévention des risques peut préciser les types de construction qui, compte tenu de leurs caractéristiques, peuvent ne pas être interdits et les soumet à prescriptions. Dans tous les cas, ces constructions n'ont pas pour vocation d'accueillir des personnes vulnérables et ne sont pas des lieux de sommeil.
+
+VI. - Sans préjudice de l'article R. 562-5, le règlement peut soumettre à prescriptions les modifications apportées aux biens construits ou aménagés, conformément aux dispositions du code de l'urbanisme, avant l'approbation du plan, lorsqu'elles sont susceptibles d'aggraver les risques ou d'en provoquer de nouveaux.
+
+VII. - Une reconstruction après sinistre n'est pas considérée comme une construction nouvelle au sens du présent article.
+
+Elle peut toutefois être interdite ou faire l'objet de prescriptions.
 
 NOTA:
-Conformément à l’article 3 du décret n° 2019-715 du 5 juillet 2019, ces dispositions sont applicables aux plans de prévention des risques naturels prévisibles prévus à l'article L. 562-1 du code de l'environnement concernant les " aléas débordement de cours d’eau et submersion marine ", dont l’élaboration ou la révision est prescrite par un arrêté pris postérieurement au jour de la publication du présent décret ou dont la procédure d’adaptation prévue au III de l’article L. 562-4-1 du code de l’environnement a été engagée postérieurement au 7 juillet 2019.
+Conformément à l’article 24 du décret n° 2026-1269 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du titre II dudit décret, sont applicables aux plans de prévention des risques concernant les aléas de débordement de cours d'eau, de ruissellements et de submersion marine, dont l'élaboration ou la révision est prescrite par arrêté à compter du 1<sup>er</sup> février 2027.

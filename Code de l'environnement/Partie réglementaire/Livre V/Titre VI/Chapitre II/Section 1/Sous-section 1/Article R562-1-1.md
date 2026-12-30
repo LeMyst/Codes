@@ -1,0 +1,3 @@
+# Article R562-1-1
+
+Le préfet établit une programmation pluriannuelle indicative des plans de prévention des risques naturels prévisibles à élaborer ou à réviser en priorité à l'échelle du département. Cette programmation précise, pour chaque plan, les communes concernées ainsi que le calendrier prévisionnel de prescription et de mise en œuvre de la procédure d'élaboration ou de révision. Elle fait l'objet d'un réexamen et, le cas échéant, d'une actualisation au moins tous les trois ans. Cette programmation ne fait pas obstacle à la prescription de l'élaboration ou de la révision d'un plan de prévention des risques naturels prévisibles qui n'y serait pas inscrit, dès lors que les enjeux le justifient.

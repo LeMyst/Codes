@@ -1,4 +1,4 @@
-# Section unique : Comités du système public de distribution d'électricité des zones non interconnectées au réseau métropolitain continental
+# Section 1 : Comités du système public de distribution d'électricité des zones non interconnectées au réseau métropolitain continental
 
 - [Article R151-1](Article%20R151-1.md)
 - [Article R151-2](Article%20R151-2.md)

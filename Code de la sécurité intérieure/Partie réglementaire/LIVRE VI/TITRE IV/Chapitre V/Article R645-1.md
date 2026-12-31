@@ -6,7 +6,8 @@ Sont applicables en Polynésie française, sous réserve des adaptations prévue
 | -- | -- |
 | Au titre Ier |  |
 | R. 611-1 (à l'exception du 1°) et R. 611-2 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
-| R. 612-2 | Résultant du décret n° 2022-449 du 30 mars 2022 |
+| R. 611-2-1 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
+| R. 612-2 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
 | R. 612-3 | Résultant du décret n° 2024-1116 du 4 décembre 2024 |
 | R. 612-3-1 | Résultant du décret n° 2016-515 du 26 avril 2016 |
 | R. 612-3-2 | Résultant du décret n° 2024-1116 du 4 décembre 2024 |
@@ -20,7 +21,7 @@ Sont applicables en Polynésie française, sous réserve des adaptations prévue
 | R. 612-12 | Résultant du décret n° 2022-449 du 30 mars 2022 |
 | R. 612-13 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
 | R. 612-14 | Résultant du décret n° 2017-1844 du 29 décembre 2017 |
-| R. 612-15 | Résultant du décret n° 2024-311 du 4 avril 2024 |
+| R. 612-15 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
 | R. 612-16 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
 | R. 612-17 | Résultant du décret n° 2024-1116 du 4 décembre 2024 |
 | R. 612-18 | Résultant du décret n° 2022-449 du 30 mars 2022 |
@@ -28,7 +29,7 @@ Sont applicables en Polynésie française, sous réserve des adaptations prévue
 | R. 612-19 | Résultant du décret n° 2022-449 du 30 mars 2022 |
 | R. 612-20 | Résultant du décret n° 2023-50 du 1er février 2023 |
 | R. 612-21 | Résultant du décret n° 2017-1844 du 29 décembre 2017 |
-| R. 612-22 | Résultant du décret n° 2022-198 du 17 février 2022 |
+| R. 612-22 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
 | R. 612-23 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
 | R. 612-24 | Résultant du décret n° 2024-1116 du 4 décembre 2024 |
 | R. 612-24-1 à R. 612-25 | Résultant du décret n° 2022-449 du 30 mars 2022 |
@@ -38,7 +39,7 @@ Sont applicables en Polynésie française, sous réserve des adaptations prévue
 | R. 612-31 | Résultant du décret n° 2016-515 du 26 avril 2016 |
 | R. 612-32 | Résultant du décret n° 2022-449 du 30 mars 2022 |
 | R. 612-33 | Résultant du décret n° 2024-1116 du 4 décembre 2024 |
-| R. 612-36 | Résultant du décret n° 2017-1844 du 29 décembre 2017 |
+| R. 612-36 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
 | R. 612-37 | Résultant du décret n° 2023-50 du 1er février 2023 |
 | R. 612-38 | Résultant du décret n° 2017-1844 du 29 décembre 2017 |
 | R. 612-39 | Résultant du décret n° 2023-50 du 1er février 2023 |
@@ -112,13 +113,19 @@ Sont applicables en Polynésie française, sous réserve des adaptations prévue
 | Titre II bis |  |
 | R. 625-1 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R. 625-2 | Résultant du décret n° 2024-1116 du 4 décembre 2024 |
-| R. 625-3 à R. 625-30 | Résultant du décret n° 2024-311 du 4 avril 2024 |
+| R. 625-3 | Résultant du décret n° 2024-311 du 4 avril 2024 |
+| R. 625-3-1 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
+| R. 625-4 à R. 625-8 | Résultant du décret n° 2024-311 du 4 avril 2024 |
+| R. 625-9 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
+| R. 625-10 à R. 625-25 | Résultant du décret n° 2024-311 du 4 avril 2024 |
+| R. 625-26 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
+| R. 625-27 à R. 625-30 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R. 625-31 | Résultant du décret n° 2024-1116 du 4 décembre 2024 |
 | R. 625-32 à R. 625-42 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | Au titre III |  |
 | R. 631-1 à R. 631-3 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R. 631-4 à R. 631-14 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
-| R. 631-15 | Résultant du décret n° 2024-311 du 4 avril 2024 |
+| R. 631-15 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
 | R. 631-16 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
 | R. 631-17 à R. 631-22 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R. 631-23 | Résultant du décret n° 2022-209 du 18 février 2022 |
@@ -128,16 +135,22 @@ Sont applicables en Polynésie française, sous réserve des adaptations prévue
 | R. 632-1 | Résultant du décret n° 2022-449 du 30 mars 2022 |
 | R. 632-2 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R. 632-3 | Résultant du décret n° 2024-311 du 4 avril 2024 |
-| R. 632-4 à R. 632-13 | Résultant du décret n° 2022-449 du 30 mars 2022 |
+| R. 632-4 à R. 632-9 | Résultant du décret n° 2022-449 du 30 mars 2022 |
+| R. 632-10 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
+| R. 632-11 à R. 632-13 | Résultant du décret n° 2022-449 du 30 mars 2022 |
 | R. 632-14 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R. 632-15 à R. 634-4 | Résultant du décret n° 2022-449 du 30 mars 2022 |
 | R. 634-5 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R. 634-6 | Résultant du décret n° 2024-1116 du 4 décembre 2024 |
 | R. 634-7 | Résultant du décret n° 2022-449 du 30 mars 2022 |
-| R. 634-8 et R. 634-9 | Résultant du décret n° 2024-311 du 4 avril 2024 |
+| R. 634-8 | Résultant du décret n° 2024-311 du 4 avril 2024 |
+| R. 634-9 | Résultant du décret n° 2025-1344 du 26 décembre 2025 |
 | R. 634-10 et R. 634-11 | Résultant du décret n° 2022-449 du 30 mars 2022 |
 | R. 634-12 et R. 634-13 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R. 634-14 | Résultant du décret n° 2022-449 du 30 mars 2022 |
 | R. 634-15 | Résultant du décret n° 2023-50 du 1er février 2023 |
 | R. 634-16 | Résultant du décret n° 2024-311 du 4 avril 2024 |
 | R 634-17 à R 634-19 | Résultant du décret n° 2022-449 du 30 mars 2022 |
+
+NOTA:
+Conformément au 3° de l'article 10 du décret n° 2025-1344 du 26 décembre 2025, ces dispositions, dans leur rédaction résultant de l’article 7 du décret précité, entrent en vigueur à une date fixée par un arrêté conjoint du ministre de l'intérieur et de la ministre des outre-mer et au plus tard le 31 décembre 2026.

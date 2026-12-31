@@ -125,6 +125,7 @@ Outre celles des sections 1 et 2 du présent chapitre, sont applicables en Polyn
 | R. 313-15-1 | Résultant du décret n° 2018-542 du 29 juin 2018 |
 | R. 313-16 et R. 313-16-1 | Résultant du décret n° 2025-894 du 5 septembre 2025 |
 | R. 313-17 | Résultant du décret n° 2023-557 du 3 juillet 2023 |
+| R. 313-17-1 | Résultant du décret n° 2026-1302 du 28 décembre 2026 |
 | R. 313-18 et R. 313-19 | Résultant du décret n° 2018-542 du 29 juin 2018 |
 | R. 313-20 | Résultant du décret n° 2026-1175 du 14 décembre 2026 |
 | R. 313-21 et R. 313-22 | Résultant du décret n° 2022-144 du 8 février 2022 |
@@ -214,7 +215,7 @@ Outre celles des sections 1 et 2 du présent chapitre, sont applicables en Polyn
 | R. 317-9 | Résultant du décret n° 2026-1175 du 14 décembre 2026 |
 | R. 317-9-1 | Résultant du décret n° 2017-909 du 9 mai 2017 |
 | R. 317-9-2 et R. 317-9-3 | Résultant du décret n° 2023-557 du 3 juillet 2023 |
-| R. 317-9-4 | Résultant du décret n° 2025-894 du 5 septembre 2025 |
+| R. 317-9-4 | Résultant du décret n° 2026-1302 du 28 décembre 2026 |
 | R. 317-10 et R. 317-11 | Résultant du décret n° 2018-542 du 29 juin 2018 |
 | R. 317-12 | Résultant du décret n° 2014-1253 du 27 octobre 2014 |
 | R. 317-12-1 | Résultant du décret n° 2018-542 du 29 juin 2018 |

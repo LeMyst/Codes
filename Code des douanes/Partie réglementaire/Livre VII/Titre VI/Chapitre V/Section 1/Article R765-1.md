@@ -6,9 +6,12 @@ I. - Sont applicables en Polynésie française, sous réserve des adaptations pr
 | -- | -- |
 | R. 511-1 à R. 511-3 | Décret n° 2026-266 du 8 avril 2026 |
 | R. 513-1 | Décret n° 2026-266 du 8 avril 2026 |
-| R. 515-1 à R. 515-6 | Décret n° 2026-266 du 8 avril 2026 |
+| R. 515-1 à R. 515-4 | Décret n° 2026-266 du 8 avril 2026 |
+| R. 515-5 | Décret n° 2026-1327 du 28 décembre 2026 |
+| R. 515-6 | Décret n° 2026-266 du 8 avril 2026 |
 | R. 515-7 | Décret n° 2026-711 du 30 juillet 2026 |
-| R. 515-8 et R. 515-9 | Décret n° 2026-266 du 8 avril 2026 |
+| R. 515-8 | Décret n° 2026-266 du 8 avril 2026 |
+| R. 515-9 | Décret n° 2026-1327 du 28 décembre 2026 |
 
 II. - Pour l'application du I :
 
@@ -48,4 +51,6 @@ a) La référence aux articles 127, 130 à 132, 133, 145, 147, 148, 241 et 274 d
 
 b) Au 3°, les mots : "prévues aux articles 127, 130 à 132, 145, 158, 263, 265, 270, 271 et 273 du même code" sont remplacés par les mots : "en douane applicables localement" ;
 
-c) Les 6° et 7° sont supprimés.
+c) Les 6° et 7° sont supprimés ;
+
+d) Au 9°, les mots : “l'accise sur les énergies en application de l'article L. 312-2 du code des impositions sur les biens et services” sont remplacés par les mots : “une imposition ayant le même objet que l'accise sur les énergies applicable localement.”

@@ -1,6 +1,6 @@
 # Article R785-1
 
-I. - Les dispositions du titre I<sup>er</sup> du livre V sont applicables de plein droit dans les Terres australes et antarctiques françaises, à l'exception de l'article R. 515-8 qui n'est pas applicable.
+I. - Les dispositions du titre Ier du livre V sont applicables de plein droit dans les Terres australes et antarctiques françaises, à l'exception de l'article R. 515-8 qui n'est pas applicable.
 
 II. - Pour l'application du I :
 
@@ -40,4 +40,6 @@ a) La référence aux articles 127, 130 à 132, 133, 145, 147, 148, 241 et 274 d
 
 b) Au 3°, les mots : "prévues aux articles 127, 130 à 132, 145, 158, 263, 265, 270, 271 et 273 du même code" sont remplacés par les mots : "en douane applicables localement" ;
 
-c) Les 6° et 7° sont supprimés.
+c) Les 6° et 7° sont supprimés ;
+
+d) Au 9°, les mots : “l'accise sur les énergies en application de l'article L. 312-2 du code des impositions sur les biens et services” sont remplacés par les mots : “une imposition ayant le même objet que l'accise sur les énergies applicable localement.”

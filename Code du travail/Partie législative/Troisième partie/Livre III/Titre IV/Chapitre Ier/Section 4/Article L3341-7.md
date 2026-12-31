@@ -8,4 +8,6 @@ L'état récapitulatif est inséré dans un livret d'épargne salariale dont les
 
 Le numéro d'inscription au répertoire national d'identification des personnes physiques est la référence pour la tenue du livret du salarié. Il peut figurer sur les relevés de compte individuels et l'état récapitulatif.
 
+Un décret en Conseil d'Etat, pris après avis de la Commission nationale de l'informatique et des libertés, détermine les conditions dans lesquelles les organismes chargés d'établir l'état récapitulatif peuvent communiquer des informations à cette fin, notamment le numéro d'inscription au répertoire national d'identification des personnes physiques.
+
 Lors du départ de l'entreprise, cet état récapitulatif informe le bénéficiaire que les frais de tenue de compte-conservation sont pris en charge soit par l'entreprise, soit par prélèvements sur les avoirs.

@@ -1,6 +1,6 @@
 # Article D752-11
 
-Le dossier mentionné à l'article D. 461-29 du code de la sécurité sociale est constitué par la caisse de mutualité sociale agricole et comprend les éléments mentionnés à l'article D. 752-77 du présent code, auxquels s'ajoutent :
+Le dossier mentionné à l'article D. 461-29 du code de la sécurité sociale, examiné par les médecins-conseils mentionnés à l'article D. 752-80-1 ou par le comité régional, est constitué par la caisse de mutualité sociale agricole et comprend les éléments mentionnés à l'article D. 752-77 du présent code, auxquels s'ajoutent :
 
 1° Les éléments d'investigation éventuellement recueillis par la caisse après la saisine du comité en application de l'article R. 752-69 ;
 
@@ -13,4 +13,4 @@ Le dossier mentionné à l'article D. 461-29 du code de la sécurité sociale es
 Le dossier ne peut être communiqué que dans les conditions définies à l'article D. 752-77.
 
 NOTA:
-Conformément à l’article 33 du décret n° 2025-1283 du 22 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux accidents du travail et aux maladies professionnelles déclarés à compter du 1<sup>er</sup> janvier 2026. Les procédures engagées avant cette date restent régies par les dispositions antérieures à l'entrée en vigueur du même décret.
+Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 1<sup>er</sup> du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.

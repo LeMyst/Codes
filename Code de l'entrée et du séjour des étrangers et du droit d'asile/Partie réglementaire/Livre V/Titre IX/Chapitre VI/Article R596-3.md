@@ -22,7 +22,11 @@ b) au second alinéa, le mot : " autres " est supprimé ;
 
 8° Aux articles R. 531-5, R. 531-19 et R. 531-21, la référence au directeur général de l'Office français de l'immigration et de l'intégration est supprimée ;
 
+8° bis A l'article R. 531-6, les mots : “dans les délais prévus à l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” sont remplacés par les mots : “dans des délais identiques à ceux prévus par l'article 35 du règlement (UE) 2024/1348 du 14 mai 2024” ;
+
 9° A l'article R. 531-18, les dispositions du 2° ne sont pas applicables ;
+
+9° bis A Au deuxième alinéa de l'article R. 532-10, les mots : “prévue par l'article 42 du règlement (UE) n° 2024/1348” sont supprimés ;
 
 9° bis A l'article R. 532-28-2, la référence au second alinéa de l'article 1367 du code civil est remplacée par une référence à la disposition ayant le même objet applicable localement ;
 
@@ -37,4 +41,4 @@ b) au second alinéa, le mot : " autres " est supprimé ;
 14° A l'article R. 561-3, les mots : " ministre chargé de l'asile " sont remplacés par les mots : " haut-commissaire de la République en Nouvelle-Calédonie ".
 
 NOTA:
-Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
+Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.

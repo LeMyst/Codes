@@ -12,8 +12,7 @@ Pour l'application du présent livre en Guadeloupe, en Guyane, en Martinique, à
 
 1° quinquies Le chapitre IV du titre III n'est pas applicable ;
 
-2° Le deuxième alinéa de l'article R. 351-1 n'est pas applicable ;
+1° sexies L'article R. 343-11-1 n'est pas applicable.
 
-3° A l'article R. 351-3, les mots : " Sauf dans le cas où l'examen de la demande d'asile relève de la compétence d'un autre Etat, " sont supprimés ;
-
-4° L'article R. 352-2 n'est pas applicable.
+NOTA:
+Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.

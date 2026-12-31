@@ -30,9 +30,6 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 | R. 343-6 à R. 343-13 |  |
 | R. 343-15 à R. 343-21 |  |
 | R. 343-23 à R. 343-34 |  |
-| Au titre V |  |
-| R. 350-1 |  |
-| R. 351-1 à R. 351-7 |  |
 
 NOTA:
-Conformément au I de l'article 5 du décret n° 2024-570 du 20 juin 2024, ces dispositions entrent en vigueur le 1er septembre 2024.
+Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.

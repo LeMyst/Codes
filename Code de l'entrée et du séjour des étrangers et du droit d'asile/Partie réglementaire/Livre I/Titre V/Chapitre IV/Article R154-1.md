@@ -7,7 +7,15 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 | Au titre II |  |
 | R. 121-32 à R. 121-39 |  |
 | Au titre III |  |
-| R. 131-1 à R. 131-8 |  |
+| R. 131-1 à R. 131-5 |  |
+| R. 131-5-1 | du décret n° 2026-717 du 1er août 2026 |
+| R. 131-5-2 | du décret n° 2026-717 du 1er août 2026 |
+| R. 131-6 |  |
+| R. 131-6-1 | du décret n° 2026-717 du 1er août 2026 |
+| R. 131-6-2 | du décret n° 2024-800 du 8 juillet 2024 |
+| R. 131-6-3 | du décret n° 2026-717 du 1er août 2026 |
+| R. 131-7 | du décret n° 2024-800 du 8 juillet 2024 |
+| R. 131-8 |  |
 | Au titre IV |  |
 | R. 140-1 |  |
 | R. 141-1 à R. 141-13 |  |
@@ -20,3 +28,6 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 | R. 142-41 | du décret n° 2024-374 du 23 avril 2024 |
 | R. 142-42 à R. 142-50 |  |
 | R. 142-59 à R. 142-68 | du décret n° 2024-810 du 6 juillet 2024 |
+
+NOTA:
+Conformément au I de l'article 6 du décret n° 2026-1325 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux demandes d'asile enregistrées à compter du lendemain de sa publication. Les demandes d'asile enregistrées avant cette date restent régies par les dispositions applicables à la date de leur enregistrement.

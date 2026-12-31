@@ -1,6 +1,6 @@
 # Article R436-1
 
-Le salaire servant de base au calcul de l'indemnité journalière et des rentes par application des articles L. 433-2 et L. 434-15 s'entend des rémunérations, au sens du chapitre II du titre IV du livre II du présent code, servant au calcul des cotisations dues au titre des accidents du travail et des maladies professionnelles et afférentes à la période à considérer dans chacun des cas prévus aux articles R. 433-4 et R. 434-29. L'assiette ainsi définie s'applique y compris en cas de mise en œuvre des dispositions du deuxième alinéa de l'article L. 241-5.
+Le salaire servant de base au calcul de l'indemnité journalière et des rentes par application des articles L. 433-2 et L. 434-15 s'entend des rémunérations, au sens du chapitre II du titre IV du livre II du présent code et déclarées dans le cadre des déclarations sociales nominatives définies à son article L. 133-5-3, servant au calcul des cotisations définies à l'article L. 242-1 et afférentes à la période à considérer dans chacun des cas prévus aux articles R. 433-4 et R. 434-29. L'assiette ainsi définie s'applique y compris en cas de mise en œuvre des dispositions du deuxième alinéa de l'article L. 241-5.
 
 En ce qui concerne les revenus non salariaux, ceux-ci ne peuvent être pris en compte que pour le calcul de la rente et seulement dans la mesure où ils ont supporté une cotisation d'assurance volontaire au titre de l'article L. 743-1.
 

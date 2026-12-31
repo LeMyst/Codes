@@ -1,11 +1,14 @@
 # Article D461-36
 
-I.-Le dossier mentionné à l'article D. 461-34 est rapporté devant le comité régional soit par le médecin-chef du service du contrôle médical de l'organisme intéressé dont relève la victime ou par le médecin qu'il a désigné pour le représenter, soit par le médecin agréé de l'administration.
+I. - Le dossier mentionné à l'article D. 461-34 est rapporté devant le comité régional soit par le médecin-chef du service du contrôle médical de l'organisme intéressé dont relève la victime ou par le médecin qu'il a désigné pour le représenter, soit par le médecin agréé de l'administration.
 
 Pour les salariés expatriés, le médecin rapporteur est le médecin-conseil du service médical de la caisse primaire d'assurance maladie dans la circonscription de laquelle se trouve le siège de la Caisse des Français de l'étranger.
 
-II.-Le comité peut entendre soit l'ingénieur de sécurité en fonction dans l'organisme ou l'administration concerné, soit l'agent nommé en application de l'article 4 du décret n° 82-453 du 28 mai 1982 relatif à l'hygiène et à la sécurité du travail ainsi qu'à la prévention médicale dans la fonction publique, soit pour les établissements publics de santé le médecin exerçant dans le service de médecine du travail mentionné à l'article D. 4626-2 du code du travail.
+II.- Les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité peuvent entendre soit l'ingénieur de sécurité en fonction dans l'organisme ou l'administration concerné, soit l'agent nommé en application de l'article 4 du décret n° 82-453 du 28 mai 1982 relatif à l'hygiène et à la sécurité du travail ainsi qu'à la prévention médicale dans la fonction publique, soit pour les établissements publics de santé le médecin exerçant dans le service de médecine du travail mentionné à l'article D. 4626-2 du code du travail.
 
-Dans le cas où l'organisme gestionnaire ne peut faire entendre l'agent qualifié en matière de prévention, il appartient à l'ingénieur-conseil mentionné au deuxième alinéa de l'article D. 461-30 de réunir les renseignements nécessaires et d'être entendu à la demande du comité.
+Dans le cas où l'organisme gestionnaire ne peut faire entendre l'agent qualifié en matière de prévention, il appartient à l'ingénieur-conseil mentionné au deuxième alinéa de l'article D. 461-30 de réunir les renseignements nécessaires et d'être entendu à la demande des médecins-conseils où du comité.
 
-Pour les salariés expatriés, l'ingénieur-conseil se trouvant dans la circonscription du comité régional est entendu par ce comité.
+Pour les salariés expatriés, l'ingénieur-conseil se trouvant dans la circonscription des médecins-conseils ou du comité régional est entendu par ces derniers.
+
+NOTA:
+Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.

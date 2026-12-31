@@ -2,7 +2,7 @@
 
 Le comité régional comprend :
 
-1° Le médecin-conseil directeur médical mentionné à l'article R. 315-4 du code de la sécurité sociale ou un médecin-conseil, en activité ou retraité, qu'il désigne pour le représenter ;
+1° Le médecin-conseil directeur médical mentionné à l'article R. 315-3 du code de la sécurité sociale ou un médecin-conseil, en activité ou retraité, qu'il désigne pour le représenter ;
 
 2° Le médecin inspecteur du travail mentionné à l'article L. 8123-1 du code du travail ou, en cas d'indisponibilité, un médecin particulièrement compétent en matière de pathologies professionnelles, en activité ou retraité, inscrit sur une liste pour quatre ans renouvelables et titulaire du diplôme mentionné au premier alinéa de l'article L. 4623-1 du code du travail ou, lorsque la demande est présentée par un assuré relevant du régime des salariés ou des non-salariés des professions agricoles, titulaire d'un diplôme mentionné au 2° de l'article R. 717-50 du code rural et de la pêche maritime et qualifié en médecine du travail.
 
@@ -16,7 +16,7 @@ b) Sur la proposition du responsable du centre mentionné à l'article R. 1339-1
 
 3° Un professeur des universités-praticien hospitalier ou un praticien hospitalier en activité ou retraité, particulièrement qualifié en matière de pathologie professionnelle nommé pour quatre ans et inscrit sur une liste établie par arrêté du directeur général de l'agence régionale de santé. Pour les pathologies psychiques, le professeur des universités-praticien hospitalier ou le praticien hospitalier particulièrement qualifié en pathologie professionnelle peut être remplacé par un professeur des universités-praticien hospitalier ou un praticien hospitalier spécialisé en psychiatrie.
 
-Lorsqu'il est saisi dans le cadre du sixième alinéa de l'article L. 461-1, le comité régional peut régulièrement rendre son avis en présence de deux de ses membres. En cas de désaccord, le dossier est à nouveau soumis pour avis à l'ensemble des membres du comité.
+Lorsqu'il est saisi dans le cadre du septième alinéa de l'article L. 461-1, le comité régional peut régulièrement rendre son avis en présence de deux de ses membres. En cas de désaccord, le dossier est à nouveau soumis pour avis à l'ensemble des membres du comité.
 
 Pour les pathologies psychiques, le médecin-conseil ou le comité fait appel, chaque fois qu'il l'estime utile, à l'avis d'un médecin spécialiste ou compétent en psychiatrie.
 
@@ -29,3 +29,6 @@ Ils sont remboursés de leurs frais de déplacement.
 Les membres du comité, lorsqu'ils sont retraités, sont nommés pour une durée de quatre ans renouvelable une fois.
 
 Les membres du comité mentionnés au 1°, lorsqu'ils sont retraités, ainsi que les médecins du travail mentionnés au 2° et les membres mentionnés au 3° perçoivent pour cette mission une rémunération dans des conditions fixées par arrêté du ministre chargé de la sécurité sociale.
+
+NOTA:
+Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.

@@ -2,6 +2,9 @@
 
 L'ensemble du dossier est rapporté devant le comité par le médecin conseil qui a examiné la victime ou qui a statué sur son taux d'incapacité permanente, ou par un médecin-conseil habilité à cet effet par le médecin-conseil directeur médical de la caisse mentionnée au 5° de l'article D. 461-29.
 
-Le comité peut entendre l'ingénieur-conseil chef du service de prévention de la caisse d'assurance retraite et de la santé au travail ou l'ingénieur-conseil qu'il désigne pour le représenter.
+Les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité peuvent entendre l'ingénieur-conseil chef du service de prévention de la caisse d'assurance retraite et de la santé au travail ou l'ingénieur-conseil qu'il désigne pour le représenter.
 
-Le comité peut entendre la victime et l'employeur, s'il l'estime nécessaire.
+Les médecins-conseils mentionnés à l'article D. 461-27-1 ou le comité peuvent entendre la victime et l'employeur, s'ils l'estiment nécessaire.
+
+NOTA:
+Conformément à l'article 3 du décret n° 2026-1304 du 28 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 du décret précité, sont applicables aux dossiers dont le délai d'instruction prévu au I de l'article R. 461-9 court à compter de cette date.

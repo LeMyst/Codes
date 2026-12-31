@@ -6,11 +6,11 @@ Sont inscrits au sein du Registre national des entreprises, sur déclaration de 
 
 2° La description littérale de son activité principale ;
 
-3° Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des personnes physiques la composant, sous réserve du recueil de l'accord exprès de celles-ci par l'organisme unique ;
+3° Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des personnes physiques la composant, sous réserve du recueil de l'accord exprès de celles-ci par l'organisme unique. A défaut de coordonnées électroniques des personnes physiques la composant, est inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
 
 4° Lorsque les personnes mentionnées au 3° sont des personnes morales, la dénomination sociale, la forme juridique, l'adresse du siège, ainsi que :
 
-a) Pour les personnes morales de droit français immatriculées au registre, les renseignements mentionnés aux 1° et 2° de l'article R. 123-237 ;
+a) Pour les personnes morales de droit français immatriculées au registre, les renseignements mentionnés aux 1° et 2° de l'article R. 123-237 ainsi qu'au 2° de l'article R. 123-253 ;
 
 b) Pour les sociétés relevant de la législation d'un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen, le numéro et le lieu d'immatriculation dans un registre public ;
 

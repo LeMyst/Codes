@@ -16,9 +16,9 @@ e) Pour chaque personne physique membre du groupement, les renseignements prévu
 
 f) Pour chaque personne morale membre du groupement, les renseignements prévus aux 1°, 2° et 4° de l'article R. 123-244 et, le cas échéant, le numéro unique d'identification de ces personnes, l'indication du nom du greffe auprès duquel elles sont immatriculées, ainsi que l'indication des personnes exonérées des dettes nées antérieurement à leur entrée dans le groupement ;
 
-g) Pour les administrateurs et les personnes chargées du contrôle de la gestion et du contrôle des comptes, lorsqu'il s'agit de personnes physiques, leurs nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, domicile personnel et nationalité et lorsqu'il s'agit de personnes morales, la dénomination sociale, la forme juridique, l'adresse du siège ainsi que :
+g) Pour les administrateurs et les personnes chargées du contrôle de la gestion et du contrôle des comptes, lorsqu'il s'agit de personnes physiques, leurs nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, domicile personnel, coordonnées électroniques et nationalité et lorsqu'il s'agit de personnes morales, la dénomination sociale, la forme juridique, l'adresse du siège ainsi que :
 
-i) Pour les personnes morales de droit français immatriculées au registre, les renseignements mentionnés aux 1° et 2° de l'article R. 123-237 ;
+i) Pour les personnes morales de droit français immatriculées au registre, les renseignements mentionnés aux 1° et 2° de l'article R. 123-237 ainsi qu'au 2° de l'article R. 123-253 ;
 
 ii) Pour les sociétés relevant de la législation d'un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen, le numéro et le lieu d'immatriculation dans un registre public ;
 
@@ -29,6 +29,3 @@ iv) Pour le représentant permanent d'une personne morale administrateur ou cont
 h) Les références, le cas échéant, des établissements principaux ou secondaires situés et immatriculés dans un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen. En outre, la personne morale peut déclarer les mentions relatives à l'adresse et à l'activité principale de ces établissements sur présentation des justificatifs définis par l'arrêté prévu à l'article R. 123-292 ;
 
 2° En ce qui concerne l'activité et l'établissement, les renseignements prévus aux articles R. 123-243 à R. 123-245. Les informations relatives aux sociétés commerciales ou relevant du secteur des métiers et de l'artisanat sont déclarées par le groupement d'intérêt économique, lorsque son objet relève de ces natures d'activités.
-
-NOTA:
-En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1<sup>er</sup> janvier 2023.

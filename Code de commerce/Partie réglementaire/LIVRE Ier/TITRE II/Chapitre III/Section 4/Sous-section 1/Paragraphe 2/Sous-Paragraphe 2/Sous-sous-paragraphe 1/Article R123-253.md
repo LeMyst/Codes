@@ -1,12 +1,12 @@
 # Article R123-253
 
-Sont également inscrits au Registre national des entreprises, sur déclaration de la société à l'occasion de son immatriculation, les éléments suivants relatifs à sa gouvernance :
+Sont également inscrits au Registre national des entreprises, sur déclaration de la société mentionnée à l'article R. 123-252, à l'occasion de son immatriculation, les éléments suivants relatifs à sa gouvernance :
 
 1° Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des associés tenus indéfiniment ou tenus indéfiniment et solidairement des dettes sociales ;
 
 2° Selon la forme juridique, les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, nationalité, domicile personnel et coordonnées téléphoniques et électroniques des :
 
-a) Gérants, présidents, directeurs généraux, directeurs généraux délégués, membres du directoire, président du directoire ou, le cas échéant, directeur général unique, associés et tiers ayant le pouvoir de diriger, gérer ou engager à titre habituel la société avec l'indication, pour chacun d'eux lorsqu'il s'agit d'une société commerciale, qu'ils engagent seuls ou conjointement la société vis-à-vis des tiers ;
+a) Gérants, présidents, directeurs généraux, directeurs généraux délégués, membres du directoire, président du directoire ou, le cas échéant, directeur général unique, associés et tiers ayant le pouvoir de diriger, gérer ou engager à titre habituel la société avec l'indication, pour chacun d'eux lorsqu'il s'agit d'une société commerciale, qu'ils engagent seuls ou conjointement la société vis-à-vis des tiers. Est également inscrite l'adresse électronique de la personne physique désignée pour recevoir les envois de l'administration ;
 
 b) Administrateurs, président du conseil d'administration, président du conseil de surveillance, membres du conseil de surveillance ;
 

@@ -1,6 +1,6 @@
 # Article R123-159
 
-Si l'une des mentions prévues aux articles R. 123-156 à R. 123-158 est modifiée, un avis modificatif est inséré au Bulletin officiel des annonces civiles et commerciales.
+Si l'une des mentions prévues aux articles R. 123-156 à R. 123-158 est modifiée, un avis modificatif est inséré au Bulletin officiel des annonces civiles et commerciales sauf si la modification de l'une des adresses postales déclarées par la personne immatriculée résulte d'une décision administrative.
 
 L'avis contient :
 

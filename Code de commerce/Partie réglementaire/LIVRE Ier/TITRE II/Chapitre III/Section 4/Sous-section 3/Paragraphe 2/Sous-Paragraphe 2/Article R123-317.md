@@ -1,8 +1,5 @@
 # Article R123-317
 
-Le teneur du Registre national des entreprises, informé par toute autorité administrative ou judiciaire par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1 et dans les conditions prévues à l'article R. 123-7, procède à la radiation de toute personne physique dont les données déclarées n'ont pas été soumises à la validation d'une autorité mentionnée à la sous-section 2 de la présente section, dès lors que l'immatriculation a été obtenue sur le fondement d'une identité usurpée ou qui s'avère être fausse.
+Lorsqu'il est informé, par toute autorité administrative ou judiciaire, par l'intermédiaire de l'organisme unique mentionné à l'article R. 123-1, dans les conditions prévues à l'article R. 123-7, que l'immatriculation au Registre national des entreprises d'une entreprise ne relevant pas du registre du commerce et des sociétés ou que l'inscription modificative relative à la situation d'une telle entreprise a été obtenue sur le fondement d'une identité ou d'une adresse usurpée ou qui s'avère fausse, le teneur du Registre national des entreprises procède à la radiation de cette entreprise ou, dans le cas où celle-ci exerce plusieurs activités ou dispose de plusieurs établissements, des mentions relatives à l'activité ou à l'établissement concerné.
 
-Il procède à la radiation des mêmes personnes physiques et selon les mêmes conditions, lorsqu'il est informé, par les organismes sociaux dont ces personnes relèvent, d'une décision définitive de refus d'affiliation ou de radiation des régimes des travailleurs indépendants prévus à l'article L. 611-1 du code de la sécurité sociale et à l'article L. 731-1 du code rural et de la pêche maritime.
-
-NOTA:
-En application des dispositions de l’article 45 du décret n° 2022-1014 (ECOI2206712D), ces dispositions entrent en vigueur à compter du 1<sup>er</sup> janvier 2023.
+Il en informe sans délai et par tous moyens la personne concernée en précisant les voies et délais de recours.

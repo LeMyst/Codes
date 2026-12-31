@@ -1,7 +1,10 @@
 # Sous-sous-paragraphe 1 : Des déclarations aux fins d'immatriculation
 
 - [Article R123-252](Article%20R123-252.md)
+- [Article R123-252-1](Article%20R123-252-1.md)
+- [Article R123-252-2](Article%20R123-252-2.md)
 - [Article R123-253](Article%20R123-253.md)
+- [Article R123-253-1](Article%20R123-253-1.md)
 - [Article R123-254](Article%20R123-254.md)
 - [Article R123-255](Article%20R123-255.md)
 - [Article R123-256](Article%20R123-256.md)

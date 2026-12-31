@@ -87,10 +87,11 @@ Sous réserve des adaptations prévues dans les chapitres ci-après, les disposi
 | Article R. 123-124 | Décret n° 2015-417 du 14 avril 2015 |
 | Article R. 123-125 | Décret n° 2007-750 du 9 mai 2007 |
 | Article R. 123-125-1 | Décret n° 2022-1014 du 19 juillet 2022 |
-| Article R. 123-126 | Décret n° 2007-431 du 27 mars 2007 |
+| Article R. 123-126 | Décret n° 2026-1315 du 28 décembre 2026 |
 | Article R. 123-126-1 | Décret n° 2019-987 du 25 septembre 2019 |
 | Article R. 123-127 | Décret n° 2007-431 du 27 mars 2007 |
 | Article R. 123-128 | Décret n° 2007-750 du 9 mai 2007 |
+| Article R. 123-128-1 | Décret n° 2026-1315 du 28 décembre 2026 |
 | Article R. 123-129 | Décret n° 2007-431 du 27 mars 2007 |
 | Article R. 123-130 | Décret n° 2012-928 du 31 juillet 2012 |
 | Articles R. 123-131 et R. 123-132 | Décret n° 2007-431 du 27 mars 2007 |
@@ -211,6 +212,8 @@ Les articles R. 123-220 à R. 123-234-2 sont applicables en ce qu'ils concernent
 L'article R. 210-3 est applicable dans sa rédaction résultant du décret n° 2020-106 du 10 février 2020;
 
 Les articles R. 210-6 et R. 210-7 sont applicables dans leur rédaction résultant du décret n° 2019-1097 du 28 octobre 2019;
+
+L'article R. 210-9 est applicable dans sa rédaction résultant du décret n° 2026-1315 du 28 décembre 2026 ;
 
 Les articles R. 210-11 et R. 210-16 sont applicables dans leur rédaction résultant du décret n° 2020-106 du 10 février 2020 ;
 
@@ -375,6 +378,8 @@ Les articles D. 233-16-1 et R. 233-16-2 sont applicables dans leur rédaction r�
 Les articles R. 236-1 à R. 236-40 sont applicables dans leur rédaction résultant du décret n° 2023-430 du 2 juin 2023 portant réforme du régime des fusions, scission, apports partiels d'actifs et opérations transfrontalières de sociétés commerciales.
 
 Les articles R. 237-2, R. 237-8 et R. 237-16 sont applicables dans leur rédaction résultant du décret n° 2020-106 du 10 février 2020;
+
+L'article R. 237-7 est applicable dans sa rédaction résultant du décret n° 2026-1315 du 28 décembre 2026 ;
 
 L'article R. 247-2 est applicable dans sa rédaction résultant du décret n° 2020-1742 du 29 décembre 2020;
 
@@ -932,6 +937,3 @@ Les articles R. 824-6 et R. 824-14 sont applicables dans leur rédaction résult
 Les articles R. 236-5, R. 236-5-1 et R. 236-5-2 sont applicables dans leur rédaction issue du décret n° 2019-1486 du 27 décembre 2019;
 
 Les articles R. 822-77 et R. 822-108 sont applicables dans les îles Wallis et Futuna dans leur rédaction résultant du décret n° 2020-106 du 10 février 2020.
-
-NOTA:
-Conformément au 1° de l'article 21 du décret n° 2026-683 du 27 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> octobre 2026.

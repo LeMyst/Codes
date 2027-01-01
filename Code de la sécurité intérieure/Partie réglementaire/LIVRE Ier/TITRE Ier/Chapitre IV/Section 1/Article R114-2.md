@@ -40,7 +40,9 @@ q) Des professionnels de l'automobile, aux fins de télétransmettre des opérat
 
 r) Des personnes mentionnées aux 9° et 10° de l'article R. 5332-62 du code des transports.
 
-s) Des agents d'Ile-de-France Mobilités mentionnés à l'article R. 1241-66-19 du code des transports.
+s) Des agents d'Ile-de-France Mobilités mentionnés à l'article R. 1241-66-19 du code des transports ;
+
+t) Des personnes ayant déposé une déclaration ou une demande d'autorisation en application des dispositions des III et IV de l'article 33 de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense.
 
 2° Recrutement des membres des juridictions administratives, des magistrats de l'ordre judiciaire et des juges de proximité ;
 
@@ -117,4 +119,4 @@ p) Des agents des services de sécurité des bailleurs d'immeubles mentionnés a
 q) Des personnes physiques exerçant à titre individuel une activité de formation aux activités privées de sécurité ou exerçant les fonctions de dirigeant, de gérant ou d'associé d'une personne morale exerçant cette activité de formation.
 
 NOTA:
-Conformément au premier alinéa de l'article 7 du décret n° 2026-518 du 18 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1<sup>er</sup> juillet 2026.
+Conformément à l'article 18 du décret n° 2026-1239 du 22 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

@@ -15,7 +15,6 @@ Sont applicables en Nouvelle-Calédonie les dispositions du présent livre menti
 | R. 211-32 | Résultant du décret n° 2023-1388 du 29 décembre 2023. |
 | R. 211-33 et R. 211-34 | Résultant du décret n° 2023-776 du 14 août 2023 |
 | R. 213-2 à R. 213-7 | Résultant du décret n° 2024-221 du 12 mars 2024 |
-| R. 213-8 à R. 213-21 | Résultant du décret n° 2026-1259 du 26 décembre 2026 relatif à la mise en œuvre, par les opérateurs d'importance vitale, de dispositifs de protection contre les menaces résultant d'aéronefs circulant sans personne à bord |
 | R. 214-1 à R. 214-3 | Résultant du décret n° 2013-1113 relatif aux dispositions des livres Ier, II, IV et V de la partie réglementaire du code de la sécurité intérieure (Décrets en Conseil d'Etat et décrets simples) |
 | Au titre II |  |
 | R. 222-1 | Résultant du décret n° 2014-1641 du 26 décembre 2014 pris pour l'application des articles 15,18 et 19 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale |
@@ -46,7 +45,7 @@ Sont applicables en Nouvelle-Calédonie les dispositions du présent livre menti
 | R. 232-18 | Résultant du décret n° 2023-1013 du 2 novembre 2023 |
 | R. 232-19 à R. 232-22 | Résultant du décret n° 2022-751 du 29 avril 2022 portant dispositions règlementaires relatives à l'agence nationale des données de voyage |
 | R. 232-23 | Résultant du décret n° 2018-714 du 3 août 2018 |
-| R. 234-1 | Résultant du décret n° 2025-738 du 30 juillet 2025 |
+| R. 234-1 | Résultant du décret n° 2026-1239 du 22 décembre 2026 |
 | R. 234-2 | Résultant du décret n° 2014-1641 du 26 décembre 2014 pris pour l'application des articles 15,18 et 19 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale |
 | R. 234-3 | Résultant du décret n° 2024-237 du 18 mars 2024 |
 | R. 236-1 | Résultant du décret n° 2023-1013 du 2 novembre 2023 |

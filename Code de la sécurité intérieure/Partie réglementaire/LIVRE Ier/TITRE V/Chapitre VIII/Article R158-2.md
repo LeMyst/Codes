@@ -9,7 +9,7 @@ Sont applicables dans les Terres australes et antarctiques françaises, sous ré
 | R. 113-1 | Résultant du décret n° 2025-70 du 27 janvier 2025 |
 | R. 113-2 | Résultant du décret n° 2013-1113 du 4 décembre 2013 |
 | R. 114-1 | Résultant du décret n° 2018-141 du 27 février 2018 |
-| R. 114-2, sauf le k, le q et le r du 1°, le q du 3°, le n et le o du 4° | Résultant du décret n° 2026-518 du 18 juin 2026 complétant la liste des décisions pouvant donner lieu à une enquête administrative en application de l'article L. 114-1 du code de la sécurité intérieure |
+| R. 114-2, sauf le k, le q et le r du 1°, le q du 3°, le n et le o du 4° | Résultant du décret n° 2026-1239 du 22 décembre 2026 |
 | R. 114-3 | Résultant du décret n° 2020-1773 du 21 décembre 2020 |
 | R. 114-4 | Résultant du décret n° 2013-1113 relatif aux dispositions des livres Ier, II, IV et V de la partie réglementaire du code de la sécurité intérieure (Décrets en Conseil d'Etat et décrets simples) |
 | R. 114-5 | Résultant du décret n° 2023-557 du 3 juillet 2023 |
@@ -31,4 +31,4 @@ Sont applicables dans les Terres australes et antarctiques françaises, sous ré
 | R. 141-1 | Résultant du décret n° 2013-1113 relatif aux dispositions des livres Ier, II, IV et V de la partie réglementaire du code de la sécurité intérieure (Décrets en Conseil d'Etat et décrets simples) |
 
 NOTA:
-Conformément au rectificatif du décret n° 2023-1171 du 13 décembre 2023 (ARMD2328243Z), ces dispositions entrent en vigueur le 1er janvier 2024.
+Conformément à l'article 18 du décret n° 2026-1239 du 22 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

@@ -14,6 +14,9 @@ e) L'exigence d'une attestation de conformité, conformément à l'article D. 54
 
 Ils peuvent également inclure un contrôle par un tiers, le cas échéant accrédité.
 
-Ces critères sont fixés par arrêté du ministre chargé de l'environnement, à l'exception des matières définies à l'article L. 255-1 du code rural et de la pêche maritime dont les critères sont fixés conformément aux dispositions des articles L. 255-1 et suivant du même code. Ces critères peuvent être fixés pour une durée déterminée.
+Ces critères sont fixés par arrêté du ministre chargé de l'environnement ou pour les matières fertilisantes et les supports de culture par arrêté conjoint des ministres chargés de l'agriculture, de l'économie, de la transition écologique et de la santé. Ces critères peuvent être fixés pour une durée déterminée.
 
 Tout producteur ou détenteur de déchets entrant dans le champ d'application de l'arrêté mentionné à l'alinéa précédent peut mettre en œuvre la procédure de sortie de statut de déchets établie dans cet arrêté, s'il en respecte les dispositions.
+
+NOTA:
+Conformément au I de l'article 3 du décret n° 2026-919 du 18 septembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

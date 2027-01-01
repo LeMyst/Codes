@@ -64,4 +64,9 @@ IV.-Sont exclus du champ d'application de la présente section :
 
 3° Les installations nucléaires de base telles que définies à l'article L. 593-2 ;
 
-4° Les monuments funéraires.
+4° Les monuments funéraires ;
+
+5° Les produits ou les matériaux destinés exclusivement à être employés pour la réalisation d'ouvrages de génie civil et de travaux publics.
+
+NOTA:
+Conformément à l'article 14 du décret n° 2026-1308 du 28 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

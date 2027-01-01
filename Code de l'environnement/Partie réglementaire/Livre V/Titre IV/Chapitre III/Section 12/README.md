@@ -1,9 +1,7 @@
-# Section 12 : Produits textiles d'habillement, chaussures, linge de maison destinés aux ménages, et produits textiles neufs pour la maison
+# Section 12 : Produits textiles, accessoires textiles et chaussures
 
-- [Article R543-214](Article%20R543-214.md)
-- [Article R543-215](Article%20R543-215.md)
+- [Sous-section 1 : Dispositions générales](Sous-section%201/README.md)
+- [Sous-section 2 : Dispositions relatives à l'obligation de responsabilité élargie du producteur](Sous-section%202/README.md)
+- [Sous-section 3 : Exigences minimales applicables aux transferts transfrontaliers](Sous-section%203/README.md)
 - [Article R543-221](Article%20R543-221.md)
-- [Article R543-216](Article%20R543-216.md)
-- [Article R543-218](Article%20R543-218.md)
-- [Article R543-219](Article%20R543-219.md)
 - [Article R543-220](Article%20R543-220.md)

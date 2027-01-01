@@ -8,6 +8,8 @@ I.-Pour les locaux affectés en tout ou partie au logement, l'aide financière m
 
 3° 100 % quand les bénéficiaires sont des personnes recevant l'allocation de solidarité mentionnée à l'article L. 815-1 du code de la sécurité sociale ou une des aides sociales définies aux titres Ier, III, IV du livre II du code de l'action sociale et des familles.
 
+Toutefois, lorsque la demande est déposée entre le 1er janvier 2027 et le 31 décembre 2029 inclus et que le bénéficiaire recourt à une assistance à maîtrise d'ouvrage pour l'ensemble des opérations allant de la conception de l'opération d'insonorisation à la réception des travaux, l'aide financière prévue aux 1° et 2° est portée à 100 %.
+
 II.-Pour les locaux affectés en tout ou partie au logement, le montant des prestations à prendre en considération ne peut dépasser un plafond fixé par arrêté conjoint des ministres chargés de l'écologie, des transports, du logement et du budget, en fonction des caractéristiques du logement et de la zone du plan de gêne sonore où il est situé.
 
 III.-Pour les établissements d'enseignement et les locaux à caractère sanitaire ou social, l'aide financière à l'insonorisation est de 100 % du montant des prestations éligibles à l'aide réellement exécutées.
@@ -19,3 +21,6 @@ V. - A l'achèvement de l'ensemble des travaux dûment attesté par leurs soins,
 VI. - Dès la notification de la décision d'attribution de l'aide, les riverains ayant droit à un taux d'aide supérieur à 80 % peuvent recevoir, sur leur demande, en vue de verser des acomptes aux entreprises, la part de l'aide qui excède ces 80 %.
 
 VII. - Dans tous les cas, l'exploitant de l'aérodrome peut vérifier, avant de verser l'aide, la conformité des travaux aux devis qui lui ont été soumis.
+
+NOTA:
+Conformément à l'article 3 du décret n° 2026-1182 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du 3° de l'article 1er du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

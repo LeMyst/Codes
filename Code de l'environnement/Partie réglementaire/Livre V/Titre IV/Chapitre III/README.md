@@ -11,7 +11,7 @@
 - [Section 9 : Voitures particulières, camionnettes, véhicules à moteur à deux ou trois roues et quadricycles à moteur](Section%209/README.md)
 - [Section 10 : Equipements électriques et électroniques](Section%2010/README.md)
 - [Section 11 : Imprimés papiers et papiers à usage graphique destinés à être imprimés](Section%2011/README.md)
-- [Section 12 : Produits textiles d'habillement, chaussures, linge de maison destinés aux ménages, et produits textiles neufs pour la maison](Section%2012/README.md)
+- [Section 12 : Produits textiles, accessoires textiles et chaussures](Section%2012/README.md)
 - [Section 13 : Biodéchets](Section%2013/README.md)
 - [Section 14 : Produits chimiques pouvant présenter un risque significatif pour la santé et l'environnement](Section%2014/README.md)
 - [Section 15 : Eléments d'ameublement](Section%2015/README.md)

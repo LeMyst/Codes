@@ -1,8 +1,8 @@
 # Article L542-10-2
 
-I. - Le produit du tarif de stockage de la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives prévu au 2° de l'article L. 433-9 du code des impositions sur les biens et services est affecté :
+I. - Le produit du tarif de stockage de la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives prévu au 2° de l'article L. 433-15 du code des impositions sur les biens et services est affecté :
 
-1° Pour les sommes recouvrées au titre des installations de stockage de déchets mentionnées au 2° de l'article L. 433-16 du même code :
+1° Pour les sommes recouvrées au titre des installations de stockage de déchets mentionnées au 2° de l'article L. 433-22 du même code :
 
 a) Aux établissements publics de coopération intercommunale dont au moins une commune est située dans la zone d'implantation, pour une fraction comprise entre 15 % et 25 % ;
 
@@ -14,7 +14,7 @@ La somme déterminée en application du b du présent 1° est répartie en un no
 
 La somme déterminée en application du c est répartie en un nombre de parts égal au nombre de départements sur le territoire desquels est située une partie de la zone de solidarité, chacune comprise entre un cinquième et quatre cinquièmes. Chacune de ces parts est reversée aux communes et aux établissements publics de coopération intercommunale du département correspondant pour la réalisation de projets concourant à la solidarité entre les collectivités contribuant à l'accueil des installations, sur la base d'un arrêté du représentant de l'Etat dans le département pris sur proposition du conseil départemental ;
 
-2° Pour les sommes recouvrées au titre des installations de stockage de déchets mentionnées au 3° de l'article L. 433-16 du code des impositions sur les biens et services :
+2° Pour les sommes recouvrées au titre des installations de stockage de déchets mentionnées au 3° de l'article L. 433-22 du code des impositions sur les biens et services :
 
 a) Aux communes de la zone d'implantation, pour une fraction comprise entre 1 % et 6 % ;
 
@@ -43,3 +43,6 @@ II. - Pour l'application du I, il est entendu par :
 3° Zone de solidarité : le territoire des départements dont au moins l'une des communes est située dans la zone de proximité, à l'exclusion des zones d'implantation et de proximité définies respectivement aux 1° et 2°.
 
 Les zones définies aux 1°, 2° et 3° sont précisées par décret.
+
+NOTA:
+Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.

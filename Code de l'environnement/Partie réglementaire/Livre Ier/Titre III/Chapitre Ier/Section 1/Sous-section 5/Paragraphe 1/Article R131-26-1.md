@@ -8,9 +8,9 @@ La mission de suivi et d'observation des filières à responsabilité élargie p
 
 3° La mise à disposition du public des informations mentionnées à l'article L. 541-10-14, dans les conditions prévues à cet article ;
 
-4° La réalisation de l'enquête de composition portant sur les déchets municipaux en mélange prévue par le paragraphe 5 de l'article 69 du règlement (UE) 2023/1542 du 12 juillet 2023.
+4° La réalisation de l'enquête de composition portant sur les déchets municipaux en mélange.
 
 L'agence est l'autorité administrative mentionnée aux articles L. 541-10-13 et L. 541-10-14.
 
 NOTA:
-Conformément au premier alinéa de l'article 7 du décret n° 2024-1221 du 27 décembre 2024, ces dispositions entrent en vigueur le 18 août 2025.
+Conformément au premier alinéa de l'article 4 du décret n° 2026-1307 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 1<sup>er</sup> du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

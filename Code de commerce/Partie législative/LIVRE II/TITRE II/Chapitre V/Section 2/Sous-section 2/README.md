@@ -25,6 +25,7 @@
 - [Article L225-78](Article%20L225-78.md)
 - [Article L225-79](Article%20L225-79.md)
 - [Article L225-79-2](Article%20L225-79-2.md)
+- [Article L225-79-3](Article%20L225-79-3.md)
 - [Article L225-80](Article%20L225-80.md)
 - [Article L225-81](Article%20L225-81.md)
 - [Article L225-82](Article%20L225-82.md)

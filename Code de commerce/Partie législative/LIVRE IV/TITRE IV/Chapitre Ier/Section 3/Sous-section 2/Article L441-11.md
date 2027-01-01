@@ -8,7 +8,7 @@ II.-Le délai de paiement, par tout producteur, revendeur ou prestataire de serv
 
 a) Trente jours après la date de livraison ;
 
-b) Ou, en cas de facture périodique au sens du 3 du I de l'article 289 du code général des impôts, trente jours après la fin de la décade de livraison ;
+b) Ou, en cas de facture périodique permise en application de l'article L. 216-42 du code des impositions sur les biens et services, trente jours après la fin de la décade de livraison ;
 
 Le délai mentionné à l'alinéa précédent s'applique sauf disposition dérogatoire figurant dans les contrats types pluriannuels liant les fournisseurs de raisins ou de moût destinés à l'élaboration deproduits relevant des catégories fiscales des vins tranquilles et mousseux en application des articles L. 313-15 et L. 313-16 du code des impositions sur les biens et services et leurs acheteurs directs, sous réserve que ces contrats aient été rendus obligatoires conformément à l'article 164 du règlement (UE) n° 1308/2013 du 17 décembre 2013 avant le 1er janvier 2019 et que leur extension soit renouvelée à compter de cette date sans modification significative des conditions de paiement au détriment des fournisseurs de raisins et de moût.
 
@@ -43,4 +43,4 @@ b) Soixante-quinze jours nets après la date d'émission de la facture pour la p
 III.-Le délai maximum mentionné aux 6° à 10° du II est expressément stipulé par contrat et ne doit pas constituer un abus manifeste à l'égard du créancier. A défaut de stipulation expresse, le délai prévu au deuxième alinéa du I de l'article L. 441-10 est applicable.
 
 NOTA:
-Conformément à 43 de l’ordonnance n° 2023-120, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

@@ -16,7 +16,17 @@ En cas d'égalité des voix, les candidats dont le contrat de travail est le plu
 
 Les autres modalités du scrutin sont fixées par les statuts.
 
+Un décret en Conseil d'Etat précise en tant que de besoin les modalités selon lesquelles les statuts doivent comporter des règles visant à ce que la désignation de l'ensemble des administrateurs salariés tant en application de l'article L. 225-27 que de l'article L. 225-27-1, s'opère de manière à assurer une représentation équilibrée des femmes et des hommes, conformément à l'article L. 225-18-1.
+
 Les contestations relatives à l'électorat, à l'éligibilité et à la régularité des opérations électorales sont portées devant le juge du tribunal judiciaire qui statue en dernier ressort dans les conditions prévues par le premier alinéa de l'article L. 433-11 du code du travail.
 
 NOTA:
-Conformément à l'article 36 de l'ordonnance n° 2019-964 du 18 septembre 2019, ces dispositions entrent en vigueur au 1er janvier 2020.
+Conformément à l'article 26 de l'ordonnance n° 2024-934 du 15 octobre 2024 :
+
+I. - Les articles 1er à 22 de ladite ordonnance entrent en vigueur au 1er janvier 2027.
+
+II. - Dans les sociétés remplissant les conditions de seuils mentionnées au 2° bis de l'article L. 22-10-10 du code de commerce, les articles 1 à 13, 15, 17, 18, 20, et 22 sont applicables à compter du 1er janvier 2026.
+
+Les articles 14, 16, 19 et 21 leur sont applicables à compter du 30 juin 2026.
+
+Par dérogation, ces mêmes sociétés peuvent faire application des dispositions du 9e alinéa de l'article L. 225-28 dans sa rédaction issue de ladite ordonnance, à compter de sa publication.

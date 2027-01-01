@@ -1,9 +1,13 @@
 # Paragraphe 2 : Du directoire et du conseil de surveillance
 
 - [Article L22-10-18](Article%20L22-10-18.md)
+- [Article L22-10-18-1](Article%20L22-10-18-1.md)
+- [Article L22-10-18-2](Article%20L22-10-18-2.md)
 - [Article L22-10-19](Article%20L22-10-19.md)
 - [Article L22-10-20](Article%20L22-10-20.md)
+- [Article L22-10-20-1](Article%20L22-10-20-1.md)
 - [Article L22-10-21](Article%20L22-10-21.md)
+- [Article L22-10-21 bis](Article%20L22-10-21%20bis.md)
 - [Article L22-10-21-1](Article%20L22-10-21-1.md)
 - [Article L22-10-22](Article%20L22-10-22.md)
 - [Article L22-10-23](Article%20L22-10-23.md)

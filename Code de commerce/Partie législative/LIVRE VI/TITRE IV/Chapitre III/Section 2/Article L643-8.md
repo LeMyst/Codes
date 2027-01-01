@@ -26,7 +26,7 @@ I.-Sans préjudice du droit de propriété ou de rétention opposable à la proc
 
 12° Les autres créances non soumises à l'interdiction énoncée au premier alinéa de l'article L. 622-7, restées impayées, selon leur rang ;
 
-13° Les créances garanties par le privilège du Trésor établi à l'article 1920 du code général des impôts, à l'exception des créances de toutes natures en matière de contributions indirectes et de celles mentionnées à l'article 379 du code des douanes ;
+13° Les créances garanties par le privilège du Trésor établi à l'article 1920 du code général des impôts, à l'exception de celles mentionnées au 15° ;
 
 14° Les créances garanties par un nantissement, par le privilège du bailleur prévu à l'article 2332 du code civil dans la limite de six mois de loyers et celles garanties par le privilège prévu aux article L. 141-5 et suivants ;
 
@@ -39,4 +39,4 @@ Le tout sans préjudice des autres droits de préférence.
 II.-La part correspondant aux créances sur l'admission desquelles il n'aurait pas été statué définitivement et, notamment, les rémunérations des dirigeants sociaux tant qu'il n'aura pas été statué sur leur cas, ainsi que celle correspondant aux frais de justice prévisibles, est mise en réserve.
 
 NOTA:
-Conformément au III de l'article 14 de la loi n° 2023-973 du 23 octobre 2023, ces dispositions s'appliquent aux liquidations judiciaires ouvertes ou prononcées après la promulgation de la présente loi.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

@@ -1,6 +1,7 @@
 # Paragraphe 1er : Du conseil d'administration et de la direction générale
 
 - [Article L22-10-3](Article%20L22-10-3.md)
+- [Article L22-10-3 bis](Article%20L22-10-3%20bis.md)
 - [Article L22-10-3-1](Article%20L22-10-3-1.md)
 - [Article L22-10-4](Article%20L22-10-4.md)
 - [Article L22-10-5](Article%20L22-10-5.md)
@@ -9,6 +10,7 @@
 - [Article L22-10-8](Article%20L22-10-8.md)
 - [Article L22-10-9](Article%20L22-10-9.md)
 - [Article L22-10-10](Article%20L22-10-10.md)
+- [Article L22-10-10-1](Article%20L22-10-10-1.md)
 - [Article L22-10-11](Article%20L22-10-11.md)
 - [Article L22-10-12](Article%20L22-10-12.md)
 - [Article L22-10-13](Article%20L22-10-13.md)

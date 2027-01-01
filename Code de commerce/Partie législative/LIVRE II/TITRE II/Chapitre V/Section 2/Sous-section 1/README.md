@@ -14,6 +14,7 @@
 - [Article L225-26](Article%20L225-26.md)
 - [Article L225-27](Article%20L225-27.md)
 - [Article L225-27-1](Article%20L225-27-1.md)
+- [Article L225-27-2](Article%20L225-27-2.md)
 - [Article L225-28](Article%20L225-28.md)
 - [Article L225-29](Article%20L225-29.md)
 - [Article L225-30](Article%20L225-30.md)

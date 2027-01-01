@@ -22,7 +22,7 @@ a) Sur les trottoirs, à l'exception des motocyclettes, tricycles à moteur et c
 
 b) Sur les voies vertes à l'exception des véhicules autorisés à y circuler en application des règles de circulation mentionnées à l'article R. 411-3-2, les bandes et pistes cyclables ;
 
-c) Sur une distance de cinq mètres en amont des passages piétons dans le sens de la circulation, en dehors des emplacements matérialisés à cet effet ;
+c) Sur une distance de cinq mètres en amont des passages piétons dans le sens de la circulation ;
 
 d) Au droit des bouches d'incendie. ;
 

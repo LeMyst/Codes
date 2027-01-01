@@ -22,12 +22,12 @@ f) Montant de la remise nette allouée pour les cigares et cigarillos et montant
 
 5° Pour les déclarations susmentionnées, les taux permettant les différentes liquidations et calculs de rémunération des débitants, exprimés par rapport au montant total des livraisons de tabacs manufacturés, sont fixés conformément au tableau ci-après :
 
-|  | A compter du 1<sup>er</sup> janvier 2026 |
+| Période | France continentale et Corse |
 | -- | -- |
-| Remise brute due aux débitants (toutes catégories fiscales de tabacs manufacturés) | 10,29 % |
-| Remise nette due aux débitants (toutes catégories fiscales de tabacs manufacturés) | 8,35 % |
-| Droit de licence | 1,78 % |
-| Cotisation au R. A. V. G. D. T. | 0,16 % |
+| Remise brute due aux débitants (toutes catégories fiscales<br>de tabacs manufacturés) | 10,29 % |
+| Remise nette due aux débitants (toutes catégories fiscales<br>de tabacs manufacturés) | 8,58 % |
+| Droit de licence | 1,55 % |
+| Cotisation au R.A.V.G.D.T | 0,16 % |
 
 NOTA:
-Conformément à l’article 2 de l’arrêté du 19 décembre 2025 (NOR : CPPD2534342A), ces dispositions, dans leur rédaction issue de l'article 1er de l'arrêté précité, entrent en vigueur le 1<sup>er</sup> janvier 2026.
+Conformément à l’article 2 de l’arrêté du 16 décembre 2026 (NOR : CPPD2634146A), ces dispositions, dans leur rédaction issue de l'article 1er de l'arrêté précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

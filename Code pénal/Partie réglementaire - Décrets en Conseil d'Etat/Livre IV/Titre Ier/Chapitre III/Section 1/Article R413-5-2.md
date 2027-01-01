@@ -14,5 +14,7 @@ I. - Est puni de l'amende prévue pour les contraventions de la cinquième class
 
 II. − Est puni de la même amende le fait, pour toute personne, de faire obstacle à l'accomplissement des missions des personnels qui, au sein d'un service, d'un établissement ou d'une entreprise comprenant une zone à régime restrictif, sont chargés de la protection de cette zone.
 
+III. - Est puni de la même amende le fait, pour toute personne exerçant une fonction d'autorité hiérarchique mentionnée au IV de l'article 33 de la loi n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense, de se prononcer sans avoir recueilli l'avis conforme du ministre ou de faire droit à la demande en méconnaissance d'un avis défavorable du ministre.
+
 NOTA:
-Conformément à l’article 5 du décret n° 2024-430 du 14 mai 2024, ces dispositions entrent en vigueur le 1er janvier 2025.
+Conformément à l'article 18 du décret n° 2026-1239 du 22 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

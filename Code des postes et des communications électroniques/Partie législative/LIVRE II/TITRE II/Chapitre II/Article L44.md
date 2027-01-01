@@ -74,7 +74,7 @@ Le montant de la taxe dû par l'opérateur est fixé :
 
 Le montant dû au titre de l'attribution est calculé au prorata de sa durée.
 
-Le recouvrement de la taxe est assuré selon les procédures, sûretés, garanties et sanctions applicables aux taxes sur le chiffre d'affaires.
+Le recouvrement de la taxe est assuré dans les conditions prévues par les dispositions du livre II du code général des impôts et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services.
 
 Ne donnent pas lieu au versement de la taxe :
 
@@ -110,3 +110,6 @@ VI. - L'autorité peut préciser les catégories de numéros du plan national de
 L'autorité peut préciser les mesures que les opérateurs mettent en œuvre pour interrompre l'acheminement des appels et des messages émis au départ de leurs réseaux, transitant à travers ceux-ci ou terminés sur ceux-ci qui ne respectent pas cette interdiction.
 
 L'autorité définit une catégorie de numéros consacrés aux appels et messages concourant à un objectif d'intérêt général, notamment en favorisant le pluralisme des courants de pensée et d'opinion ou en contribuant au maintien de l'ordre public économique, pour laquelle l'interdiction prévue au premier alinéa du présent VI ne s'applique pas. Un arrêté des ministres chargés de la consommation et des communications électroniques fixe la liste des organisations pouvant être affectataires d'un numéro de cette catégorie.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

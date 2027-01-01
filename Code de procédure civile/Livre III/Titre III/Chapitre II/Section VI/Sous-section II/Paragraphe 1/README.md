@@ -1,4 +1,4 @@
-# Paragraphe 1 : Dispositions générales.
+# Paragraphe 1 : Dispositions générales
 
 - [Article 1359](Article%201359.md)
 - [Article 1360](Article%201360.md)

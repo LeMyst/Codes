@@ -1,6 +1,12 @@
 # Article 1359
 
-En cas de pluralité d'assignations, le demandeur au partage est celui qui a fait en premier enrôler son assignation au greffe du tribunal judiciaire.
+En cas de pluralité d'assignations, le demandeur à la liquidation ou au partage est celui qui a fait en premier enrôler son assignation au greffe du tribunal judiciaire.
 
 NOTA:
-Conformément à l’article 9 du décret n° 2019-966 du 18 septembre 2019, les présentes dispositions entrent en vigueur le 1er janvier 2020.
+Conformément au 1° de l’article 4 du décret n° 2026-964 du 18 octobre 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, entrent en vigueur le 1<sup>er</sup> janvier 2027 et sont applicables aux instances introduites à compter de cette date. Par dérogation audit 1°, ce décret est applicable aux instances en cours :
+
+a) Lorsque le juge commis et le notaire commis n'ont pas été désignés et que l'ordonnance de clôture n'a pas été rendue ;
+
+b) Lorsque, alors même que le juge commis et le notaire commis ont déjà été désignés, les avocats des parties sollicitent conjointement sur présentation d'un accord écrit l'application du présent décret.
+
+Le délai mentionné au dernier alinéa du nouvel article 1364 court alors à compter de la nouvelle désignation des juge commis et notaire commis.

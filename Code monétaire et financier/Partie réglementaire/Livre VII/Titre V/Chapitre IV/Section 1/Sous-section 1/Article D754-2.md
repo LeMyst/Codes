@@ -1,6 +1,6 @@
 # Article D754-2
 
-I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
 | Articles applicables | Dans leur rédaction résultant du décret |
 | -- | -- |
@@ -11,13 +11,13 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
 | D. 312-8 et D. 312-8-2 | n° 2022-347 du 11 mars 2022 |
 | D. 312-23 et D. 312-24 | n° 2019-1213 du 21 novembre 2019 |
 
-II.-Pour l'application du I :
+II. - Pour l'application du I :
 
 1° A l'article D. 312-1-1 :
 
 a) Au 7° du A du I, les mots : " en euros dans la zone euro " sont remplacés par les mots : " en francs CFP " et les mots : " en euro avec une carte " sont remplacés par les mots : " en francs CFP avec une carte " ;
 
-b) Au 9°, au 10° et au 11° du A du I, les occurrences du mot : " SEPA " sont remplacées par les mots : " local ou SEPA COM Pacifique " ;
+b) Au 9°, au 10° et au 11° du A du I, au 1° et au 2° du b du A du II, au 10°, au 11°, au 12°, au 13° et au 24° du B du II, les occurrences du mot : " SEPA " sont remplacées par les mots : " local ou SEPA COM Pacifique " ;
 
 c) Le 1° et le 2° du b du B du I sont remplacés par les dispositions suivantes :
 
@@ -35,6 +35,8 @@ e) Il est inséré un 16° bis ainsi rédigé :
 
 " 16° bis Frais par opposition administrative : le compte est débité des frais bancaires liés à une procédure du Trésor public pour le recouvrement de sommes dues à l'Etat notamment au titre d'amendes ou de condamnations pécuniaires de caractère pénal ; "
 
+f) Au 39° et au 40° du B du II, les mots : "la Banque de France" sont remplacés par les mots : "l'Institut d'émission d'outre-mer ;"
+
 1° bis A l'article D. 312-1-3 :
 
 a) Les références au crédit immobilier et aux sûretés sont remplacées par les références aux dispositions applicables localement ayant le même objet ;
@@ -48,4 +50,4 @@ b) Pour l'application du dernier alinéa, la référence à l'Institut national 
 3° Aux articles D. 312-5 et D. 312-5-1, toutes les occurrences des mots : " dans l'Union européenne " sont remplacées par les mots : " en France ".
 
 NOTA:
-Conformément à l'article 3 du décret n° 2025-1363 du 26 décembre 2025, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er janvier 2026.
+Conformément à l'article 3 du décret n° 2026-1225 du 21 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027. Elles s'appliquent aux dénominations communes des principaux frais et services bancaires dans les plaquettes tarifaires dont les tarifs bancaires sont modifiés à compter de cette date.

@@ -8,9 +8,7 @@ III. – Au cours du mois de janvier de chaque année, est fourni sur support pa
 
 IV. - Lorsqu'un service de conversion monétaire est proposé au payeur, avant l'initiation de l'opération de paiement et lorsque ce service de conversion monétaire est proposé au distributeur automatique de billets, au point de vente ou par le bénéficiaire, la partie qui le propose au payeur est tenue de lui fournir, sur support papier ou sur un autre support durable, l'information relative à les frais appliqués, ainsi que du taux de change qui sera utilisé aux fins de la conversion de l'opération de paiement.
 
-V. – Un décret pris sur avis du comité consultatif du secteur financier établit une dénomination commune des principaux frais et services bancaires que les banques sont tenues de respecter.
+V. – Un décret pris sur avis du comité consultatif du secteur financier établit une dénomination commune des principaux frais et services bancaires que les banques sont tenues de respecter dans leurs relations avec les utilisateurs professionnels et non professionnels.
 
 NOTA:
-Conformément à l'article 29 de l'ordonnance n° 2017-1433 du 4 octobre 2017, les dispositions du présent article entrent en vigueur le 1er avril 2018.
-
-Au lieu de " l'information relative à les frais appliqués ", lire " l’information relative à tous les frais appliqués ".
+Conformément au premier alinéa du II de l'article 29 de la loi n° 2026-403 du 26 mai 2026, ces dispositions, dans leur rédaction résultant du b du 3° du I du même article, entrent en vigueur le 1<sup>er</sup> janvier 2027.

@@ -1,6 +1,6 @@
 # Article L3332-17-1
 
-I.-Peut prétendre à l'agrément " entreprise solidaire d'utilité sociale " l'entreprise qui relève de l'article 1er de la loi n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire et qui remplit les conditions cumulatives suivantes :
+I. - Peut prétendre à l'agrément " entreprise solidaire d'utilité sociale " l'entreprise qui relève de l'article 1er de la loi n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire et qui remplit les conditions cumulatives suivantes :
 
 1° L'entreprise poursuit à titre principal l'un au moins des objectifs suivants :
 
@@ -20,45 +20,13 @@ b) Les sommes versées, y compris les primes, au salarié ou dirigeant le mieux 
 
 5° La condition mentionnée au 1° figure dans les statuts.
 
-II.-Bénéficient de plein droit de l'agrément mentionné au I, sous réserve de satisfaire aux conditions fixées à l'article 1er de la loi n° 2014-856 du 31 juillet 2014 précitée et aux conditions fixées aux 3° et 4° du I du présent article :
+II. - Pour l'obtention de l'agrément mentionné au I, est présumée satisfaire aux conditions énoncées aux 1° et 2° du même I l'entreprise de l'économie sociale et solidaire qui exerce des activités poursuivant une utilité sociale, au sens de l'article 2 de la loi n° 2014-856 du 31 juillet 2014 précitée, et qui appartient à l'une des catégories fixées par décret.
 
-1° Les entreprises d'insertion ;
+III. - Sont assimilés aux entreprises solidaires d'utilité sociale agréées en application du présent article les placements collectifs dont l'actif est composé pour au moins 50 % de titres émis par des entreprises solidaires d'utilité sociale définies au présent article ou par des entreprises qui leur sont assimilées sur le fondement du droit européen.
 
-2° Les entreprises de travail temporaire d'insertion ;
+IV. - Les entreprises solidaires d'utilité sociale ou celles qui sont déclarées assimilées à celles-ci sont agréées par l'autorité compétente.
 
-3° Les associations intermédiaires ;
-
-4° Les ateliers et chantiers d'insertion ;
-
-5° Les organismes d'insertion sociale relevant de l'article L. 121-2 du code de l'action sociale et des familles ;
-
-6° Les services de l'aide sociale à l'enfance ;
-
-7° Les centres d'hébergement et de réinsertion sociale ;
-
-8° Les régies de quartier ;
-
-9° Les entreprises adaptées ;
-
-10° (abrogé) ;
-
-11° Les établissements et services d'accompagnement par le travail ;
-
-12° Les organismes agréés mentionnés à l'article L. 365-1 du code de la construction et de l'habitation ;
-
-13° Les associations et fondations reconnues d'utilité publique et considérées comme recherchant une utilité sociale au sens de l'article 2 de la loi n° 2014-856 du 31 juillet 2014 précitée ;
-
-14° Les organismes agréés mentionnés à l'article L. 265-1 du code de l'action sociale et des familles ;
-
-15° Les établissements et services accompagnant et accueillant des enfants et des adultes handicapés mentionnés aux 2°, 3° et 7° du I de l'article L. 312-1 du même code ;
-
-16° Les personnes morales ayant conclu une convention mentionnée au deuxième alinéa de l'article L. 281-2-1 dudit code et dont la mission principale est d'assurer le projet de vie sociale et partagée.
-
-III.-Sont assimilés aux entreprises solidaires d'utilité sociale agréées en application du présent article les placements collectifs dont l'actif est composé pour au moins 50 % de titres émis par des entreprises solidaires d'utilité sociale définies au présent article ou par des entreprises qui leur sont assimilées sur le fondement du droit européen.
-
-IV.-Les entreprises solidaires d'utilité sociale ou celles qui sont déclarées assimilées à celles-ci sont agréées par l'autorité compétente.
-
-V.-Un décret en Conseil d'Etat précise les conditions d'application du présent article.
+V. - Un décret en Conseil d'Etat précise les conditions d'application du présent article.
 
 NOTA:
-Conformément au B du V de l'article 3 de la loi n° 2024-537 du 13 juin 2024, ces dispositions entrent en vigueur le 1er janvier 2025.
+Conformément au second alinéa du XV de l'article 5 de la loi n° 2026-403 du 26 mai 2026, ces dispositions, dans leur rédaction résultant du 7° du X de l'article précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

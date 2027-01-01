@@ -8,7 +8,7 @@ France compétences est une institution nationale publique dotée de la personna
 
 3° D'assurer la répartition et le versement des fonds issus des contributions mentionnées au I de l'article L. 6131-4 ainsi qu'aux articles L. 6323-36, L. 6331-48, L. 6331-53 et L. 6331-65 dédiées au financement de la formation professionnelle, en fonction des conditions d'utilisation des ressources allouées, des effectifs et des catégories de public, dans des conditions fixées par un décret qui précise, notamment, la liste des informations relatives aux entreprises redevables de ces contributions transmises à France compétences par les organismes chargés du recouvrement de ces fonds. Ces fonds sont affectés :
 
-a) A la Caisse des dépôts et consignations, pour le financement du compte personnel de formation ;
+a) A la Caisse des dépôts et consignations, pour le financement du compte personnel de formation lorsqu'il est mobilisé par son titulaire au moyen du service dématérialisé mentionné à l'article L. 6323-9 ;
 
 b) A l'Etat, pour la formation des demandeurs d'emploi, dans la limite d'un montant fixé chaque année par le conseil d'administration de France compétences ;
 
@@ -16,11 +16,11 @@ c) Aux opérateurs de compétences, selon leur champ d'intervention pour l'aide 
 
 d) Aux régions ;
 
-e) (Abrogé) ;
+e) Abrogé ;
 
 f) Aux opérateurs chargés de la mise en œuvre du conseil en évolution professionnelle désignés au titre du 4° ;
 
-g) Aux commissions paritaires interprofessionnelles régionales mentionnées à l'article L. 6323-17-6 ;
+g) A l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 pour le financement du projet de transition professionnelle mentionné à l'article L. 6323-17-1, en intégrant les fonds correspondant aux droits acquis au titre du compte personnel de formation du salarié mobilisés en application du premier alinéa du même article L. 6323-17-1, selon des modalités prévues par convention et dans la limite des crédits ouverts par la loi de finances ;
 
 h) Aux fonds d'assurance-formation de non-salariés mentionnés à l'article L. 6332-9, sur la base de la nature d'activité du travailleur indépendant déterminée dans les conditions mentionnées aux cinquième à huitième alinéas de l'article L. 6331-50 ;
 
@@ -28,7 +28,9 @@ h) Aux fonds d'assurance-formation de non-salariés mentionnés à l'article L. 
 
 4° bis De prendre toute mesure visant à l'équilibre du budget dont elle a la charge, notamment en révisant les recommandations mentionnées aux a et f du 10° du présent article. L'équilibre du budget est réputé atteint lorsque les dépenses totales n'excèdent pas les recettes existantes, y compris reports à nouveau et hors emprunt bancaire ;
 
-5° De verser aux commissions paritaires interprofessionnelles régionales mentionnées à l'article L. 6323-17-6 des fonds pour le financement de projets de transition professionnelle mentionnés à l'article L. 6323-17-1 et de projets de reconversion professionnelle mentionnés au 4° du I de l'article L. 4163-7 selon des modalités fixées par décret ;
+5° De verser à l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 des fonds pour le financement de projets de transition professionnelle mentionnés à l'article L. 6323-17-1 ;
+
+5° bis De verser aux commissions paritaires interprofessionnelles régionales mentionnées à l'article L. 6323-17-6 des fonds pour le financement de projets de reconversion professionnelle mentionnés au 4° du I de l'article L. 4163-7 selon des modalités déterminées par décret ;
 
 6° D'assurer la veille, l'observation et la transparence des coûts et des règles de prise en charge en matière de formation professionnelle, lorsque les prestataires perçoivent un financement d'un opérateur de compétences, de la commission mentionnée à l'article L. 6323-17-6, des fonds d'assurances formation de non-salariés, de l'Etat, des régions, de la Caisse des dépôts et consignations, de l'opérateur France Travail et de l'institution mentionnée à l'article L. 5214-1, de collecter à cette fin les informations transmises par les prestataires de formation et de publier des indicateurs permettant d'apprécier la valeur ajoutée des actions de formation. A ce titre, elle est associée à la mise en œuvre du partage d'informations prévu à l'article L. 6353-10 et rend compte annuellement de l'usage des fonds de la formation professionnelle et du conseil en évolution professionnelle. Les centres de formation d'apprentis ont l'obligation de transmettre à France compétences tout élément relatif à la détermination de leurs coûts ;
 
@@ -48,7 +50,7 @@ c) L'articulation des actions en matière d'orientation, de formation profession
 
 d) La garantie de l'égal accès de tous les actifs à la formation professionnelle continue et à l'apprentissage ;
 
-e) Toute question relative à la formation professionnelle continue et à l'apprentissage, notamment à leurs modalités d'accès et à leur financement ;
+e) Toute question relative à la formation professionnelle continue et à l'apprentissage, notamment à leurs modalités d'accès et à leur financement, sous réserve des missions assurées par l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 du présent code ;
 
 f) Les modalités et règles de prise en charge des financements alloués au titre du compte personnel de formation mentionné à l'article L. 6323-17-1 du présent code, en vue de leur harmonisation sur l'ensemble du territoire et de la soutenabilité du système de la formation professionnelle continue et de l'apprentissage ;
 
@@ -63,3 +65,6 @@ f) Les modalités et règles de prise en charge des financements alloués au tit
 15° De reverser aux opérateurs de compétences des branches concernées les montants perçus au titre des contributions supplémentaires ayant pour objet le développement de la formation professionnelle continue, créées par un accord professionnel national conclu en application de l'article L. 6332-1-2, lorsqu'elles sont recouvrées dans les conditions prévues au II de l'article L. 6131-3 ;
 
 16° D'établir, diffuser et actualiser selon une périodicité fixée par décret des tables de correspondance des branches et entreprises adhérentes des opérateurs de compétences, en vue de faciliter les déclarations des employeurs, et de guider l'affectation aux opérateurs de compétences des fonds collectés par les organismes mentionnés aux articles L. 225-1-1 du code de la sécurité sociale et L. 723-11 du code rural et de la pêche maritime.
+
+NOTA:
+Conformément au II de l’article 13 de la loi n° 2025-989 du 24 octobre 2025, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur le 1<sup>er</sup> janvier 2027.

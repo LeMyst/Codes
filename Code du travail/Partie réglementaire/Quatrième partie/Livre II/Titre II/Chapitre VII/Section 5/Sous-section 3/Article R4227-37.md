@@ -6,9 +6,13 @@ Dans les établissements mentionnés à l'article R. 4227-34, une consigne de s�
 
 2° Dans chaque local ou dans chaque dégagement desservant un groupe de locaux dans les autres cas.
 
-Dans les autres établissements, des instructions sont établies, permettant d'assurer l'évacuation des personnes présentes dans les locaux dans les conditions prévues au 1° de l'article R. 4216-2.
+Dans les autres établissements, des instructions sont établies, permettant d'assurer l'évacuation des personnes présentes dans les locaux dans les conditions prévues au deuxième alinéa de l'article R. 141-7 du code de la construction et de l'habitation.
 
 NOTA:
-Décret n° 2011-1461 du 7 novembre 2011, article 9 : Les dispositions du présent décret sont applicables :\
-1° Aux opérations de construction d'un bâtiment neuf ou de construction d'une partie neuve d'un bâtiment existant pour lesquelles une demande de permis de construire ou une déclaration préalable est déposée plus de six mois après la date de publication du présent décret ;\
-2° Aux opérations de construction d'un bâtiment neuf ou de construction d'une partie neuve d'un bâtiment existant ne nécessitant ni permis de construire ni déclaration préalable, dont le début des travaux est postérieur de plus de six mois à la date indiquée ci-dessus.
+Conformément au II de l'article 5 du décret n° 2025-1100 du 19 novembre 2025, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.
+
+Ils s'appliquent :
+
+1° Aux opérations de construction ou de rénovation de bâtiments à usage professionnel pour lesquelles la demande d'autorisation d'urbanisme est déposée à compter du 1er janvier 2027 ;
+
+2° Aux opérations ne nécessitant pas d'autorisation d'urbanisme, lorsque les travaux débutent à partir du 1er janvier 2027.

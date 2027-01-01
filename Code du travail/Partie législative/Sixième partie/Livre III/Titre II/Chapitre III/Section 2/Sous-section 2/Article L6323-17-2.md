@@ -6,8 +6,11 @@ Pour bénéficier du projet de transition professionnelle dans le cadre des inte
 
 II.-Le projet du salarié peut faire l'objet d'un accompagnement par l'un des opérateurs financés par l'organisme mentionné à l'article L. 6123-5 au titre du conseil en évolution professionnelle mentionné à l'article L. 6111-6. Cet opérateur informe, oriente et aide le salarié à formaliser son projet. Il propose un plan de financement.
 
-Le projet est présenté à la commission paritaire interprofessionnelle régionale mentionnée à l'article L. 6323-17-6. Cette commission apprécie la pertinence du projet et du positionnement préalable prévu à l'article L. 6323-17-1, instruit la demande de prise en charge financière et autorise la réalisation et le financement du projet. Cette décision est motivée et notifiée au salarié.
+Le projet est présenté à la commission paritaire interprofessionnelle régionale mentionnée à l'article L. 6323-17-6. Cette commission apprécie la pertinence du projet et du positionnement préalable prévu à l'article L. 6323-17-1, instruit la demande de prise en charge financière et autorise la réalisation et le financement du projet conformément aux orientations définies par l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1. Cette décision est motivée et notifiée au salarié.
 
 Les modalités d'accompagnement du salarié et de prise en charge financière du projet de transition professionnelle sont précisées par décret en Conseil d'Etat.
 
 Un système d'information national commun aux commissions paritaires interprofessionnelles régionales mentionnées à l'article L. 6323-17-6 est mis en œuvre par France compétences. Ses règles de création et d'alimentation sont précisées par décret en Conseil d'Etat.
+
+NOTA:
+Conformément au II de l'article 13 de la loi n° 2025-989 du 24 octobre 2025, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur le 1er janvier 2027.

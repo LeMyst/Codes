@@ -4,5 +4,4 @@
 - [Article D5212-21](Article%20D5212-21.md)
 - [Article D5212-22](Article%20D5212-22.md)
 - [Article D5212-23](Article%20D5212-23.md)
-- [Article D5212-24](Article%20D5212-24.md)
 - [Article D5212-25](Article%20D5212-25.md)

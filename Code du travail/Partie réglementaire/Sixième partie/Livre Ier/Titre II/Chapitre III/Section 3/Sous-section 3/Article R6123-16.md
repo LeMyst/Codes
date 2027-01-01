@@ -1,10 +1,10 @@
 # Article R6123-16
 
-Le budget de l'établissement comporte douze sections financières :
+Le budget de l'établissement comporte onze sections financières :
 
 1° Une section dédiée au financement de l'alternance, divisée en cinq sous-sections :
 
-a) Une sous-section dédiée à la péréquation entre les opérateurs de compétences mentionnée au 1° de l'article L. 6123-5 du code du travail ;
+a) Une sous-section dédiée à la péréquation entre les opérateurs de compétences mentionnée au 1° de l'article L. 6123-5 ;
 
 b) Une sous-section dédiée au financement de l'aide au permis de conduire mentionnée au 1° du même article ;
 
@@ -22,13 +22,11 @@ e) Une sous-section dédiée au versement au centre national de la fonction publ
 
 5° Une section dédiée au financement du conseil en évolution professionnelle au titre du 4° du même article ;
 
-6° Une section dédiée au financement des projets de transition professionnelle mentionné au 5° du même article ;
-
-6° bis Une section dédiée aux fonds reçus au titre du 4° du I de l'article L. 4163-7 du code du travail et de l'article L. 221-1-5 du code de la sécurité sociale ;
+6° Une section dédiée au financement des projets de transition professionnelle par l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 ;
 
 7° Une section dédiée à l'affectation des financements aux fonds d'assurance-formation de non-salariés mentionnés au h du 3° du même article ;
 
-8° Une section dédiée à l'affectation des financements au comité de concertation et de coordination de l'apprentissage du bâtiment et des travaux publics mentionné à l'article L. 6331-41 du code du travail ;
+8° Une section dédiée à l'affectation des financements au comité de concertation et de coordination de l'apprentissage du bâtiment et des travaux publics mentionné à l'article L. 6331-41 ;
 
 9° Une section dédiée au fonctionnement et aux investissements de l'établissement :
 
@@ -41,3 +39,6 @@ b) Une sous-section dédiée aux dépenses d'investissement ;
 11° Une section dédiée à la période de reconversion.
 
 France compétences peut créer toute autre section pour compte de tiers.
+
+NOTA:
+Conformément à l'article 2 du décret n° 2026-378 du 13 mai 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, entrent en vigueur le 1<sup>er</sup> janvier 2027.

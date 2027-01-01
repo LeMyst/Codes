@@ -14,6 +14,8 @@
 - [Article L163-12-1](Article%20L163-12-1.md)
 - [Article L163-13](Article%20L163-13.md)
 - [Article L163-13-1](Article%20L163-13-1.md)
+- [Article L163-13-2](Article%20L163-13-2.md)
+- [Article L163-13-3](Article%20L163-13-3.md)
 - [Article L163-14](Article%20L163-14.md)
 - [Article L163-14-1](Article%20L163-14-1.md)
 - [Article L163-14-2](Article%20L163-14-2.md)

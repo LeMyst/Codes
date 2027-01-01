@@ -16,5 +16,7 @@ d) A l'offre d'indemnisation qui leur est faite ;
 
 3° Des demandes formées contre toute personne, autre que le fonds de garantie, en réparation du dommage résultant d'un acte de terrorisme.
 
+Pour l'application du présent article, le ministère public est exercé par le procureur de la République antiterroriste.
+
 NOTA:
-Conformément au III de l'article 25 de la loi n° 2023-1059 du 20 novembre 2023, ces dispositions sont applicables à la réparation des dommages résultant de faits commis à compter de la publication de ladite loi.
+Conformément au IV de l'article 12 de la loi n° 2026-651 du 23 juillet 2026, ces dispositions, dans leur rédaction issue de l'article 7 de la loi précitée, entrent en vigueur à une date fixée par décret, et au plus tard le 1<sup>er</sup> janvier 2027.

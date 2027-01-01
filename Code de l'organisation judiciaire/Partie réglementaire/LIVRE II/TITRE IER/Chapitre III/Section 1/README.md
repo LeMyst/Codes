@@ -10,3 +10,4 @@
 - [Sous-section 4 : Le juge de l'exécution](Sous-section%204/README.md)
 - [Sous-Section 5 : Le juge chargé de contrôler l'exécution des mesures d'instruction et des commissions rogatoires en provenance de l'étranger](Sous-Section%205/README.md)
 - [Sous-section 6 : Le magistrat du siège du tribunal judiciaire chargé du contrôle des mesures privatives et restrictives de libertés prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile et le code de la santé publique](Sous-section%206/README.md)
+- [Sous-section 7 : Le juge commis aux opérations de liquidation et partage](Sous-section%207/README.md)

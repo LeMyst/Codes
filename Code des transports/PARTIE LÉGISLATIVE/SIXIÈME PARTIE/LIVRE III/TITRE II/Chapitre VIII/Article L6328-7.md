@@ -6,15 +6,13 @@ Au terme de l'exploitation d'un aérodrome ou d'un groupement d'aérodromes, le 
 
 2° Lorsque le solde est négatif :
 
-a) L'exploitant sortant d'un aérodrome ou groupement d'aérodromes des classes 1 ou 2 obtient le remboursement du montant correspondant par le nouvel exploitant ;
+a) L'exploitant sortant d'un aérodrome ou groupement d'aérodromes des classes 1, 2 ou 3 obtient le remboursement du montant correspondant par le nouvel exploitant ;
 
-b) L'exploitant sortant d'un aérodrome ou d'un groupement d'aérodromes des classes 3 ou 4 obtient le remboursement du montant correspondant par l'Etat au moyen du produit résultant du tarif de péréquation aéroportuaire de la taxe sur le transport aérien de passagers prévu au 4° de l'article L. 422-20 du code des impositions sur les biens et services.
+b) L'exploitant sortant d'un aérodrome ou d'un groupement d'aérodromes des classes 3 bis ou 4 obtient le remboursement du montant correspondant par l'Etat au moyen du produit résultant du tarif de péréquation aéroportuaire de la taxe sur le transport aérien de passagers prévu au 4° de l'article L. 422-20 du code des impositions sur les biens et services.
 
 L'exploitant appelé à verser ce solde peut en contester tout ou partie du montant, dans les conditions prévues à l'article L. 6325-8 du présent code.
 
 Les modalités d'application du présent article sont fixées par l'arrêté prévu à l'article L. 6328-6.
 
 NOTA:
-Conformément au premier alinéa du A du XIII de l’article 9 de la loi n° 2022-1157 du 16 août 2022, ces dispositions s'appliquent à compter du 1er janvier 2022.
-
-Conformément au second alinéa du A du XIII de l’article 9 de la loi n° 2022-1157 du 16 août 2022, ces dispositions s'appliquent applicables aux contrats en vigueur le 30 décembre 2021 par lesquels l'Etat a confié l'exploitation d'un aérodrome à un tiers.
+Conformément au III de l’article 133 de la loi n° 2025-127 du 14 février 2025, ces dispositions entrent en vigueur le 1er janvier 2027.

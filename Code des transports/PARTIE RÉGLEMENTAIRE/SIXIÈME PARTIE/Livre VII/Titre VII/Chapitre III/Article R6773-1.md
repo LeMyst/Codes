@@ -29,15 +29,14 @@ Sous réserve des adaptations prévues par le présent chapitre, et des compéte
 | R. 6325-49-3 | Décret n° 2025-377 du 25 avril 2025 |
 | R. 6325-50 |  |
 | R. 6325-51 | Décret n° 2025-377 du 25 avril 2025 |
-| R. 6325-52 | Décret n° 2026-748 du 5 août 2026 |
-| R. 6325-53 et R. 6325-54 |  |
+| R. 6325-52 à R. 6325-54 |  |
 | R. 6325-55 | Décret n° 2025-377 du 25 avril 2025 |
 | R. 6325-56 et R. 6325-57 |  |
 | R. 6325-58 | Décret n° 2025-377 du 25 avril 2025 |
-| R. 6325-59 | Décret n° 2026-748 du 5 août 2026 |
-| R. 6325-60 |  |
+| R. 6325-59 et R. 6325-60 |  |
 | R. 6325-61 et R. 6325-62 | Décret n° 2025-377 du 25 avril 2025 |
 | R. 6325-63 |  |
+| R. 6325-82 et R. 6325-83 |  |
 | R. 6325-93 et R. 6325-94 |  |
 | Titre III |  |
 | R. 6331-3 à R. 6331-12 |  |
@@ -47,7 +46,12 @@ Sous réserve des adaptations prévues par le présent chapitre, et des compéte
 | Titre IV |  |
 | R. 6341-1 à R. 6341-15 |  |
 | R. 6341-21 à R. 6341-44 |  |
-| R. 6342-1 à R. 6342-18 |  |
+| R. 6342-1 | Décret n° 2025-1086 du 17 novembre 2025 |
+| R. 6342-2 |  |
+| R. 6342-3 et R. 6342-4 | Décret n° 2025-1086 du 17 novembre 2025 |
+| R. 6342-5 à R. 6362-7 |  |
+| R. 6342-8 et R. 6342-9 | Décret n° 2025-1086 du 17 novembre 2025 |
+| R. 6342-10 à R. 6342-18 |  |
 | R. 6342-19 | Décret n° 2025-1086 du 17 novembre 2025 |
 | R. 6342-20 et R. 6342-21 |  |
 | R. 6342-22 | Décret n° 2025-1371 du 26 décembre 2025 |
@@ -71,3 +75,6 @@ Sous réserve des adaptations prévues par le présent chapitre, et des compéte
 | R. 6372-3 | Décret n° 2025-1371 du 26 décembre 2025 |
 | R. 6372-4 |  |
 | R. 6372-11 et R. 6372-12 |  |
+
+NOTA:
+Conformément à l'article 6 du décret n° 2025-1086 du 17 novembre 2025, ces dispositions, dans leur rédaction issue du 2° de l'article 4 du décret précité, entrent en vigueur le 1er janvier 2027.

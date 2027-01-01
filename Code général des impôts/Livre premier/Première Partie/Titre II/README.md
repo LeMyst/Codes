@@ -1,8 +1,7 @@
-# Titre II : Taxes sur le chiffre d'affaires et taxes assimilées
+# Titre II : Taxes sur les biens et services
 
 - [Chapitre premier : Taxe sur la valeur ajoutée](Chapitre%20premier/README.md)
 - [Chapitre II : Taxe générale sur les activités polluantes](Chapitre%20II/README.md)
-- [Chapitre III : Taxe incitative relative à l'utilisation d'énergie renouvelable dans les transports](Chapitre%20III/README.md)
 - [Chapitre VII : Taxe de l'aviation civile](Chapitre%20VII/README.md)
 - [Chapitre VII bis : Taxe sur la publicité télévisée](Chapitre%20VII%20bis/README.md)
 - [Chapitre VII quater : Taxe sur la publicité diffusée par voie de radiodiffusion sonore et de télévision](Chapitre%20VII%20quater/README.md)
@@ -24,3 +23,4 @@
 - [Chapitre XVIII : Contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives](Chapitre%20XVIII/README.md)
 - [Chapitre XIX : Taxe destinée à financer le fonds de garantie des risques liés à l'épandage des boues d'épuration urbaines ou industrielles](Chapitre%20XIX/README.md)
 - [Chapitre XX : Prélèvements sur les jeux et paris](Chapitre%20XX/README.md)
+- [Article 256-00](Article%20256-00.md)

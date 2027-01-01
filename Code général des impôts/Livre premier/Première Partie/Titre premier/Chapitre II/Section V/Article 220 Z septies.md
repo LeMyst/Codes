@@ -26,7 +26,7 @@ II.-Le montant de la taxe foncière sur les propriétés bâties s'entend de la 
 
 5° Des prélèvements opérés par l'Etat sur ces taxes et impositions en application de l'article 1641.
 
-III.-Le bénéfice du I du présent article est accordé aux personnes morales mentionnées au même I qui sont propriétaires de logements répondant aux conditions prévues aux 1° et 3° à 5° du I de l'article 279-0 bis A ou qui sont titulaires de leur usufruit, à l'exception de la condition de location en exonération de la taxe sur la valeur ajoutée prévue au 1° du même I.
+III.-Le bénéfice du I du présent article est accordé aux personnes morales mentionnées au même I qui sont propriétaires ou titulaire de l'usufruit de logements locatifs intermédiaires au sens de l'article L. 231-66 du code des impositions sur les biens et services.
 
 IV.-Le I du présent article s'applique pendant une durée de vingt ans à compter de la première mise en recouvrement de la taxe foncière sur les propriétés bâties pour les logements mentionnés au III.
 
@@ -57,4 +57,4 @@ VI.-La créance est déclarée dans les mêmes délais que ceux prévus pour le 
 La société mère d'un groupe, au sens de l'article 223 A, déclare les créances pour le compte des sociétés du groupe, y compris celles qui la concernent, lors du dépôt de la déclaration relative au résultat d'ensemble du groupe.
 
 NOTA:
-Les modalités d’application des présentes dispositions sont fixées au E du X de l’article 71 de la loi n° 2023-1322 du 29 décembre 2023.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

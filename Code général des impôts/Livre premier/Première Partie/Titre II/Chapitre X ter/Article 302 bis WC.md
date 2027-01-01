@@ -26,11 +26,9 @@ Un arrêté conjoint du ministre chargé du budget et du ministre chargé de l'a
 
 Le taux de la redevance applicable aux ovoproduits est fixé, par arrêté conjoint du ministre chargé du budget et duministre chargé de l'agriculture, dans la limite de 0,76 € par tonne d'oeufs en coquille.
 
-III. – La redevance est recouvrée et contrôlée selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que la taxe sur la valeur ajoutée.
-
-Les réclamations sont présentées, instruites et jugées selon les règles applicables à cette même taxe.
+III.-L'article L. 180-1 du code des impositions sur les biens et services est applicable à la redevance.
 
 IV. – Un décret en Conseil d'Etat fixe les conditions d'application du présent article.
 
 NOTA:
-Modifications effectuées en conséquence de l'article 90-I F [2°] de la loi n° 2009-1674 du 30 décembre 2009.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

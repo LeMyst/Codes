@@ -1,4 +1,4 @@
-# Chapitre I bis : Taxes sur le chiffre d'affaires et taxes diverses assimilées
+# Chapitre I bis : Taxes sur les biens et services
 
 - [Section I : Centre national du livre](Section%20I/README.md)
 - [Section II ter : Centre national de la musique](Section%20II%20ter/README.md)

@@ -18,8 +18,9 @@ Par dérogation au troisième alinéa du présent 2, l'employeur dont l'effectif
 
 1. Sauf dans les cas mentionnés à l'article L. 133-5-6 du code de la sécurité sociale ou à l'article L. 7122-23 du code du travail, la retenue à la source prévue au 2 du présent article est acquittée par télérèglement.
 
-1. La retenue à la source est recouvrée et contrôlée selon les mêmes modalités et sous les mêmes garanties et sûretés que la taxe sur la valeur ajoutée.
-
-Les réclamations du débiteur ou du bénéficiaire des revenus sont présentées, instruites et jugées selon les règles applicables à cette taxe, selon des modalités précisées par décret en Conseil d'Etat.
+1. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la retenue à la source.
 
 Par dérogation au premier alinéa du présent 5, lorsque la retenue à la source prévue au 2 a été avancée par les institutions de garantie mentionnées à l'article L. 3253-14 du code du travail, elle est garantie par un privilège de même rang que celui des revenus sur lesquels elle a été précomptée.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

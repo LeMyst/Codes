@@ -63,7 +63,7 @@ b. Abrogé
 
 6. Les travaux et les dépenses d'acquisition, d'installation ou de remplacement mentionnés aux 1 et 1 bis s'entendent de ceux figurant sur la facture d'une entreprise ou, le cas échéant, dans les cas prévus aux 2° et 3° du b du 1, des dépenses figurant sur une attestation fournie par le vendeur ou le constructeur du logement.
 
-Les dépenses mentionnées aux 1 et 1 bis ouvrent droit au bénéfice du crédit d'impôt, sous réserve que le contribuable soit en mesure de présenter, à la demande de l'administration fiscale, l'attestation mentionnée au premier alinéa du présent 6 ou les factures, autres que des factures d'acompte, des entreprises ayant réalisé les travaux et comportant, outre les mentions prévues à l'article 289, l'adresse de réalisation des travaux, leur nature ainsi que la désignation et le montant des équipements et travaux mentionnés aux 1 et 1 bis.
+Les dépenses mentionnées aux 1 et 1 bis ouvrent droit au bénéfice du crédit d'impôt, sous réserve que le contribuable soit en mesure de présenter, à la demande de l'administration fiscale, l'attestation mentionnée au premier alinéa du présent 6 ou les factures, autres que des factures d'acompte, des entreprises ayant réalisé les travaux et comportant, outre les mentions prévues à l'article L. 216-33 du code des impositions sur les biens et services, l'adresse de réalisation des travaux, leur nature ainsi que la désignation et le montant des équipements et travaux mentionnés aux 1 et 1 bis.
 
 7. Le crédit d'impôt est imputé sur l'impôt sur le revenu après imputation des réductions d'impôt mentionnées aux articles 199 quater F à 200 bis, des crédits d'impôt et des prélèvements ou retenues non libératoires. S'il excède l'impôt dû, l'excédent est restitué.
 
@@ -74,4 +74,4 @@ Les dépenses mentionnées aux 1 et 1 bis ouvrent droit au bénéfice du crédit
 1. Pour une même dépense, les dispositions du présent article sont exclusives de celles de l'article 200 quater, d'une déduction de charges pour la détermination des revenus catégoriels ou de la subvention octroyée au titre de l'article L. 321-1 du code de la construction et de l'habitation pour la réalisation de travaux d'accessibilité ou d'adaptation des logements au vieillissement ou au handicap mentionnée à l'article L. 98 E du livre des procédures fiscales.
 
 NOTA:
-Modifications effectuées en conséquence de l'article 71-III-2° a de la loi n° 2023-1322 du 29 décembre 2023.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

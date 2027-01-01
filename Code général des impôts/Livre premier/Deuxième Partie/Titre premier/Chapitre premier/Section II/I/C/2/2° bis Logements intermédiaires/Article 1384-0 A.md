@@ -1,10 +1,10 @@
 # Article 1384-0 A
 
-Les logements neufs affectés à l'habitation principale et achevés avant le 1er janvier 2023 sont exonérés de taxe foncière sur les propriétés bâties pendant une durée de vingt ans à compter de l'année qui suit celle de leur achèvement lorsqu'ils ont bénéficié de l'article 279-0 bis A.
+Les logements neufs affectés à l'habitation principale et achevés avant le 1er janvier 2023 sont exonérés de taxe foncière sur les propriétés bâties pendant une durée de vingt ans à compter de l'année qui suit celle de leur achèvement lorsqu'ils ont bénéficié de l'article L. 231-74 du code des impositions sur les biens et services.
 
-Cette exonération ne s'applique qu'aux logements loués dans les conditions prévues au 1° du I du même article 279-0 bis A.
+Cette exonération ne s'applique qu'aux logements loués dans les conditions prévues aux 1° et 2° de l'article L. 231-66 du même code.
 
-L'exonération cesse de s'appliquer à tous les logements des opérations de construction concernées à compter de l'année suivant celle au cours de laquelle le bénéfice dudit article 279-0 bis A est remis en cause dans les conditions prévues au II bis de l'article 284.
+L'exonération cesse de s'appliquer à tous les logements des opérations de construction concernées à compter de l'année suivant celle au cours de laquelle le complément de taxe sur la valeur ajoutée devient exigible conformément à l'article L. 231-100 du même code.
 
 NOTA:
-Conformément au III de l'article 50 de la loi n° 2020-1721 du 29 décembre 2020, ces dispositions s'appliquent aux livraisons de logements réalisées à compter du 1er janvier 2021 intervenant dans le cadre d'opérations de construction ou de transformation n'ayant pas fait l'objet d'un agrément conformément à l'article 279-0 bis A du code général des impôts, dans sa rédaction antérieure au 1er janvier 2021.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

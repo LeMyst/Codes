@@ -8,7 +8,7 @@ B. – La réduction d'impôt s'applique également dans les mêmes conditions :
 
 1° Au logement situé dans un bâtiment d'habitation collectif que le contribuable fait construire et qui fait l'objet d'un dépôt de demande de permis de construire entre le 1er janvier 2013 et le 31 décembre 2024 ;
 
-2° Au logement que le contribuable acquiert entre le 1er janvier 2013 et le 31 décembre 2024 et qui fait ou qui a fait l'objet de travaux concourant à la production ou à la livraison d'un immeuble neuf au sens du 2° du 2 du I de l'article 257 ;
+2° Au logement que le contribuable acquiert entre le 1er janvier 2013 et le 31 décembre 2024 et qui fait ou qui a fait l'objet de travaux aboutissant à un immeuble neuf au sens de l'article L. 231-12 du code des impositions sur les biens et services ;
 
 3° Au logement qui ne satisfait pas aux caractéristiques de décence, prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, que le contribuable acquiert entre le 1er janvier 2013 et le 31 décembre 2024 et qui fait ou qui a fait l'objet de travaux de réhabilitation, définis par décret, permettant au logement d'acquérir des performances techniques voisines de celles d'un logement neuf ;
 
@@ -125,4 +125,4 @@ a) 23 % lorsque l'engagement de location mentionné au I est pris pour une duré
 b) 29 % lorsque l'engagement de location mentionné au même I est pris pour une durée de neuf ans et pour les souscriptions qui servent à financer des logements faisant l'objet d'un engagement de location pris pour une durée de neuf ans. Par dérogation, ce taux est fixé à 26 % pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2023, pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année et pour les souscriptions mentionnées au VIII, autres que celles employées pour le financement des logements mentionnés au 5° du B du I, réalisées cette même année ; il est fixé à 23 % pour les acquisitions, autres que celles mentionnées au 5° du B du I, réalisées en 2024, pour les constructions mentionnées au 1° du même B dont le permis de construire a été déposé cette même année et pour les souscriptions mentionnées au VIII, autres que celles employées pour le financement des logements mentionnés au 5° du B du I, réalisées cette même année.
 
 NOTA:
-Conformément au II de l'article 72 de la loi n° 2023-1322 du 29 décembre 2023, les modifications prévues par les 2° et 3° du I dudit article s'appliquent aux investissements réalisés à compter du 1er janvier 2023.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

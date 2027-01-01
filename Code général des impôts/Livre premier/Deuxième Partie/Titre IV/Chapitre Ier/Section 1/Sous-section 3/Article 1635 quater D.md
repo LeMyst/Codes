@@ -1,10 +1,10 @@
 # Article 1635 quater D
 
-I.-Sont exonérés de la taxe d'aménagement :
+I. - Sont exonérés de la taxe d'aménagement :
 
 1° Les constructions et aménagements destinés à être affectés à un service public ou d'utilité publique, dont la liste est fixée par décret en Conseil d'Etat. Le bénéfice de l'exonération est subordonné à la condition que l'organisme constructeur s'engage, pour lui et ses ayants cause, à conserver à la construction la même affectation pendant une durée minimale de cinq ans à compter de l'achèvement de cette construction ;
 
-2° Les constructions de locaux d'habitation et d'hébergement ainsi que de leurs annexes mentionnés aux articles 278 sexies et 296 ter et, en Guyane et à Mayotte, les constructions de mêmes locaux, dès lors qu'elles sont financées dans des conditions définies par décret ;
+2° Les constructions de locaux d'habitation et d'hébergement ainsi que de leurs annexes mentionnés aux articles L. 231-62, L. 231-73, L. 231-75 et L. 231-83 à L. 231-99 du code des impositions sur les biens et services et, en Guyane et à Mayotte, les locaux qui remplissent les conditions prévues par ces mêmes articles ;
 
 3° Dans les exploitations et coopératives agricoles, les surfaces de plancher des serres de production, celles des locaux destinés à abriter les récoltes, à héberger les animaux, à ranger et à entretenir le matériel agricole, celles des locaux de production et de stockage des produits à usage agricole, ainsi que celles des locaux de transformation et de conditionnement des produits provenant de l'exploitation ;
 
@@ -24,13 +24,13 @@ I.-Sont exonérés de la taxe d'aménagement :
 
 11° Les surfaces annexes, à usage de stationnement, aménagées au-dessus ou en-dessous des immeubles ou intégrées au bâti, dans un plan vertical.
 
-II.-Les organismes d'habitations à loyer modéré mentionnés à l'article L. 411-2 du code de la construction et de l'habitation, les sociétés d'économie mixte mentionnées à l'article L. 481-1 du même code et les sociétés anonymes de coordination entre les organismes d'habitations à loyer modéré mentionnées à l'article L. 423-1-1 du même code sont exonérés au titre du 2° du I du présent article pour les constructions ou les aménagements réalisés au titre du service d'intérêt général défini aux neuvième à treizième alinéas de l'article L. 411-2 du code de la construction et de l'habitation.
+II. - Les organismes d'habitations à loyer modéré mentionnés à l'article L. 411-2 du code de la construction et de l'habitation, les sociétés d'économie mixte mentionnées à l'article L. 481-1 du même code et les sociétés anonymes de coordination entre les organismes d'habitations à loyer modéré mentionnées à l'article L. 423-1-1 du même code sont exonérés au titre du 2° du I du présent article pour les constructions ou les aménagements réalisés au titre du service d'intérêt général défini aux neuvième à treizième alinéas de l'article L. 411-2 du code de la construction et de l'habitation.
 
 Le bénéfice de l'exonération prévue au 2° du I du présent article, pour les constructions ou les aménagements qui ne sont pas réalisés au titre de ce service d'intérêt général, est subordonné au respect du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
 Le bénéfice des exonérations prévues aux 3° et 4° du I du présent article est subordonné respectivement au respect du règlement (UE) n° 1408/2013 de la Commission, du 18 décembre 2013, relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis dans le secteur de l'agriculture et du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
-III.-Les exonérations prévues aux 5° à 7° du I du présent article ne s'appliquent pas à la part de la taxe d'aménagement instituée, le cas échéant, par les départements ou par la région d'Ile-de-France.
+III. - Les exonérations prévues aux 5° à 7° du I du présent article ne s'appliquent pas à la part de la taxe d'aménagement instituée, le cas échéant, par les départements ou par la région d'Ile-de-France.
 
 NOTA:
-Conformément au III de l'article 115 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du 2° du I du même article, s'appliquent à compter du 1<sup>er</sup> janvier 2026.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

@@ -14,16 +14,13 @@ Le barème de la taxe est fixé selon la période de validité du permis exclusi
 
 II. – Le produit de la taxe est perçu au profit des départements, de la collectivité territoriale de Guyane ou de la collectivité territoriale de Martinique, lorsque le périmètre du permis exclusif de recherches d'hydrocarbures est compris sur leur territoire. Si ce périmètre s'étend sur le territoire de plusieurs de ces collectivités, la part revenant à chacune est fixée au prorata de la surface du permis comprise sur le territoire de chacun des bénéficiaires.
 
-III. – La taxe est déclarée et liquidée :
-
-1° Pour les redevables de la taxe sur la valeur ajoutée, sur l'annexe à la déclaration mentionnée au 1 de l'article 287 déposée au titre du mois de mars ou du premier trimestre de l'année au titre de laquelle la taxe prévue au présent article est due ;
-
-2° Pour les redevables de la taxe sur la valeur ajoutée soumis au régime simplifié d'imposition prévu à l'article 302 septies A, sur la déclaration annuelle mentionnée au 3 de l'article 287 déposée au titre de l'exercice au cours duquel la taxe prévue au présent article est due ;
-
-3° Pour les personnes non redevables de la taxe sur la valeur ajoutée, sur l'annexe à la déclaration prévue au 1 du même article 287 déposée auprès du service dont relève leur siège ou principal établissement au plus tard le 25 avril de l'année au cours de laquelle la taxe prévue au présent article est due.
+III. – La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
 
 La déclaration comporte, le cas échéant, la ventilation de la surface du permis par département ou collectivité mentionnée au II.
 
-IV. – La taxe est acquittée lors du dépôt de la déclaration mentionnée au III. Elle est recouvrée et contrôlée selon les procédures et sous les mêmes sanctions, garanties et privilèges que les taxes sur le chiffre d'affaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces mêmes taxes.
+IV. – La taxe est acquittée lors du dépôt de la déclaration mentionnée au III. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
 
 V. – La taxe est due pour l'année entière à raison des permis existant au 1er janvier.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> janvier 2027.

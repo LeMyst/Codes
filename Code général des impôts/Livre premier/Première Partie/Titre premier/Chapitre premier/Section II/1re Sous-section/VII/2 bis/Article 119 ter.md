@@ -8,7 +8,7 @@ a) Avoir son siège de direction effective dans un Etat membre de l'Union europ�
 
 b) Revêtir l'une des formes énumérées à la partie A de l'annexe I à la directive 2011/96/UE du Conseil du 30 novembre 2011 concernant le régime fiscal commun applicable aux sociétés mères et filiales d'Etats membres différents ou une forme équivalente lorsque la société a son siège de direction effective dans un Etat partie à l'accord sur l'Espace économique européen ;
 
-c) Détenir directement, de façon ininterrompue depuis deux ans ou plus et en pleine propriété ou en nue-propriété, 10 % au moins du capital de la personne morale qui distribue les dividendes, ou prendre l'engagement de conserver cette participation de façon ininterrompue pendant un délai de deux ans au moins et désigner, comme en matière de taxes sur le chiffre d'affaires, un représentant qui est responsable du paiement de la retenue à la source visée au 1 en cas de non-respect de cet engagement ;
+c) Détenir directement, de façon ininterrompue depuis deux ans ou plus et en pleine propriété ou en nue-propriété, 10 % au moins du capital de la personne morale qui distribue les dividendes, ou prendre l'engagement de conserver cette participation de façon ininterrompue pendant un délai de deux ans au moins et désigner, dans les conditions prévues par les dispositions du chapitre II du titre V du livre Ier du code des impositions sur les biens et service, un représentant qui est responsable du paiement de la retenue à la source visée au 1 en cas de non-respect de cet engagement ;
 
 Le taux de participation mentionné au premier alinéa du présent c est ramené à 5 % lorsque la personne morale qui est le bénéficiaire effectif des dividendes détient des participations satisfaisant aux conditions prévues à l'article 145 et se trouve privée de toute possibilité d'imputer la retenue à la source prévue au 2 de l'article 119 bis ;
 
@@ -25,3 +25,6 @@ Un montage peut comprendre plusieurs étapes ou parties.
 Pour l'application du présent 3, un montage ou une série de montages est considéré comme non authentique dans la mesure où ce montage ou cette série de montages n'est pas mis en place pour des motifs commerciaux valables qui reflètent la réalité économique.
 
 4. Un décret précise en tant que de besoin les modalités d'application des présentes dispositions.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

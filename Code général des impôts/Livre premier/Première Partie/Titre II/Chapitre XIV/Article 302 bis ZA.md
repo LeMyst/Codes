@@ -18,11 +18,9 @@ IV. – Le montant de la taxe est égal à trois fois le produit entre, d'une pa
 
 V. – La taxe est déclarée et acquittée lors du dépôt de la déclaration relative à la taxe sur les surfaces commerciales, et due au titre de l'année.
 
-VI.-La taxe est liquidée, recouvrée et contrôlée sous les mêmes sanctions, garanties, sûretés et privilèges que la taxe sur la valeur ajoutée.
-
-Les réclamations sont présentées, instruites et jugées selon les règles applicables à cette même taxe.
+VI.-L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
 
 VII. – L'exonération prévue au II est subordonnée au respect du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
 NOTA:
-Conformément au VII de l’article 77 de la loi n° 2025-127 du 14 février 2025, les dispositions des I à VI de l’article précité s’appliquent aux aides octroyées à compter du 1er janvier 2024.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

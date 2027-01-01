@@ -40,15 +40,9 @@ En cas de recours au régime de suspension, si les produits ne sont pas expédi�
 
 3. Pour l'application du présent IV, une expédition ou un transport hors de France s'entend de l'expédition ou du transport des produits en dehors du territoire national ou à destination des collectivités régies par l'article 74 de la Constitution, de la Nouvelle-Calédonie, des Terres australes et antarctiques françaises et de l'île de Clipperton.
 
-V. - A. - La contribution est déclarée et liquidée par le redevable selon les modalités suivantes :
+V. - A. - La taxe est constatée et acquittée dans les conditions prévues aux article L. 161-1, L. 171-1 et L. 171-2 du code des impositions sur les biens et services
 
-1° Pour les redevables de la taxe sur la valeur ajoutée soumis au régime réel normal d'imposition mentionné au 2 de l'article 287, sur l'annexe à la déclaration mentionnée au 1 du même article 287 déposée au titre du mois ou du trimestre au cours duquel la contribution est devenue exigible ;
-
-2° Pour les redevables de la taxe sur la valeur ajoutée soumis au régime simplifié d'imposition prévu aux articles 302 septies A et 298 bis, sur la déclaration annuelle mentionnée au 3 de l'article 287 ou au I de l'article 298 bis déposée au titre de l'exercice au cours duquel la contribution est devenue exigible ;
-
-3° Dans tous les autres cas, sur l'annexe à la déclaration prévue au 1 de l'article 287, déposée auprès du service de recouvrement dont relève le siège ou le principal établissement du redevable, au plus tard le 25 avril de l'année qui suit celle au cours de laquelle la contribution est devenue exigible.
-
-B. - La contribution est acquittée lors du dépôt de la déclaration mentionnée au A. Elle est recouvrée et contrôlée selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les taxes sur le chiffre d'affaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces mêmes taxes.
+B. - La contribution est acquittée lors du dépôt de la déclaration mentionnée au A. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
 
 C. - Les redevables conservent, à l'appui de leur comptabilité, l'information des volumes mensuels afférents à chacun des tarifs de la contribution, à chacune des exemptions mentionnées au dernier alinéa du I, à chacune des exonérations et livraisons en suspension mentionnées au IV ainsi qu'aux produits non livrés dont ils ne disposent plus.
 
@@ -58,9 +52,9 @@ D. - Il appartient au redevable de démontrer que les quantités de sucres compr
 
 E. - Les A à C du présent V s'appliquent également à toute personne acquérant les produits en suspension de contribution en application du 2 du IV, pour les quantités concernées.
 
-F. - Lorsque le redevable, ou la personne mentionnée au E, n'est pas établi dans un Etat membre de l'Union européenne ou dans l'un des Etats mentionnés au 1° du I de l'article 289 A, il fait accréditer auprès du service des impôts compétent, dans les conditions prévues au IV du même article, un représentant assujetti à la taxe sur la valeur ajoutée établi en France qui s'engage à remplir les formalités au nom et pour le compte du représenté et, le cas échéant, à acquitter la contribution à sa place.
+F. - Le redevable, ou la personne mentionnée au E, est soumise à obligation de représentation fiscale dans les conditions prévues par les dispositions du chapitre II du titre V du livre Ier du code des impositions sur les biens et services.
 
 VI. - Le produit de la contribution régie par le présent article est affecté à la branche mentionnée au 2° de l'article L. 722-8 du code rural et de la pêche maritime.
 
 NOTA:
-Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

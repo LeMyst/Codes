@@ -1,6 +1,6 @@
 # Article 1929 quater
 
-1. Donnent lieu à publicité, dans les conditions prévues aux 2 à 5, les sommes restant dues à titre privilégié par des commerçants et personnes morales de droit privé, même non commerçantes, au titre de l'impôt sur le revenu, de l'impôt sur les bénéfices des sociétés et autres personnes morales, de la taxe sur les salaires, de la cotisation foncière des entreprises et des taxes annexes, des taxes sur le chiffre d'affaires et des taxes annexes, et des contributions indirectes.
+1. Donnent lieu à publicité, dans les conditions prévues aux 2 à 5, les sommes restant dues à titre privilégié par des commerçants et personnes morales de droit privé, même non commerçantes, au titre de l'impôt sur le revenu, de l'impôt sur les bénéfices des sociétés et autres personnes morales, de la taxe sur les salaires, de la cotisation foncière des entreprises et des taxes annexes, des taxes sur les biens et services, et des contributions indirectes.
 
 N'est pas soumise à la publicité la part de la cotisation foncière des entreprises correspondant à la réduction effectuée par le redevable au titre du plafonnement en fonction de la valeur ajoutée, en application des articles 1647 B sexies et 1679 quinquies.
 
@@ -31,4 +31,4 @@ Si le paiement par le subrogé a lieu sans émission de titre exécutoire prévu
 9. Les modalités d'application du présent article et notamment les formes et délais des inscriptions et de leur radiation sont fixées par un décret en conseil d'Etat.
 
 NOTA:
-Conformément au I de l’article 37 de l’ordonnance n° 2021-1192 du 15 septembre 2021, ces dispositions entreront en vigueur à une date qui sera fixée par décret et qui ne pourra être postérieure au 1er janvier 2023.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

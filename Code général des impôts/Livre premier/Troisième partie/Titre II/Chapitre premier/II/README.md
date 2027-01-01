@@ -1,4 +1,4 @@
-# II : Commission départementale des impôts directs et des taxes sur le chiffre d'affaires
+# II : Commission départementale des impôts directs et des taxes sur les biens et services
 
 - [Article 1651](Article%201651.md)
 - [Article 1651 A](Article%201651%20A.md)

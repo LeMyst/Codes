@@ -1,4 +1,4 @@
-# Chapitre II : Contributions indirectes
+# Chapitre II : Taxes sur les boissons
 
 - [Section III : Contributions perçues au profit de la Caisse nationale de l'assurance maladie](Section%20III/README.md)
 - [Section IV : Taxe destinée au financement des prestations d’assurance maladie, invalidité et maternité du régime de protection sociale des non-salariés agricoles](Section%20IV/README.md)

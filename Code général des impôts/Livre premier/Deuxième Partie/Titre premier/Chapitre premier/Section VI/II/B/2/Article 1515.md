@@ -2,7 +2,7 @@
 
 I. – Pour la deuxième révision quinquennale des propriétés non bâties les valeurs locatives sont obtenues par application de coefficients d'adaptation à la valeur locative des propriétés, telle qu'elle résulte de la révision précédente.
 
-II. – 1. Les coefficients sont fixés, après avis d'une commission consultative départementale des évaluations foncières des propriétés non bâties (1), par la commission des impôts directs et des taxes sur le chiffre d'affaires compétente pour fixer les tarifs d'évaluation des propriétés non bâties, par région agricole ou forestière et par groupe ou sous groupe de natures de culture ou de propriété.
+II. – 1. Les coefficients sont fixés, après avis d'une commission consultative départementale des évaluations foncières des propriétés non bâties (1), par la commission des impôts directs et des taxes sur les biens et services compétente pour fixer les tarifs d'évaluation des propriétés non bâties, par région agricole ou forestière et par groupe ou sous groupe de natures de culture ou de propriété.
 
 2. Les décisions prises par la commission sont notifiées à l'administration des impôts et aux maires des communes du département. Le maire fait afficher lesdites décisions selon la procédure prévue à l'article 1510.
 
@@ -19,3 +19,6 @@ V. – 1. Dans les communes classées en zone de montagne et visées à l'articl
 (1) La commission consultative départementale avait été instituée en vue de l'élaboration des tarifs d'évaluation de la révision quinquennale 1970-1974.
 
 (2) Annexe II, art. 310 ter à 310 vicies.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

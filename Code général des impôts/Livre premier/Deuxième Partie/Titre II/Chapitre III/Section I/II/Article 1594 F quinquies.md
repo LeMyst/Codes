@@ -2,7 +2,7 @@
 
 Sont soumises à la taxe de publicité foncière ou au droit d'enregistrement au taux de 0,70 % :
 
-A. A l'exception de celles qui sont visées au I du A de l'article 1594-0 G, les mutations à titre onéreux de terrains à bâtir et d'immeubles neufs mentionnés au 2° du 2 du I de l'article 257 lorsqu'elles sont soumises à la taxe sur la valeur ajoutée, sauf application des modalités prévues à l'article 268 ;
+A. A l'exception de celles qui sont visées au I du A de l'article 1594-0 G, les mutations à titre onéreux de terrains à bâtir et d'immeubles neufs au sens des articles L. 231-7 et L. 231-8 du code des impositions sur les biens et services lorsqu'elles sont soumises à la taxe sur la valeur ajoutée, sauf lorsque la base d'imposition est réduite à la marge en application de l'article de l'article L. 231-20 du même code ;
 
 B. Les mutations de propriété faites entre les propriétaires participant aux opérations de rénovation urbaine et l'organisme de rénovation. Toutefois, en ce qui concerne la taxe ou le droit afférents aux biens remis aux anciens propriétaires en contre-partie de leur créance sur un organisme de rénovation, le bénéfice de la réduction de taux ne peut être invoqué qu'à concurrence du montant de la créance sur l'organisme de rénovation ;
 
@@ -47,4 +47,4 @@ K. Dans les départements d'outre-mer, les acquisitions de terrains compris dans
 L. – Les acquisitions en vue de leur revente de lots de copropriétés faisant l'objet d'un plan de sauvegarde, en application de l'article L. 615-1 du code de la construction et de l'habitation, par des sociétés anonymes et des sociétés anonymes coopératives de production d'habitations à loyers modérés ainsi que par des sociétés d'économie mixte.
 
 NOTA:
-Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

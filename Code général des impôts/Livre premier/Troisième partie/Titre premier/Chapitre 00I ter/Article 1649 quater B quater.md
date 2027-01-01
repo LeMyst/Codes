@@ -22,11 +22,11 @@ Cette obligation s'applique en outre aux personnes morales ou groupements de per
 
 II.-Les déclarations de bénéfices industriels et commerciaux, de bénéfices non commerciaux et de bénéfices agricoles ainsi que leurs annexes sont souscrites par voie électronique.
 
-III.-Les déclarations de taxe sur la valeur ajoutée, leurs annexes et les demandes de remboursement de crédit de cette taxe, ainsi que les déclarations de taxes assimilées aux taxes sur le chiffre d'affaires et leurs annexes sont souscrites par voie électronique.
+III.- (Abrogé).
 
 IV.-Les déclarations de cotisation sur la valeur ajoutée des entreprises sont obligatoirement souscrites par voie électronique.
 
-V.-L'état récapitulatif mentionné au III de l'article 289 B est souscrit par voie électronique. Toutefois, les assujettis bénéficiant d'une franchise mentionnée aux articles 293 B ou 293 B bis peuvent le déposer sur support papier.
+V.- (Abrogé).
 
 VI.-Les déclarations de résultats des sociétés immobilières non soumises à l'impôt sur les sociétés ainsi que leurs annexes sont souscrites par voie électronique.
 
@@ -57,4 +57,4 @@ XV.-Les déclarations de la taxe sur les conventions d'assurance mentionnée à 
 XVI.-Un décret précise les autres déclarations qui sont souscrites par voie électronique, sous peine de l'application de l'article 1738.
 
 NOTA:
-Modifications effectuées en conséquence de l'article 85-III-2° de la loi n° 2020-1721 du 29 décembre 2020.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

@@ -1,6 +1,6 @@
 # Article 809
 
-I. - Sous réserve des dispositions du I de l'article 257 :
+I. - Sous réserve des dispositions relatives à la taxe sur la valeur ajoutée du livre II du code des impositions sur les biens et services :
 
 1° Les actes de formation de sociétés ou de groupements d'intérêt économique qui ne contiennent pas transmission de biens meubles ou immeubles, entre les associés ou autres personnes, sont assujettis au droit d'enregistrement ou à la taxe de publicité foncière sur le montant des apports déduction faite du passif ;
 
@@ -15,4 +15,4 @@ II. - Lorsqu'une personne morale dont les résultats ne sont pas soumis à l'imp
 III. - (Abrogé).
 
 NOTA:
-Modifications effectuées en conséquence des articles 1er, 3 et 12-I de l'ordonnance n° 2007-329 du 12 mars 2007.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

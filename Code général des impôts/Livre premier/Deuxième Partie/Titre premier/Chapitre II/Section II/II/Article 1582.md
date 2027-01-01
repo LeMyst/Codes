@@ -1,16 +1,16 @@
 # Article 1582
 
-I.-Les communes sur le territoire desquelles sont situées des sources d'eaux minérales peuvent instituer, à leur profit, une contribution sur ces eaux.
+I. - Les communes sur le territoire desquelles sont situées des sources d'eaux minérales peuvent instituer, à leur profit, une contribution sur ces eaux.
 
 La délibération instituant la contribution ou modifiant son tarif intervient au plus tard le 30 septembre de l'année pour être applicable à compter de l'année suivante. Elle s'applique tant qu'elle n'est pas rapportée.
 
 La contribution ne s'applique pas aux eaux minérales non conditionnées et livrées aux curistes, sur le territoire de la commune où la source de ces eaux est située, par l'exploitant d'une station thermale.
 
-II.-La contribution est due par l'exploitant de la source à raison des livraisons des eaux mentionnées au I qu'il réalise, à titre gratuit ou onéreux.
+II. - La contribution est due par l'exploitant de la source à raison des livraisons des eaux mentionnées au I qu'il réalise, à titre gratuit ou onéreux.
 
 Elle est exigible lors de cette livraison.
 
-III.-La contribution est assise sur le volume des eaux mentionnées au I.
+III. - La contribution est assise sur le volume des eaux mentionnées au I.
 
 La commune fixe le tarif ou les tarifs marginaux, dans la limite de 0,58 € par hectolitre.
 
@@ -20,23 +20,17 @@ Le produit de la contribution est reversé aux communes dans les conditions pré
 
 Lorsque le produit de la contribution excède le montant des recettes réelles de fonctionnement de la commune pour l'exercice précédent, le surplus est attribué au département.
 
-IV.-Sont exonérées les livraisons de produits expédiés ou transportés par le redevable, ou pour son compte, en dehors du territoire national ou à destination des collectivités régies par l'article 74 de la Constitution, de la Nouvelle-Calédonie, des Terres australes et antarctiques françaises et de l'île de Clipperton.
+IV. - Sont exonérées les livraisons de produits expédiés ou transportés par le redevable, ou pour son compte, en dehors du territoire national ou à destination des collectivités régies par l'article 74 de la Constitution, de la Nouvelle-Calédonie, des Terres australes et antarctiques françaises et de l'île de Clipperton.
 
-V.-A.-La contribution est déclarée et liquidée par le redevable selon les modalités suivantes :
+V. - A. - La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
 
-1° Pour les redevables de la taxe sur la valeur ajoutée soumis au régime réel normal d'imposition mentionné au 2 de l'article 287, sur l'annexe à la déclaration mentionnée au 1 du même article 287 déposée au titre du mois ou du trimestre au cours duquel la contribution est devenue exigible ;
+B. - La contribution est acquittée lors du dépôt de la déclaration mentionnée au A. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
 
-2° Pour les redevables de la taxe sur la valeur ajoutée soumis au régime simplifié d'imposition prévu à l'article 302 septies A, sur la déclaration annuelle mentionnée au 3 de l'article 287 déposée au titre de l'exercice au cours duquel la contribution est devenue exigible ;
-
-3° Dans tous les autres cas, sur l'annexe à la déclaration prévue au 1 de l'article 287, déposée auprès du service de recouvrement dont relève le siège ou le principal établissement du redevable, au plus tard le 25 avril de l'année qui suit celle au cours de laquelle la contribution est devenue exigible.
-
-B.-La contribution est acquittée lors du dépôt de la déclaration mentionnée au A. Elle est recouvrée et contrôlée selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les taxes sur le chiffre d'affaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces mêmes taxes.
-
-C.-Les redevables conservent, à l'appui de leur comptabilité, l'information des volumes mensuels afférents à chacun des tarifs de la contribution, à l'exemption mentionnée au dernier alinéa du I, à l'exonération mentionnée au IV et aux produits non livrés dont ils ne disposent plus.
+C. - Les redevables conservent, à l'appui de leur comptabilité, l'information des volumes mensuels afférents à chacun des tarifs de la contribution, à l'exemption mentionnée au dernier alinéa du I, à l'exonération mentionnée au IV et aux produits non livrés dont ils ne disposent plus.
 
 Ces informations sont tenues à la disposition de l'administration et lui sont communiquées à première demande.
 
-D.(abrogé)
+D. - (Abrogé).
 
 NOTA:
-Conformément à l'article 40 de l'ordonnance n° 2021-1843 du 22 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

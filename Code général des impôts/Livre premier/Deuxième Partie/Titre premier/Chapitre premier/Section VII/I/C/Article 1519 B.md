@@ -10,13 +10,9 @@ Le tarif annuel de la taxe est fixé à 20 511 € par mégawatt installé. Ce m
 
 La valeur résultant de cette revalorisation est arrondie, s'il y a lieu, à l'euro le plus proche ; la fraction d'euro égale à 0,50 est comptée pour 1.
 
-La taxe est déclarée et liquidée :
+La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
 
-1° Pour les redevables de la taxe sur la valeur ajoutée, sur l'annexe à la déclaration mentionnée au 1 de l'article 287 déposée au titre du mois de mars ou du premier trimestre de l'année au titre de laquelle la taxe prévue au présent article est due ;
-
-2° Pour les personnes non redevables de la taxe sur la valeur ajoutée, sur l'annexe à la déclaration prévue au 1 du même article 287 déposée auprès du service chargé du recouvrement dont relève leur siège ou principal établissement au plus tard le 25 avril de l'année au cours de laquelle la taxe prévue au présent article est due.
-
-La taxe est acquittée lors du dépôt de la déclaration. Elle est recouvrée et contrôlée selon les procédures et sous les mêmes sanctions, garanties et privilèges que les taxes sur le chiffre d'affaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces taxes.
+La taxe est acquittée lors du dépôt de la déclaration. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
 
 NOTA:
-Modifications effectuées en conséquence de l’article 101-I-2° de la loi n° 2021-1900 du 30 décembre 2021.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

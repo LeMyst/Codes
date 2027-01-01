@@ -2,7 +2,7 @@
 
 I. - Un abattement de 50 % est appliqué sur les valeurs mentionnées au 1° de l'article 1635 quater H pour :
 
-1° Les locaux d'habitation et d'hébergement ainsi que leurs annexes mentionnés aux articles 278 sexies et 296 ter et, en Guyane et à Mayotte, les mêmes locaux mentionnés aux mêmes articles 278 sexies et 296 ter ;
+1° Les locaux d'habitation et d'hébergement ainsi que leurs annexes mentionnés aux articles L. 231-62, L. 231-73, L. 231-75 et L. 231-83 à L. 231-99 du code des impositions sur les biens et services et, en Guyane et à Mayotte, les locaux qui remplissent les conditions prévues par ces mêmes articles ;
 
 2° Les cent premiers mètres carrés des locaux d'habitation et leurs annexes à usage d'habitation principale, cet abattement ne pouvant être cumulé avec l'abattement prévu au 1° ;
 
@@ -19,6 +19,4 @@ Le bénéfice de l'abattement prévu au 3° du I du présent article est subordo
 III. - Les valeurs résultant de l'application de l'abattement prévu au présent article sont arrondies, s'il y a lieu, à l'euro inférieur.
 
 NOTA:
-Conformément au VII de l’article 77 de la loi n° 2025-127 du 14 février 2025, les dispositions des I à VI de l’article précité s’appliquent aux aides octroyées à compter du 1er janvier 2024.
-
-Conformément au B du II de l'article 111 de la loi n° 2025-127 du 14 février 2025, les dispositions des 2° à 5° du I de l'article précité s'appliquent aux opérations de transformation pour lesquelles la délivrance de l'autorisation d'urbanisme intervient à compter du lendemain de la promulgation de ladite loi.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

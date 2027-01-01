@@ -18,11 +18,7 @@ IV. – La taxe est exigible le 30 avril.
 
 V. – 1. – La taxe est liquidée par la personne assujettie au vu des exigences minimales en fonds propres mentionnées dans l'appel à contribution mentionné au 1° du V de l'article L. 612-20 du code monétaire et financier. L'Autorité de contrôle prudentiel et de résolution communique cet appel au comptable public compétent avant le 30 avril.
 
-2. – La taxe est déclarée et liquidée :
-
-1° Pour les redevables de la taxe sur la valeur ajoutée, sur l'annexe à la déclaration mentionnée au 1 de l'article 287 du présent code déposée au titre du mois de mai ou du deuxième trimestre de l'année au cours de laquelle la taxe prévue au présent article est due ;
-
-2° Pour les personnes non redevables de la taxe sur la valeur ajoutée, sur l'annexe à la déclaration prévue au même 1 déposée auprès du service chargé du recouvrement dont relève leur siège ou principal établissement, au plus tard le 25 juin de l'année au cours de laquelle la taxe prévue au présent article est due.
+2. La taxe est constatée au cours de l'année d'exigibilité dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
 
 La taxe est acquittée lors du dépôt de la déclaration.
 
@@ -36,7 +32,7 @@ VII. – 1. – Lorsque, en application du VII du même article L. 612-20, l'Aut
 
 1. – Lorsque le montant des exigences minimales en fonds propres est révisé à la baisse, la personne assujettie peut adresser au comptable public compétent, dans un délai d'un mois après réception de l'appel à contribution rectificatif, une demande écrite de restitution du montant correspondant. Il est procédé à cette restitution dans un délai d'un mois après réception de ce courrier.
 
-VIII. – A défaut de paiement ou en cas de paiement partiel de la taxe dans le délai de trente jours suivant la date limite de paiement, le comptable public compétent émet un titre exécutoire. La taxe est recouvrée et contrôlée selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les taxes sur le chiffre d'affaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces taxes. Toutefois, en cas de révision du montant des exigences minimales en fonds propres dans les conditions prévues au VII du présent article, le droit de reprise de l'administration s'exerce, pour l'ensemble de la taxe due au titre de l'année concernée, jusqu'à la fin de la troisième année suivant celle au cours de laquelle la personne assujettie a reçu l'avis à contribution rectificatif.
+VIII. – A défaut de paiement ou en cas de paiement partiel de la taxe dans le délai de trente jours suivant la date limite de paiement, le comptable public compétent émet un titre exécutoire. L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe. Toutefois, en cas de révision du montant des exigences minimales en fonds propres dans les conditions prévues au VII du présent article, le droit de reprise de l'administration s'exerce, pour l'ensemble de la taxe due au titre de l'année concernée, jusqu'à la fin de la troisième année suivant celle au cours de laquelle la personne assujettie a reçu l'avis à contribution rectificatif.
 
 NOTA:
-Aux termes du E du II de l'article 26 de la loi n° 2014-1655 du 29 décembre 2014, les dispositions de l'article 235 ter ZE bis sont abrogées à compter du 1er janvier 2029.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

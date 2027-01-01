@@ -1,6 +1,6 @@
 # Article 1600
 
-I. - La taxe pour frais de chambres est constituée de deux contributions : une taxe additionnelle à la cotisation foncière des entreprises et une taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises. Elle est perçue au profit de CCI France et répartie entre les chambres de commerce et d'industrie de région et l'établissement public du commerce et de l'industrie de Corse, dans les conditions prévues au 10° de l'article L. 711-16 du code de commerce.
+I.-La taxe pour frais de chambres est constituée de deux contributions : une taxe additionnelle à la cotisation foncière des entreprises et une taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises. Elle est perçue au profit de CCI France et répartie entre les chambres de commerce et d'industrie de région et l'établissement public du commerce et de l'industrie de Corse, dans les conditions prévues au 10° de l'article L. 711-16 du code de commerce.
 
 Sont exonérés de cette taxe :
 
@@ -45,4 +45,4 @@ Son taux est égal à 9,23 %.
 2. Le produit de la taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises est affecté à CCI France, dans la limite d'un plafond annuel.
 
 NOTA:
-Conformément au IX de l'article 69 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant de l'article précité, entrent en vigueur le 1<sup>er</sup> mars 2026.
+Conformément au H du XXVII de l'article 55 de la loi n° 2022-1726 du 30 décembre 2022 dans sa rédaction issue de l'article 79 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent aux impositions établies au titre de 2027 et des années suivantes.

@@ -60,14 +60,17 @@ La déduction forfaitaire de 10 % pour frais professionnels, prévue au 3° de l
 
 1. Sur demande expresse des contribuables soumis au régime de la déclaration contrôlée qui exercent une activité professionnelle au sens du 1 de l'article 92, les subventions visées à l'article 42 septies ne sont pas comprises dans les résultats de l'année en cours à la date de leur versement. Dans ce cas, elles sont imposables dans les conditions définies par ce dernier article.
 
-1. Les auteurs d'oeuvres d'art au sens du 1° du I de l'article 297 A bénéficient d'un abattement de 50 % sur le montant de leur bénéfice imposable au titre de la première année d'activité ainsi que des quatre années suivantes.
+1. Les auteurs d'objets d'art au sens de l'article L. 252-4 du code des impositions sur les biens et services bénéficient d'un abattement de 50 % sur le montant de leur bénéfice imposable au titre de la première année d'activité ainsi que des quatre années suivantes.
 
 Ces dispositions s'appliquent aux revenus résultant de la cession des oeuvres mentionnées à l'alinéa précédent, ainsi que de la cession et de l'exploitation des droits patrimoniaux reconnus par la loi sur ces mêmes oeuvres, et perçus par les auteurs personnes physiques imposées selon le régime de la déclaration contrôlée.
 
-Les revenus provenant des opérations mentionnées à l'article 279 bis ne bénéficient pas de l'abattement prévu au premier alinéa.
+Les revenus provenant des opérations mentionnées aux articles L. 213-241 à L. 213-243 du code des impositions sur les biens et services ne bénéficient pas de l'abattement prévu au premier alinéa.
 
 L'abattement mentionné au premier alinéa ne peut excéder 50 000 € par an.
 
 Il ne s'applique pas en cas d'option pour le régime prévu à l'article 100 bis.
 
 10. Lorsque le montant total des sommes et indemnités perçues par les arbitres ou juges mentionnées au 6° du 2 de l'article 92 est inférieur, pour une année civile, à la limite définie au premier alinéa de l'article L. 241-16 du code de la sécurité sociale, plafonné à 14,5 % du montant annuel du plafond mentionné à l'article L. 241-3 du même code, ces sommes et indemnités sont exonérées.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

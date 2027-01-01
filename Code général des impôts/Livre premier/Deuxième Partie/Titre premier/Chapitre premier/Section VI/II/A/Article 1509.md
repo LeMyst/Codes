@@ -16,9 +16,9 @@ En outre, il est procédé au remboursement des sommes ainsi perçues si l'arrê
 
 Ces dispositions ne sont pas applicables aux fonds en nature de bois à la date de la mise en demeure prévue par les articles L. 133-9 et L. 133-10 du code forestier.
 
-V. – Les terrains autres que ceux classés dans la catégorie fiscale des terrains à bâtir et dont la cession entre dans le champ d'application du I de l'article 257 sont imposés à la taxe foncière sur les propriétés non bâties en tant que terrains à bâtir, au titre de l'année de la cession et des deux années précédentes, à l'exception des années antérieures à 1980. Leur valeur locative est déterminée en appliquant à la moitié du prix de cession le taux d'intérêt retenu pour l'évaluation des terrains à bâtir. Les taux applicables au profit de chaque collectivité bénéficiaire sont ceux constatés dans la commune au titre de l'année ayant précédé la cession.
+V. – Les terrains autres que ceux classés dans la catégorie fiscale des terrains à bâtir et dont la cession est soumise à la taxe sur la valeur ajoutée en application des dispositions du livre II du code des impositions sur les biens et services sont imposés à la taxe foncière sur les propriétés non bâties en tant que terrains à bâtir, au titre de l'année de la cession et des deux années précédentes, à l'exception des années antérieures à 1980. Leur valeur locative est déterminée en appliquant à la moitié du prix de cession le taux d'intérêt retenu pour l'évaluation des terrains à bâtir. Les taux applicables au profit de chaque collectivité bénéficiaire sont ceux constatés dans la commune au titre de l'année ayant précédé la cession.
 
 La taxe foncière sur les propriétés non bâties acquittée au titre des années mentionnées au premier alinéa s'impute sur cette imposition. L'imposition définie au premier alinéa est due par le cédant.
 
 NOTA:
-Modifications effectuées en conséquence des articles 1er à 8 de l'ordonnance n° 2012-92 du 26 janvier 2012.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

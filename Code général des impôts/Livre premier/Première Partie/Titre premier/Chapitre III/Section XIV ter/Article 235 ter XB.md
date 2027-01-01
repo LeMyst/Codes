@@ -44,19 +44,13 @@ B. - Pour l'application du A :
 
 IV. - La taxe est calculée au taux de 8 %.
 
-V. - La taxe est déclarée et liquidée :
-
-1° Pour les personnes redevables de la taxe sur la valeur ajoutée, sur l'annexe à la déclaration mentionnée au 1 de l'article 287 ou sur la déclaration mentionnée au 3 du même article 287 déposée au titre de la période au cours de laquelle est intervenue la demande d'inscription modificative au registre du commerce et des sociétés en conséquence de la réduction de capital mentionnée au A du I du présent article ;
-
-2° Pour les personnes non redevables de la taxe sur la valeur ajoutée, sur l'annexe à la déclaration prévue au 1 de l'article 287 déposée auprès du service chargé du recouvrement dont relève leur siège ou leur principal établissement au plus tard le 25 du mois qui suit la demande d'inscription modificative au registre du commerce et des sociétés en conséquence de la réduction de capital mentionnée au A du I du présent article.
+V. - La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
 
 VI. - La taxe est acquittée lors du dépôt de la déclaration mentionnée au V.
 
-VII. - Les règles relatives au contrôle, au recouvrement, aux sanctions, aux garanties et au contentieux sont déterminées par les dispositions du livre II du présent code et du livre des procédures fiscales qui sont applicables aux taxes sur le chiffre d'affaires.
+VII. - Les règles relatives au contrôle, au recouvrement, aux sanctions, aux garanties et au contentieux sont déterminées par les dispositions du livre II du présent code et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services.
 
 VIII. - La taxe n'est pas déductible de l'assiette de l'impôt sur les bénéfices.
 
 NOTA:
-Conformément au A du I de l'article 95 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions s'appliquent aux opérations de réduction de capital réalisées à compter du 1er mars 2025.
-
-Se reporter au II, au III. B. et au IV pour les modalités relatives aux différentes taxes.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

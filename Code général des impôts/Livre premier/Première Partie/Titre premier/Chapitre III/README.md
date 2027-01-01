@@ -5,7 +5,6 @@
 - [Section II : Taxe sur les salaires](Section%20II/README.md)
 - [Section II bis : Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement perçue dans la région Ile-de-France](Section%20II%20bis/README.md)
 - [Section II ter : Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement perçue dans les départements des Bouches-du-Rhône, du Var et des Alpes-Maritimes](Section%20II%20ter/README.md)
-- [Section III : Taxe annuelle sur les logements vacants.](Section%20III/README.md)
 - [Section V : Taxe sur les loyers élevés des logements de petite surface.](Section%20V/README.md)
 - [Section V bis : Contribution annuelle sur les revenus locatifs](Section%20V%20bis/README.md)
 - [Section VI : Taxe sur les services d'informations ou interactifs à caractère pornographique](Section%20VI/README.md)

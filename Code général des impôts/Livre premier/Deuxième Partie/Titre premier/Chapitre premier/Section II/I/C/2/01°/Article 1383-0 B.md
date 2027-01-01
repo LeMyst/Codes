@@ -1,6 +1,6 @@
 # Article 1383-0 B
 
-I.-A.-Les communes et les établissements publics de coopération intercommunale à fiscalité propre peuvent, par une délibération prise dans les conditions prévues au I de l'article 1639 A bis, exonérer de la taxe foncière sur les propriétés bâties, à concurrence d'un taux compris entre 50 % et 100 % et pour la part qui leur revient, les logements qui ont fait l'objet, par le propriétaire, de dépenses de prestations de rénovation énergétique et d'équipements associés mentionnées au 3° du I de l'article 278-0 bis A, autres que les prestations d'entretien, lorsque l'ensemble des conditions suivantes sont remplies :
+I.-A.-Les communes et les établissements publics de coopération intercommunale à fiscalité propre peuvent, par une délibération prise dans les conditions prévues au I de l'article 1639 A bis, exonérer de la taxe foncière sur les propriétés bâties, à concurrence d'un taux compris entre 50 % et 100 % et pour la part qui leur revient, les logements qui ont fait l'objet, par le propriétaire, de dépenses de prestations de rénovation énergétique et d'équipements associés qui remplissent les conditions prévues en application de l'article L. 213-248 du code des impositions sur les biens et services, autres que les prestations d'entretien, lorsque l'ensemble des conditions suivantes sont remplies :
 
 1° Les logements sont achevés depuis plus de dix ans au 1er janvier de la première année au titre de laquelle l'exonération est applicable ;
 
@@ -13,4 +13,4 @@ II.-Pour bénéficier de l'exonération prévue au I du présent article, le pro
 III.-Lorsque les conditions requises pour bénéficier de l'exonération prévue à l'article 1383 E et de celle prévue au I du présent article sont remplies, l'exonération prévue à l'article 1383 E est applicable. Toutefois, le bénéfice du I du présent article est accordé à l'expiration de la période d'application de l'exonération prévue à l'article 1383 E pour la période restant à courir.
 
 NOTA:
-Conformément au A du II de l'article 143 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2025.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

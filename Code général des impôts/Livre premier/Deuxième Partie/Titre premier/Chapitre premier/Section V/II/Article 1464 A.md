@@ -18,7 +18,7 @@ e) les théâtres de marionnettes, les cabarets artistiques, les café-concerts,
 
 f) Les spectacles musicaux et de variétés.
 
-L'exonération ne bénéficie pas aux entreprises donnant des représentations mentionnées au 2° de l'article 279 bis.
+L'exonération ne bénéficie pas aux entreprises donnant des représentations relevant de l'article L. 213-242 du code des impositions sur les biens et services.
 
 La délibération peut porter sur une ou plusieurs catégories. Les délibérations prises par les communes et leurs établissements publics de coopération intercommunale dotés d'une fiscalité propre avant l'entrée en vigueur de la loi n° 99-198 du 18 mars 1999 portant modification de l'ordonnance n° 45-2339 du 13 octobre 1945 relative aux spectacles demeurent valables tant qu'elles ne sont pas rapportées ou modifiées ;
 
@@ -30,7 +30,7 @@ La délibération peut porter sur une ou plusieurs catégories. Les délibérati
 
 4° Dans la limite de 33 %, les autres établissements de spectacles cinématographiques.
 
-Les exonérations prévues aux 3° et 4° ne s'appliquent pas aux établissements spécialisés dans la projection de films visés au 3° de l'article 279 bis.
+Les exonérations prévues aux 3° et 4° ne s'appliquent pas aux établissements spécialisés dans la projection de films relevant de l'article L. 213-242 du code des impositions sur les biens et services.
 
 NOTA:
-Loi n° 2009-1674 du 30 décembre 2009 de finances rectificative pour 2009 article 50 II : Le I de l'article 50 s'applique à compter des impositions établies au titre de 2011.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

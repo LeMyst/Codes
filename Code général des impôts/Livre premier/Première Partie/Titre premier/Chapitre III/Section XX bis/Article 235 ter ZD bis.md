@@ -14,15 +14,11 @@ IV. – Dès lors que le taux d'annulation ou de modification des ordres relatif
 
 V. – La taxe est exigible le premier jour du mois suivant celui au cours duquel les ordres annulés ou modifiés ont été transmis.
 
-VI. – La taxe est déclarée et liquidée :
-
-1° Sur l'annexe à la déclaration mentionnée au 1 de l'article 287 relative au mois ou au trimestre au cours duquel a été effectuée la transmission des ordres mentionnée au II du présent article ;
-
-2° Pour les redevables de la taxe sur la valeur ajoutée soumis au régime simplifié d'imposition prévu à l'article 302 septies A, sur la déclaration annuelle mentionnée au 3 de l'article 287 déposée dans le courant de l'année au cours de laquelle la taxe est due.
+VI. – La taxe est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services compte tenu de la date de la transmission des ordres mentionnée au II du présent article.
 
 La taxe est acquittée lors du dépôt de la déclaration.
 
-VII. – La taxe est recouvrée et contrôlée selon les procédures et sous les mêmes sanctions, garanties et privilèges que les taxes sur le chiffre d'affaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces mêmes taxes.
+VII. – L'article L. 180-1 du code des impositions sur les biens et services est applicable à la taxe.
 
 NOTA:
-Conformément à l'article 20 XXIII de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013, les dispositions de l'article 235 ter ZD bis, dans leur rédaction issue de la présente loi, s'appliquent aux déclarations souscrites à compter du 1er février 2014.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

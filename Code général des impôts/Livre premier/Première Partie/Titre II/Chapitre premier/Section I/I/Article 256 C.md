@@ -36,7 +36,7 @@ III.-1. Une personne assujettie ne peut être membre que d'un seul assujetti uni
 
 2. Les membres de l'assujetti unique désignent parmi eux un représentant qui s'engage à accomplir les obligations déclaratives ainsi que toute formalité en matière de taxe sur la valeur ajoutée incombant à l'assujetti unique et, en cas d'opérations imposables, à acquitter la taxe en son nom ainsi qu'à obtenir le remboursement de crédit de taxe sur la valeur ajoutée. Chaque membre de l'assujetti unique reste tenu solidairement au paiement de la taxe sur la valeur ajoutée et, le cas échéant, des intérêts de retard, majorations et amendes fiscales correspondantes dont l'assujetti unique est redevable, à hauteur des droits et pénalités dont il serait redevable s'il n'était pas membre de l'assujetti unique.
 
-L'assujetti unique doit déposer ses déclarations de chiffre d'affaires selon les modalités prévues au premier alinéa du 2 de l'article 287.
+L'assujetti unique doit déposer mensuellement ses déclarations de chiffre d'affaires prévues au 1 de l'article 287.
 
 3. La création de l'assujetti unique s'effectue sur option formulée par son représentant auprès du service des impôts dont celui-ci dépend. Elle ne peut être exercée qu'avec l'accord de chacun des membres de l'assujetti unique.
 
@@ -58,13 +58,9 @@ L'appartenance d'un membre à l'assujetti unique cesse de plein droit à compter
 
 1. Le crédit de taxe sur la valeur ajoutée constaté par un membre de l'assujetti unique au titre d'une période antérieure à l'entrée en vigueur de l'option prévue au présent III ne peut faire l'objet d'un report sur une déclaration déposée par l'assujetti unique. Ce crédit donne lieu à remboursement à ce membre dans les conditions prévues au IV de l'article 271.
 
-Le crédit de taxe sur la valeur ajoutée constaté sur la déclaration mentionnée au 2 de l'article 287 souscrite par l'assujetti unique pendant l'application du régime optionnel prévu au I du présent article lui est définitivement acquis.
+Le crédit de taxe sur la valeur ajoutée constaté sur la déclaration mentionnée au 1 de l'article 287 souscrite mensuellement par l'assujetti unique pendant l'application du régime optionnel prévu au I du présent article lui est définitivement acquis.
 
 7. L'existence de l'assujetti unique aux fins d'application des règles de la taxe sur la valeur ajoutée est sans incidence sur les autres impôts, taxes, droits et prélèvements de toute nature dont sont redevables ses membres.
 
 NOTA:
-Conformément au II de l’article 86 de la loi n° 2022-1726 du 30 décembre 2022, ces dispositions entrent en vigueur le 1<sup>er</sup> janvier 2024.
-
-Conformément au 27° de l’article 9, à l'article 15 et à l’article 49 de l’ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, à l’exception de celles mentionnées à la première colonne du tableau de l’article 15, sont abrogées à compter du 1<sup>er</sup> janvier 2027.
-
-Conformément à la première colonne de l’article 15 de l’ordonnance précitée, les dispositions des deuxième à dernier alinéas du 1 et 4 du II, second alinéa du 2, 3 à l'exception du troisième alinéa, et 4 à 6 du III du présent article sont maintenues en vigueur jusqu'à leur reprise par les mesures réglementaires mentionnées au 3° de l'article L. 234-5 et articles L. 161-1, L. 171-1, L. 234-10 et L. 234-23 du code des impositions sur les biens et services figurant dans la deuxième colonne du tableau précité.
+Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, les modifications prévues par le I de l'article précité entrent en vigueur le 1er janvier 2027. Il s'applique aux opérations pour lesquelles la taxe déclarée devient exigible à compter de cette même date. Toutefois, pour les assujettis dont l'exercice comptable ne coïncide pas avec l'année civile et qui, au 31 décembre 2026, appliquent le régime simplifié d'imposition régi par le chapitre II du titre VI du livre Ier du code des impositions sur les biens et services dans sa rédaction antérieure à ladite loi, il s'applique aux opérations réalisées après l'achèvement de l'exercice comptable qui comprend le 31 décembre 2026.

@@ -2,17 +2,17 @@
 
 I. – Le recouvrement et le contentieux des pénalités calculées sur un impôt sont régis par les dispositions applicables à cet impôt.
 
-II. – Le recouvrement et le contentieux des autres pénalités sont régis par les dispositions applicables aux taxes sur le chiffre d'affaires.
+II. – Le recouvrement et le contentieux des autres pénalités sont régis par les dispositions du présent livre et du livre des procédures fiscales qui sont applicables aux taxes sur les biens et services.
 
 III. – Par dérogation aux dispositions du I :
 
-1. Sont constatées, poursuivies et sanctionnées comme en matière de contributions indirectes les infractions aux obligations imposées en vertu du I de l'article 268 ter et du III de l'article 298 bis, en vue du contrôle des opérations d'importation, d'achat, de vente, de commission et de courtage portant sur les animaux vivants de boucherie et de charcuterie.
+1. (Abrogé).
 
 1. En cas de non-respect de l'un des engagements prévus à l'article 1137, les infractions sont constatées par des procès-verbaux dressés par les agents du service départemental de l'agriculture.
 
 III bis. – Par dérogation au II du présent article, le recouvrement et le contentieux des amendes prévues aux articles 1729 C et 1770 terdecies sont régis par les dispositions applicables aux taxes foncières.
 
-III ter.- (Abrogé).
+III ter. – (Abrogé).
 
 IV. – En cas de décès du contrevenant ou s'il s'agit d'une société, en cas de dissolution, les amendes, majorations et intérêts dus par le défunt ou la société dissoute constituent une charge de la succession ou de la liquidation.
 
@@ -33,4 +33,4 @@ V. – 1. En cas d'abus de droit ou de dissimulation d'une partie du prix stipul
 1. Le constituant et les bénéficiaires soumis au prélèvement de l'article 990 J sont solidairement responsables avec l'administrateur du trust du paiement de l'amende prévue au IV bis de l'article 1736.
 
 NOTA:
-Conformément à l'article 11 de l'ordonnance n° 2026-265 du 8 avril 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1er mai 2026.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> janvier 2027.

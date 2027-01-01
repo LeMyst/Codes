@@ -2,6 +2,8 @@
 
 I. – Toute créance de nature fiscale, dont l'établissement ou le recouvrement incombe aux administrations fiscales, qui n'a pas été acquittée dans le délai légal donne lieu au versement d'un intérêt de retard. A cet intérêt s'ajoutent, le cas échéant, les sanctions prévues au présent code.
 
+Le premier alinéa est également applicable à la sortie de biens d'un régime fiscal autorisé d'exonération de la taxe sur la valeur ajoutée au sens de l'article L. 211-59 du code des impositions sur les biens et services, lorsque les conditions de placement et de maintien sous ce régime n'ont pas été respectés.
+
 II. – L'intérêt de retard n'est pas dû :
 
 1. Au titre des éléments d'imposition pour lesquels un contribuable fait connaître, par une indication expresse portée sur la déclaration ou l'acte, ou dans une note annexée, les motifs de droit ou de fait qui le conduisent à ne pas les mentionner en totalité ou en partie, ou à leur donner une qualification qui entraînerait, si elle était fondée, une taxation atténuée, ou fait état de déductions qui sont ultérieurement reconnues injustifiées ;
@@ -36,6 +38,8 @@ III. – Le taux de l'intérêt de retard est de 0,20 % par mois. Il s'applique 
 
 IV. – 1. L'intérêt de retard est calculé à compter du premier jour du mois suivant celui au cours duquel l'impôt devait être acquitté jusqu'au dernier jour du mois du paiement.
 
+Pour l'application du premier alinéa du présent 1 au cas mentionné au second alinéa du I du présent article, la date à laquelle l'impôt devait être acquitté est remplacée par celle de l'exigibilité de la taxe sur la valeur ajoutée à laquelle est soumise l'opération exonérée
+
 Toutefois, en matière d'impôt sur le revenu et à l'exception de l'impôt afférent aux plus-values réalisées sur les biens mentionnés aux articles 150 U à 150 UC, le point de départ du calcul de l'intérêt de retard est le 1er juillet de l'année suivant celle au titre de laquelle l'imposition est établie.
 
 En matière d'impôt sur la fortune immobilière, le point de départ du calcul de l'intérêt de retard est le 1er juillet de l'année au titre de laquelle l'imposition est établie.
@@ -61,4 +65,4 @@ V. – Le montant dû au titre de l'intérêt de retard est réduit de 50 % en c
 A défaut de paiement immédiat des droits simples ou, s'agissant des impositions recouvrées par voie de rôle, de paiement effectué au plus tard à la date limite de paiement portée sur l'avis d'imposition, le bénéfice de la réduction de 50 % de l'intérêt de retard prévu au premier alinéa du présent V est conservé en cas d'acceptation par le comptable public d'un plan de règlement des droits simples.
 
 NOTA:
-Conformément au III de l'article 69 de la loi n° 2021-1900 du 30 décembre 2021, ces dispositions s'appliquent aux dépenses facturées au titre des contrats de collaboration conclus à compter du 1er janvier 2022.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

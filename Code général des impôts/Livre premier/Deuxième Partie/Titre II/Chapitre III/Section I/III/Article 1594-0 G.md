@@ -2,7 +2,7 @@
 
 Sous réserve de l'article 691 bis, sont exonérés de taxe de publicité foncière ou de droits d'enregistrement :
 
-A. I. – Les acquisitions d'immeubles réalisées par une personne assujettie au sens de l'article 256 A, lorsque l'acte d'acquisition contient l'engagement, pris par l'acquéreur, d'effectuer dans un délai de quatre ans les travaux conduisant à la production d'un immeuble neuf au sens du 2° du 2 du I de l'article 257, ou nécessaires pour terminer un immeuble inachevé.
+A. I. – Les acquisitions d'immeubles réalisées par une personne assujettie au sens de l'article L. 211-23 du code des impositions sur les biens et services, lorsque l'acte d'acquisition contient l'engagement, pris par l'acquéreur, d'effectuer dans un délai de quatre ans les travaux conduisant à la production d'un immeuble neuf mentionnés au 1° ou 2° de l'article L. 231-12 du même code, ou nécessaires pour terminer un immeuble inachevé.
 
 II. – Cette exonération est subordonnée à la condition que l'acquéreur justifie à l'expiration du délai de quatre ans, sauf application du IV, de l'exécution des travaux prévus au I.
 
@@ -49,3 +49,6 @@ i. les rétrocessions consenties en application de l'article L. 215-22 du code d
 j. Les cessions d'actifs opérées par l'association mentionnée à l'article L. 313-34 du code de la construction et de l'habitation ou par les sociétés civiles immobilières dont elle détient la majorité des parts, en faveur des régimes de retraites complémentaires obligatoires des salariés du secteur privé par répartition institués par voie d'accords collectifs interprofessionnels ;
 
 k. Les acquisitions d'immeubles effectuées par un établissement public foncier dans le cadre des opérations de requalification des copropriétés dégradées d'intérêt national mentionnées au titre IV du livre VII du code de la construction et de l'habitation.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 1<sup>er</sup> septembre 2026.

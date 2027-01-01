@@ -1,4 +1,4 @@
-# Titre II bis : Dispositions communes aux impôts directs et aux taxes sur le chiffre d'affaires
+# Titre II bis : Dispositions communes aux impôts directs et aux taxes sur les biens et services
 
 - [Chapitre I bis : Régimes simplifiés d'imposition](Chapitre%20I%20bis/README.md)
 - [Chapitre I ter : Détermination du prix de revient des terrains ou ensembles immobiliers](Chapitre%20I%20ter/README.md)

@@ -1,6 +1,6 @@
 # Article 1741
 
-Sans préjudice des dispositions particulières relatées dans la présente codification, quiconque s'est frauduleusement soustrait ou a tenté de se soustraire frauduleusement à l'établissement ou au paiement total ou partiel des impôts visés dans la présente codification, soit qu'il ait volontairement omis de faire sa déclaration dans les délais prescrits, soit qu'il ait volontairement dissimulé une part des sommes sujettes à l'impôt, soit qu'il ait organisé son insolvabilité ou mis obstacle par d'autres manoeuvres au recouvrement de l'impôt, soit en agissant de toute autre manière frauduleuse, est passible, indépendamment des sanctions fiscales applicables, d'un emprisonnement de cinq ans et d'une amende de 500 000 €, dont le montant peut être porté au double du produit tiré de l'infraction.
+Sans préjudice des dispositions particulières relatées dans la présente codification, quiconque s'est frauduleusement soustrait ou a tenté de se soustraire frauduleusement à l'établissement ou au paiement total ou partiel des impositions prévues par le présent code et, lorsque les dispositions du présent livre leur sont applicables, de celles prévues par le code des impositions sur les biens et services, soit qu'il ait volontairement omis de faire sa déclaration dans les délais prescrits, soit qu'il ait volontairement dissimulé une part des sommes sujettes à l'impôt, soit qu'il ait organisé son insolvabilité ou mis obstacle par d'autres manoeuvres au recouvrement de l'impôt, soit en agissant de toute autre manière frauduleuse, est passible, indépendamment des sanctions fiscales applicables, d'un emprisonnement de cinq ans et d'une amende de 500 000 €, dont le montant peut être porté au double du produit tiré de l'infraction.
 
 Les peines sont portées à sept ans d'emprisonnement et à une amende de 3 000 000 €, dont le montant peut être porté au double du produit tiré de l'infraction, lorsque les faits ont été commis en bande organisée ou réalisés ou facilités au moyen :
 
@@ -29,3 +29,6 @@ La juridiction ordonne l'affichage de la décision prononcée et la diffusion de
 La durée de la peine privative de liberté encourue par l'auteur ou le complice d'un des délits mentionnés au présent article est réduite des deux tiers si, ayant averti l'autorité administrative ou judiciaire, il a permis de faire cesser l'infraction ou d'identifier, le cas échéant, les autres auteurs ou complices.
 
 Les poursuites sont engagées dans les conditions prévues aux articles L. 229 à L. 231 du livre des procédures fiscales.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction résultant des ordonnances précitées, entrent en vigueur le 1<sup>er</sup> janvier 2027.

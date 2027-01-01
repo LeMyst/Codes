@@ -4,13 +4,13 @@ I.-Si un opérateur de plateforme au sens du I de l'article 1649 ter A fait l'ob
 
 II.-Les mesures mentionnées au I consistent en la mise en recouvrement :
 
-1° De la taxe dont l'opérateur est solidairement redevable en application du IV des articles 283 bis ou 293 A ter. La mise en demeure prévue au IV des mêmes articles 283 bis ou 293 A ter mentionne la sanction de publication prévue au présent article ;
+1° De la taxe dont l'opérateur est solidairement redevable en application de l'article L. 217-8 du code des impositions sur les biens et services. La mise en demeure prévue au IV de l'article L. 80 PA du livre des procédures fiscales mentionne la sanction de publication prévue au présent article ;
 
 2° De l'amende prévue au premier alinéa de l'article 1734 pour absence de réponse à une demande de communication d'informations fondée sur le deuxième alinéa de l'article L. 81 ou sur l'article L. 82 AA du livre des procédures fiscales. La demande de communication d'informations mentionne la sanction de publication prévue au présent article ;
 
 3° De l'amende prévue au XI de l'article 1736 ;
 
-4° D'une imposition résultant de l'application de la procédure de taxation d'office prévue au 3° de l'article L. 66 du livre des procédures fiscales, lorsque la taxe sur la valeur ajoutée est due par l'opérateur sur le fondement du quatrième alinéa du 1 de l'article 293 A ou du 2° du V de l'article 256 du présent code. La notification prévue à l'article L. 76 du livre des procédures fiscales mentionne la sanction de publication prévue au présent article ;
+4° D'une imposition résultant de l'application de la procédure de taxation d'office prévue au 3° de l'article L. 66 du livre des procédures fiscales, lorsque la taxe sur la valeur ajoutée est due par le facilitateur numérique au titre de l'opération mentionnée au 2° de l'article L. 211-150 du code des impositions sur les biens et services ou de l'importation mentionnée à l'article L. 215-22 du même code. La notification prévue à l'article L. 76 du livre des procédures fiscales mentionne la sanction de publication prévue au présent article ;
 
 5° D'une imposition résultant de l'application de la procédure de taxation d'office prévue à l'article L. 70 A du livre des procédures fiscales.
 
@@ -27,4 +27,4 @@ L'administration est tenue de rendre publique sur son site internet toute décis
 IV.-Un décret en Conseil d'Etat précise les conditions d'application du présent article.
 
 NOTA:
-Conformément au B du III de l'article 134 de la loi n° 2021-1900 du 30 décembre 2021, ces dispositions entrent en vigueur le 1<sup>er</sup> janvier 2023.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

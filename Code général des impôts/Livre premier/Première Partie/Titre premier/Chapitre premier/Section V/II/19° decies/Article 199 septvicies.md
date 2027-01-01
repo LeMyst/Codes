@@ -6,7 +6,7 @@ I. – 1. Les contribuables domiciliés en France au sens de l'article 4 B qui a
 
 a) Au logement que le contribuable fait construire et qui fait l'objet d'un dépôt de demande de permis de construire entre le 1er janvier 2009 et le 31 décembre 2012 ;
 
-b) Au logement que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2012 et qui fait ou qui a fait l'objet, entre ces mêmes dates, de travaux concourant à la production ou à la livraison d'un immeuble neuf au sens du 2° du 2 du I de l'article 257 ;
+b) Au logement que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2012 et qui fait ou qui a fait l'objet, entre ces mêmes dates, de travaux aboutissant à un immeuble neuf au sens de l'article L. 231-12 du code des impositions sur les biens et services ;
 
 c) Au logement qui ne satisfait pas aux caractéristiques de décence, prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, que le contribuable acquiert entre le 1er janvier 2009 et le 31 décembre 2012 et qui fait l'objet, entre ces mêmes dates, de travaux de réhabilitation définis par décret permettant au logement d'acquérir des performances techniques voisines de celles d'un logement neuf ou que le contribuable acquiert en 2012 et qui a fait l'objet, entre ces mêmes dates, de tels travaux ;
 
@@ -56,7 +56,7 @@ La réduction d'impôt est répartie sur neuf années. Elle est accordée au tit
 
 Lorsque la fraction de la réduction d'impôt imputable au titre d'une année d'imposition excède l'impôt dû par le contribuable au titre de cette même année, le solde peut être imputé sur l'impôt sur le revenu dû au titre des années suivantes jusqu'à la sixième année inclusivement pour autant que l'immeuble soit maintenu à la location pendant lesdites années.
 
-Lorsque la réduction d'impôt est acquise au titre d'un local affecté à un usage autre que l'habitation et que le contribuable transforme en logement, d'un logement ne satisfaisant pas aux caractéristiques de décence prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986 et faisant l'objet de travaux de réhabilitation définis par décret permettant aux logements d'acquérir des performances techniques voisines de celles des logements neufs ou d'un logement qui fait l'objet de travaux concourant à la production ou à la livraison d'un immeuble neuf au sens du 2° du 2 du I de l'article 257, elle est calculée sur le prix d'acquisition du local ou du logement augmenté du montant des travaux et elle est accordée au titre de l'année d'achèvement de ces travaux.
+Lorsque la réduction d'impôt est acquise au titre d'un local affecté à un usage autre que l'habitation et que le contribuable transforme en logement, d'un logement ne satisfaisant pas aux caractéristiques de décence prévues à l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986 et faisant l'objet de travaux de réhabilitation définis par décret permettant aux logements d'acquérir des performances techniques voisines de celles des logements neufs ou d'un logement qui fait l'objet de travaux aboutissant à un immeuble neuf au sens de l'article L. 231-12 du code des impositions sur les biens et services, elle est calculée sur le prix d'acquisition du local ou du logement augmenté du montant des travaux et elle est accordée au titre de l'année d'achèvement de ces travaux.
 
 V. – Lorsque le logement reste loué, à l'issue de la période couverte par l'engagement de location mentionnée au I, dans les conditions mentionnées au deuxième alinéa du l du 1° du I de l'article 31, par période de trois ans, le contribuable continue à bénéficier de la réduction d'impôt prévue au présent article pendant au plus six années supplémentaires. Dans ce cas, la réduction d'impôt annuelle est égale à 4 % du prix de revient du logement par période triennale, imputée à raison d'un tiers de son montant sur l'impôt dû au titre de chacune des années comprises dans ladite période.
 
@@ -125,3 +125,6 @@ Le dernier alinéa du II n'est pas applicable au présent XI.
 Pour l'application du présent XI, le plafond de loyer mentionné au III ainsi que les conditions mentionnées au deuxième alinéa du l du 1° du I de l'article 31 peuvent être adaptés par décret.
 
 XII.-Le présent article est applicable lorsque l'achèvement du logement ou des travaux de réhabilitation ou de transformation intervient au plus tard le 1er juillet 2025.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

@@ -2,7 +2,7 @@
 
 I. – Sous peine de nullité de l'imposition, la vérification sur place des livres ou documents comptables ne peut s'étendre sur une durée supérieure à trois mois en ce qui concerne :
 
-1° Les entreprises industrielles et commerciales ou les contribuables se livrant à une activité non commerciale dont le chiffre d'affaires ou le montant annuel des recettes brutes n'excède pas les seuils prévus aux 1° et 2° de l'article L. 162-4 du code des impositions sur les biens et services ;
+1° Les entreprises industrielles et commerciales ou les contribuables se livrant à une activité non commerciale dont le chiffre d'affaires ou le montant annuel des recettes brutes n'excède pas les seuils prévus au c du III de l'article 302 septies A bis du code général des impôts ;
 
 2° Les contribuables se livrant à une activité agricole, lorsque le montant annuel des recettes brutes n'excède pas la limite prévue au b du II de l'article 69 du code général des impôts.
 
@@ -29,4 +29,4 @@ III. – En cas de mise en œuvre du I de l'article L. 47 A, les délais de troi
 En cas de mise en oeuvre du II de l'article L. 47 A, la limitation à trois mois ou à six mois de la durée de la vérification sur place est prorogée de la durée comprise entre la date du choix du contribuable pour l'une des options prévues à cet article pour la réalisation du traitement et, respectivement selon l'option choisie, soit celle de la mise à disposition du matériel et des fichiers nécessaires par l'entreprise, soit celle de la remise des résultats des traitements réalisés par l'entreprise à l'administration, soit celle de la remise des copies de fichiers nécessaires à la réalisation des traitements par l'administration. Cette dernière date fait l'objet d'une consignation par écrit.
 
 NOTA:
-Conformément à l'article 40 de l'ordonnance n° 2021-1843 du 22 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
+Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, les modifications prévues par le I de l'article précité entrent en vigueur le 1er janvier 2027. Il s'applique aux opérations pour lesquelles la taxe déclarée devient exigible à compter de cette même date. Toutefois, pour les assujettis dont l'exercice comptable ne coïncide pas avec l'année civile et qui, au 31 décembre 2026, appliquent le régime simplifié d'imposition régi par le chapitre II du titre VI du livre Ier du code des impositions sur les biens et services dans sa rédaction antérieure à ladite loi, il s'applique aux opérations réalisées après l'achèvement de l'exercice comptable qui comprend le 31 décembre 2026.

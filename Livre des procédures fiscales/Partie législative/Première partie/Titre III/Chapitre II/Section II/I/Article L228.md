@@ -16,7 +16,7 @@ Lorsque l'administration dénonce des faits en application du présent I, l'acti
 
 Les dispositions du présent I ne sont pas applicables aux contribuables ayant déposé spontanément une déclaration rectificative.
 
-II. – Sous peine d'irrecevabilité, les plaintes portant sur des faits autres que ceux mentionnés aux premier à cinquième alinéas du I et tendant à l'application de sanctions pénales en matière d'impôts directs, de taxe sur la valeur ajoutée et autres taxes sur le chiffre d'affaires, de droits d'enregistrement, de taxe de publicité foncière et de droits de timbre sont déposées par l'administration à son initiative, sur avis conforme de la commission des infractions fiscales.
+II. – Sous peine d'irrecevabilité, les plaintes portant sur des faits autres que ceux mentionnés aux premier à cinquième alinéas du I et tendant à l'application de sanctions pénales en matière d'impôts directs, de taxe sur la valeur ajoutée et autres taxes sur les biens et services, de droits d'enregistrement, de taxe de publicité foncière et de droits de timbre sont déposées par l'administration à son initiative, sur avis conforme de la commission des infractions fiscales.
 
 La commission examine les affaires qui lui sont soumises par le ministre chargé du budget. Le contribuable est avisé de la saisine de la commission qui l'invite à lui communiquer, dans un délai de trente jours, les informations qu'il jugerait nécessaires.
 
@@ -37,3 +37,6 @@ Toutefois, l'avis de la commission n'est pas requis lorsqu'il existe des présom
 5° Soit de toute autre manœuvre destinée à égarer l'administration.
 
 Cette commission est également chargée de donner un avis à l'administration lorsque celle-ci envisage de rendre publiques des sanctions administratives, en application de l'article 1729 A bis du code général des impôts, ou lorsque l'administration envisage d'appliquer la sanction prévue à l'article 1740 D du même code.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

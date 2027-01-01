@@ -2,7 +2,5 @@
 
 Les maires peuvent se faire communiquer par l'administration fiscale les éléments d'information relatifs à la contribution sur les eaux minérales prévue à l'article 1582 du code général des impôts que l'administration fiscale détient.
 
-Le président du conseil exécutif de Corse peut se faire communiquer par l'administration en charge des contributions indirectes les éléments d'information que celle-ci détient en matière de droit de consommation sur les tabacs manufacturés.
-
 NOTA:
-Conformément à l’article 199 V C de la loi n° 2018-1317 du 28 décembre 2018, les dispositions de l'article L. 135 O telles qu'elles résultent du II dudit article s’appliquent aux impositions dont le fait générateur intervient à compter du 1er janvier 2019.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

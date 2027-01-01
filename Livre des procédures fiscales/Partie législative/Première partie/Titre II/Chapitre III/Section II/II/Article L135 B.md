@@ -10,7 +10,9 @@ b) Le montant total, pour chaque impôt perçu à leur profit, des dégrèvement
 
 A leur demande, l'administration fiscale transmet aux groupements qui perçoivent la taxe d'enlèvement des ordures ménagères les rôles généraux de taxe foncière sur les propriétés bâties émis dans leur ressort.
 
-Elle transmet également, gratuitement, à leur demande, aux services de l'Etat, aux collectivités territoriales, aux établissements publics de coopération intercommunale dotés d'une fiscalité propre et à l'Agence nationale de l'habitat, la liste des logements vacants recensés l'année précédente pour l'établissement de la taxe d'habitation sur les résidences secondaires. Cette liste indique, pour chaque logement, son adresse, sa nature, sa valeur locative, la première année de vacance du local, le nom et l'adresse de son propriétaire et, le cas échéant, l'année à partir de laquelle le local a été soumis à la taxe sur la vacance des locaux d'habitation et le taux d'imposition à cette taxe.
+Elle transmet également chaque année aux collectivités territoriales et aux établissements publics de coopération intercommunale à fiscalité propre la liste mentionnée au I de l'article L. 135 C.
+
+Elle transmet également, gratuitement, à leur demande, aux services de l'Etat et à l'Agence nationale de l'habitat, la liste des logements vacants recensés l'année précédente pour l'établissement de la taxe d'habitation sur les résidences secondaires. Cette liste indique, pour chaque logement, son adresse, sa nature, sa valeur locative, la première année de vacance du local, le nom et l'adresse de son propriétaire et, le cas échéant, l'année à partir de laquelle le local a été soumis à la taxe sur la vacance des locaux d'habitation et le taux d'imposition à cette taxe.
 
 Les collectivités locales, les établissements publics de coopération intercommunale dotés d'une fiscalité propre et l'administration fiscale peuvent se communiquer mutuellement les informations nécessaires au recensement des bases des impositions directes locales. De même, les collectivités locales et les établissements publics de coopération intercommunale peuvent se communiquer entre eux des informations fiscales sur leurs produits d'impôts.
 
@@ -20,9 +22,7 @@ Les informations transmises aux collectivités locales et à leurs groupements d
 
 A compter de 2018, l'administration fiscale transmet chaque année aux villes et aux établissements publics de coopération intercommunale ayant institué la taxe de séjour ou la taxe de séjour forfaitaire, la liste des locaux meublés exonérés de contribution foncière économique en application du 3° de l'article 1459 du code général des impôts.
 
-Elle transmet gratuitement aux collectivités territoriales et aux établissements publics de coopération intercommunale dotés d'une fiscalité propre ainsi que, à leur demande, aux services de l'Etat compétents en matière d'aménagement et d'environnement la liste des locaux commerciaux et professionnels vacants qui n'ont pas fait l'objet d'une imposition à la cotisation foncière des entreprises l'année précédente.
+Elle transmet gratuitement aux collectivités territoriales et aux établissements publics de coopération intercommunale dotés d'une fiscalité propre la liste des locaux commerciaux et professionnels vacants qui n'ont pas fait l'objet d'une imposition à la cotisation foncière des entreprises l'année précédente.
 
 NOTA:
-Conformément au A du IX de l’article 108 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du I du même article, s'appliquent à compter des impositions établies au titre de l'année 2027.
-
-Pour les impositions établies au titre de 2027, il est tenu compte de la durée de vacance de chaque logement avant le 1<sup>er</sup> janvier 2027.
+Conformément au V de l'article 2 de la loi n° 2026-1072 du 21 novembre 2026, ces dispositions, dans leur rédaction issue du II de l'article 2 de la loi précitée, entrent en vigueur le 1<sup>er</sup> janvier 2027.

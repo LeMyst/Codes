@@ -2,7 +2,7 @@
 
 I. – Lorsque la comptabilité est tenue au moyen de systèmes informatisés, le contribuable qui fait l'objet d'une vérification de comptabilité satisfait à l'obligation de représentation des documents comptables mentionnés au premier alinéa de l'article 54 du code général des impôts en remettant au début des opérations de contrôle, sous forme dématérialisée répondant à des normes fixées par arrêté du ministre chargé du budget, une copie des fichiers des écritures comptables définies aux articles 420-1 et suivants du plan comptable général.
 
-Le premier alinéa du présent article s'applique également aux fichiers des écritures comptables de tout contribuable soumis par le code général des impôts à l'obligation de tenir et de présenter des documents comptables autres que ceux mentionnés au premier alinéa du même article 54 et dont la comptabilité est tenue au moyen de systèmes informatisés.
+Le premier alinéa du présent article s'applique également aux fichiers des écritures comptables de tout contribuable soumis par le code général des impôts ou le code des impositions sur les biens et services à l'obligation de tenir et de présenter des documents comptables autres que ceux mentionnés au premier alinéa du même article 54 et dont la comptabilité est tenue au moyen de systèmes informatisés.
 
 L'administration peut effectuer des tris, classements ainsi que tous calculs aux fins de s'assurer de la concordance entre la copie des enregistrements comptables et les déclarations fiscales du contribuable. L'administration détruit, avant la mise en recouvrement, les copies des fichiers transmis.
 
@@ -33,4 +33,4 @@ Lorsque le premier alinéa du présent c n'est pas applicable, si l'administrati
 d. – L'administration communique au contribuable, sous forme dématérialisée ou non, au choix de ce dernier, le résultat des traitements informatiques qui donnent lieu à des rehaussements au plus tard lors de l'envoi de la proposition de rectification mentionnée à l'article L. 57. L'administration détruit, avant la mise en recouvrement, la copie des fichiers mentionnée au a.
 
 NOTA:
-Conformément au II de l’article 4 de la loi n° 2018-898 du 23 octobre 2018, les dispositions du présent article, dans leur rédaction issue du I dudit article 4, s'appliquent aux avis de vérification remis à compter du lendemain de la publication de ladite loi.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

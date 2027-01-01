@@ -1,4 +1,4 @@
-# Section II : Taxes sur le chiffre d'affaires
+# Section II : Taxes sur les biens et services
 
 - [Article L176](Article%20L176.md)
 - [Article L177](Article%20L177.md)

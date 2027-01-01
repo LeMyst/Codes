@@ -9,6 +9,6 @@
 - [6° : Hypothèque légale du Trésor](6%C2%B0/README.md)
 - [7° : Liquidation judiciaire](7%C2%B0/README.md)
 - [8° : Procédure accélérée](8%C2%B0/README.md)
-- [10° : Taxes sur le chiffre d'affaires](10%C2%B0/README.md)
+- [10° : Taxes sur les biens et services](10%C2%B0/README.md)
 - [11° : Créances de l'Etat faisant l'objet d'un titre de perception visé à l'article L. 252 A](11%C2%B0/README.md)
 - [12° Entrepreneur individuel à responsabilité limitée et entrepreneur individuel](12%C2%B0%20Entrepreneur%20individuel%20%C3%A0%20responsabilit%C3%A9%20limit%C3%A9e%20et%20entrepreneur%20individuel/README.md)

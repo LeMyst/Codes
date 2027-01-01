@@ -8,9 +8,9 @@ Les assujettis sont tenus de déclarer, en même temps que leur déclaration de 
 
 Tout assujetti stockant ses factures par voie électronique sur le territoire français ou sur le territoire d'un autre Etat membre de l'Union européenne ou d'un pays lié à la France par une convention prévoyant une assistance mutuelle s'assure que l'administration a, à des fins de contrôle, un accès en ligne permettant le téléchargement et l'utilisation des données stockées.
 
-A des fins de contrôle, les autorités compétentes des Etats membres de l'Union européenne ont un droit d'accès par voie électronique, de téléchargement et d'utilisation des factures émises ou reçues, stockées sur le territoire français par ou pour le compte d'un assujetti qui est redevable de la taxe sur le chiffre d'affaires dans ces Etats membres ou qui y est établi.
+A des fins de contrôle, les autorités compétentes des Etats membres de l'Union européenne ont un droit d'accès par voie électronique, de téléchargement et d'utilisation des factures émises ou reçues, stockées sur le territoire français par ou pour le compte d'un assujetti qui est redevable de la taxe sur la valeur ajoutée dans ces Etats membres ou qui y est établi.
 
 Un décret en Conseil d'Etat détermine et fixe les conditions et modalités d'application du présent article.
 
 NOTA:
-Conformément au III de l'article 16 de la loi n° 2016-1918 du 29 décembre 2016, les dispositions du présent article, dans leur rédaction issue du II du même article de la même loi, entrent en vigueur à la date de publication de l'arrêté du ministre chargé du budget prévu au troisième alinéa du I de l'article L. 102 B du livre des procédures fiscales, et au plus tard le 31 mars 2017.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

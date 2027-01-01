@@ -1,14 +1,14 @@
 # Article L16-0 BA
 
-I. – Lorsque, dans le cadre des procédures mentionnées aux articles L. 16 B, L. 16 D, L. 80 F et L. 80 Q, de la vérification sur place de la taxe sur la valeur ajoutée, ainsi que dans le cadre du contrôle inopiné mentionné au dernier alinéa de l'article L. 47, les agents de l'administration des impôts ayant au moins le grade de contrôleur constatent pour un contribuable se livrant à une activité professionnelle et au titre des périodes pour lesquelles l'une des obligations déclaratives prévues aux articles 87-0 A, 170, 172, 223 et 287 du code général des impôts n'est pas échue, l'un au moins des faits suivants :
+I. – Lorsque, dans le cadre des procédures mentionnées aux articles L. 16 B, L. 80 F et L. 80 Q, de la vérification sur place de la taxe sur la valeur ajoutée, ainsi que dans le cadre du contrôle inopiné mentionné au dernier alinéa de l'article L. 47, les agents de l'administration des impôts ayant au moins le grade de contrôleur constatent pour un contribuable se livrant à une activité professionnelle et au titre des périodes pour lesquelles l'une des obligations déclaratives prévues aux articles 87-0 A, 170,172, et 223 du code général des impôts, ou, pour la taxe sur la valeur ajoutée, à l'article L. 161-1 du code des impositions sur les biens et services n'est pas échue, l'un au moins des faits suivants :
 
 1° L'exercice d'une activité que le contribuable n'a pas fait connaître à l'organisme mentionné au deuxième alinéa de l'article L. 123-33 du code de commerce, sauf s'il a satisfait, au titre d'une période antérieure, à l'une de ses obligations fiscales déclaratives ;
 
-1° bis L'absence du respect d'au moins deux des obligations déclaratives prévues aux articles 87-0 A, 170, 172, 223 et 287 du code général des impôts, au titre de la dernière période échue ;
+1° bis L'absence du respect d'au moins deux des obligations déclaratives mentionnées au premier alinéa, au titre de la dernière période échue ;
 
-1° ter L'absence réitérée du respect d'au moins une des obligations déclaratives prévues aux articles 87-0 A, 170, 172 et 223 et au 3 de l'article 287 du code général des impôts, durant les deux dernières périodes échues ;
+1° ter L'absence réitérée du respect d'au moins une des obligations déclaratives prévues aux articles 87-0 A, 170,172 et 223 du code général des impôts, durant les deux dernières périodes échues ;
 
-2° La délivrance de factures ne correspondant pas à la livraison d'une marchandise ou à l'exécution d'une prestation de services, ou de factures afférentes à des livraisons de biens ou à des prestations de services au titre desquelles la taxe sur la valeur ajoutée ne peut faire l'objet d'aucune déduction en application du 3 de l'article 272 du code général des impôts ou la comptabilisation de telles factures reçues ;
+2° La délivrance de factures ne correspondant pas à la livraison d'une marchandise ou à l'exécution d'une prestation de services, ou de factures afférentes à des livraisons de biens ou à des prestations de services au titre desquelles la taxe sur la valeur ajoutée ne peut faire l'objet d'aucune déduction en application de l'article L. 226-9 du code des impositions sur les biens et services ou la comptabilisation de telles factures reçues ;
 
 3° Lorsqu'ils sont de nature à priver la comptabilité de valeur probante :
 
@@ -18,7 +18,7 @@ b) L'utilisation d'un logiciel de comptabilité ou de caisse aux fins de permett
 
 4° Une infraction aux interdictions mentionnées à l'article L. 8221-1 du code du travail ;
 
-5° L'absence réitérée du respect de l'obligation déclarative prévue au 2 de l'article 287 du code général des impôts,
+5° L'absence réitérée du respect de l'obligation déclarative prévue, pour la taxe sur la valeur ajoutée, à l'article L. 161-1 du code des impositions sur les biens et services,
 
 ils peuvent, en cas de circonstances susceptibles de menacer le recouvrement d'une créance fiscale de la nature de celle mentionnée au premier alinéa, dresser à l'encontre de ce contribuable un procès-verbal de flagrance fiscale.
 
@@ -26,7 +26,7 @@ Le procès-verbal de flagrance fiscale est signé par les agents de l'administra
 
 L'original du procès-verbal est conservé par l'administration des impôts et copie est notifiée au contribuable.
 
-I bis. – Lorsque les agents mentionnés au premier alinéa du I sont informés, dans les conditions prévues au 1 de l'article 1649 quater-0 B bis du code général des impôts, de l'exercice par le contribuable d'une activité entrant dans le champ d'application du 2 du même article au titre de la période en cours pour laquelle l'une des obligations déclaratives prévues aux articles 87-0 A, 170,172,223 et 287 du même code n'est pas échue, ils peuvent, en cas de circonstances susceptibles de menacer le recouvrement d'une créance fiscale, dresser à l'encontre de ce contribuable un procès-verbal de flagrance fiscale.
+I bis. – Lorsque les agents mentionnés au premier alinéa du I sont informés, dans les conditions prévues au 1 de l'article 1649 quater-0 B bis du code général des impôts, de l'exercice par le contribuable d'une activité entrant dans le champ d'application du 2 du même article au titre de la période en cours pour laquelle l'une des obligations déclaratives mentionnées au premier alinéa du I n'est pas échue, ils peuvent, en cas de circonstances susceptibles de menacer le recouvrement d'une créance fiscale, dresser à l'encontre de ce contribuable un procès-verbal de flagrance fiscale.
 
 Le procès-verbal de flagrance fiscale est signé par les agents de l'administration des impôts.
 
@@ -63,4 +63,6 @@ La décision du juge du référé ou du tribunal administratif est susceptible d
 La décision du juge du référé, du tribunal administratif, du président de la cour administrative d'appel ou du magistrat désigné ordonnant qu'il soit mis fin à la procédure entraîne la mainlevée immédiate des mesures conservatoires éventuellement prises.
 
 NOTA:
-Conformément au VIII de l’article 1 de la loi n° 2019-486 du 22 mai 2019 les présentes dispositions entrent en vigueur à une date fixée par décret en Conseil d'Etat, et au plus tard le 1er janvier 2023. Ce décret définit les modalités transitoires mises en œuvre à compter de la mise en place de l'organisme prévu au deuxième alinéa de l'article L. 123-33 du code de commerce, qui intervient au plus tard le 1er janvier 2021. Le décret n° 2021-300 du 18 mars 2021 fixe la date d'entrée en vigueur au 1er janvier 2023.
+Conformément au VI de l'article 38 de la loi n° 2025-127 du 14 février 2025, les modifications prévues par le I de l'article précité entrent en vigueur le 1<sup>er</sup> janvier 2027. Il s'applique aux opérations pour lesquelles la taxe déclarée devient exigible à compter de cette même date. Toutefois, pour les assujettis dont l'exercice comptable ne coïncide pas avec l'année civile et qui, au 31 décembre 2026, appliquent le régime simplifié d'imposition régi par le chapitre II du titre VI du livre Ier du code des impositions sur les biens et services dans sa rédaction antérieure à ladite loi, il s'applique aux opérations réalisées après l'achèvement de l'exercice comptable qui comprend le 31 décembre 2026.
+
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

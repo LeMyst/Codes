@@ -1,6 +1,6 @@
 # Article L279
 
-En matière d'impôts directs et de taxes sur le chiffre d'affaires, lorsque les garanties offertes par le contribuable ont été refusées, celui-ci peut, dans les quinze jours de la réception de la décision du comptable, porter la contestation, par simple demande écrite, devant le juge du référé administratif, qui est un membre du tribunal administratif désigné par le président de ce tribunal.
+Pour les impositions relevant du premier alinéa de l'article L. 199, lorsque les garanties offertes par le contribuable ont été refusées, celui-ci peut, dans les quinze jours de la réception de la décision du comptable, porter la contestation, par simple demande écrite, devant le juge du référé administratif, qui est un membre du tribunal administratif désigné par le président de ce tribunal.
 
 Cette demande n'est recevable que si le redevable a consigné auprès du comptable, à un compte d'attente, une somme égale au dixième des impôts contestés. Une caution bancaire ou la remise de valeurs mobilières cotées en bourse peut tenir lieu de consignation.
 
@@ -11,3 +11,6 @@ Dans les huit jours suivant la décision du juge, le redevable et le comptable p
 Pendant la durée de la procédure de référé, le comptable ne peut exercer sur les biens du redevable aucune action autre que les mesures conservatoires prévues à l'article L. 277.
 
 Lorsque le juge du référé estime suffisantes les garanties initialement offertes, les sommes consignées sont restituées. Dans le cas contraire, les garanties supplémentaires à présenter sont diminuées à due concurrence.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue desdites ordonnances, entrent en vigueur le 1<sup>er</sup> janvier 2027.

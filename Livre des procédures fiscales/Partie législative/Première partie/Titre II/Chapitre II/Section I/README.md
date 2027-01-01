@@ -26,7 +26,7 @@
 - [16° : Caisses de mutualité sociale agricole](16%C2%B0/README.md)
 - [17° : Formules de chèques non barrées](17%C2%B0/README.md)
 - [18° : Opérations de transfert de fonds à l'étranger](18%C2%B0/README.md)
-- [19° : Déplacements intracommunautaires de biens. Assujettis et façonniers astreints à la tenue d'un registre des biens. Obligations du titulaire de l'entrepôt fiscal](19%C2%B0/README.md)
+- [19° : Tenues de registres pour les besoins de la taxe sur la valeur ajoutée Obligations du titulaire de l'entrepôt fiscal](19%C2%B0/README.md)
 - [20° : Intermédiaires pour des instruments financiers à terme](20%C2%B0/README.md)
 - [21° : Organisme gestionnaire d'un plan d'épargne en actions](21%C2%B0/README.md)
 - [22°](22%C2%B0/README.md)
@@ -35,4 +35,3 @@
 - [25° Fabricants et marchands de métaux précieux](25%C2%B0%20Fabricants%20et%20marchands%20de%20m%C3%A9taux%20pr%C3%A9cieux/README.md)
 - [26° Agences immobilières](26%C2%B0%20Agences%20immobili%C3%A8res/README.md)
 - [27° Concepteurs et éditeurs de logiciels de comptabilité ou de caisse](27%C2%B0%20Concepteurs%20et%20%C3%A9diteurs%20de%20logiciels%20de%20comptabilit%C3%A9%20ou%20de%20caisse/README.md)
-- [28° : Exploitants d'entrepôts ou de plateformes logistiques](28%C2%B0/README.md)

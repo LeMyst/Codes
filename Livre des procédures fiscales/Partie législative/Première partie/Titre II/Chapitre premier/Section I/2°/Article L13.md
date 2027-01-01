@@ -18,13 +18,13 @@ b) Personnes morales ou groupements de personnes de droit ou de fait dont plus d
 
 c) Personnes morales qui appartiennent à un groupe relevant du régime fiscal prévu à l'article 223 A ou à l'article 223 A bis du code général des impôts lorsque celui-ci comprend au moins une personne mentionnée au 1 ou au 1° du présent 2 ;
 
-d) Membres d'un assujetti unique constitué en application de l'article 256 C du code général des impôts lorsque celui-ci comprend au moins une personne mentionnée au 1 ou au 1° du présent 2.
+d) Membres d'un assujetti unique au sens de l'article L. 234-2 du code des impositions sur les biens et services lorsque cet assujetti unique comprend au moins une personne mentionnée au 1 ou au 1° du présent 2.
 
 III. – Les sociétés commerciales qui établissent, en application de l'article L. 233-16 du code de commerce, des comptes consolidés sont tenues de les présenter.
 
-IV. – Lorsque la comptabilité est tenue au moyen de systèmes informatisés, le contrôle porte sur l'ensemble des informations, données et traitements informatiques qui concourent directement ou indirectement à la formation des résultats comptables ou fiscaux et à l'élaboration des déclarations rendues obligatoires par le code général des impôts ainsi que sur la documentation relative aux analyses, à la programmation et à l'exécution des traitements.
+IV. – Lorsque la comptabilité est tenue au moyen de systèmes informatisés, le contrôle porte sur l'ensemble des informations, données et traitements informatiques qui concourent directement ou indirectement à la formation des résultats comptables ou fiscaux et à l'élaboration des déclarations rendues obligatoires par le code général des impôts ou le code des impositions sur les biens et services ainsi que sur la documentation relative aux analyses, à la programmation et à l'exécution des traitements.
 
 V. – Les fiducies, en la personne de leur fiduciaire, sont soumises à vérification de comptabilité dans les conditions prévues au présent article.
 
 NOTA:
-Conformément au II de l’article 117 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er janvier 2024 aux contrôles en cours et aux contrôles engagés à compter de la même date.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

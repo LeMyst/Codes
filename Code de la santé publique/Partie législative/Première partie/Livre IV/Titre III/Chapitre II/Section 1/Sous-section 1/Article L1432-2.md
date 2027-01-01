@@ -16,7 +16,7 @@ Il arrête, après concertation avec les caisses locales d'assurance maladie et 
 
 Il arrête les contrats types régionaux prévus à l'article L. 162-14-4 du même code et peut conclure, avec le représentant des régimes d'assurance maladie mentionné au II du même article L. 162-14-4 et chaque professionnel de santé ou centre de santé établi dans le ressort de l'agence, des contrats conformes à ces contrats types.
 
-Il conclut avec les collectivités territoriales, pour le compte de l'Etat, les conventions prévues aux articles L. 1423-2 et L. 3111-11 et procède à l'habilitation des organismes mentionnés aux articles L. 3111-11, L. 3112-2 et L. 3121-2 ; l'agence verse aux organismes et collectivités concernés les subventions afférentes, sous réserve de l'article 199-1 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales.
+Il conclut avec les collectivités territoriales, pour le compte de l'Etat, les conventions prévues à l'article L. 1423-2 et procède à l'habilitation des organismes mentionnés aux articles L. 3111-11, L. 3112-2 et L. 3121-2 ; l'agence verse aux organismes et collectivités concernés les subventions afférentes, sous réserve de l'article 199-1 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales.
 
 Le directeur général délivre les autorisations mentionnées au chapitre II du titre II du livre Ier de la sixième partie du présent code, ainsi que la licence mentionnée à l'article L. 5125-18.
 
@@ -27,3 +27,6 @@ Il désigne la personne chargée d'assurer l'intérim des fonctions de directeur
 Il peut ester en justice. Il représente l'agence en justice et dans tous les actes de la vie civile.
 
 Il peut déléguer sa signature.
+
+NOTA:
+Conformément au IV de l'article 55 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction issue du 2° du I de l'article 55 précité, entrent en vigueur le 1er janvier 2027.

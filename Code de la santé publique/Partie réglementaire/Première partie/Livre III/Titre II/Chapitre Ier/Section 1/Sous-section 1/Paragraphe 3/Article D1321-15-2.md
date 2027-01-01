@@ -40,7 +40,11 @@ Conformément à l'article L. 1321-9-1, le programme d'analyses mentionné à l'
 
 19° Acide perfluorododécane sulfonique ;
 
-20° Acide perfluorotridécane sulfonique.
+20° Acide perfluorotridécane sulfonique ;
+
+21° Acide 6 : 2 fluorotélomersulfonique (6 : 2 FTSA) ;
+
+22° Acide trifluoroacétique (TFA).
 
 NOTA:
-Conformément à l'article 2 du décret n° 2025-1287 du 22 décembre 2025, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2026.
+Conformément à l'article 2 du décret n° 2025-1287 du 22 décembre 2025, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur le 1er janvier 2027.

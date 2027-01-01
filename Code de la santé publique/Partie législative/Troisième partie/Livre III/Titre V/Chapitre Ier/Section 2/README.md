@@ -1,4 +1,4 @@
-# Section 2 : Sanctions relevant du régime des contributions indirectes
+# Section 2 : Sanctions relevant des procédures des contributions indirectes
 
 - [Article L3351-9](Article%20L3351-9.md)
 - [Article L3351-10](Article%20L3351-10.md)

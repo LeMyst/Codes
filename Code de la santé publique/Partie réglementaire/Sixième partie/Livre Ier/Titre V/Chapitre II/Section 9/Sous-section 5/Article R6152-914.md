@@ -1,6 +1,6 @@
 # Article R6152-914
 
-I.-Les praticiens associés ont droit :
+I. - Les praticiens associés ont droit :
 
 1° A un congé annuel de vingt-cinq jours ouvrés ; lorsque les fonctions ne sont pas assurées à temps plein, ce nombre de jours est réduit proportionnellement à la durée d'activité ;
 
@@ -20,16 +20,11 @@ Les congés mentionnés au présent article sont fractionnables dans la limite d
 
 La durée des congés mentionnés ci-dessus pouvant être pris en une seule fois ne peut excéder trente et un jours consécutifs.
 
-II.-Les praticiens associés ont droit à des autorisations spéciales d'absence dans les cas et conditions ci-après :
+II. - (Abrogé).
 
-1° Cinq jours ouvrables pour le mariage du praticien ou lors de la conclusion par celui-ci d'un pacte civil de solidarité ;
-
-2° Un jour ouvrable pour le mariage d'un enfant ;
-
-3° (Abrogé) ;
-
-4° Trois jours ouvrables en cas de décès ou de maladie très grave du conjoint, des père, mère et enfants du praticien ou d'une personne avec laquelle ce dernier est lié par un pacte civil de solidarité.
-
-III.-Les praticiens associés ont droit à des congés de formation d'une durée de huit jours ouvrables par an, pour mettre à jour leurs connaissances. Les droits à congé au titre de deux années peuvent être cumulés. Un arrêté du ministre chargé de la santé précise les conditions d'exercice du droit à congé de formation.
+III. - Les praticiens associés ont droit à des congés de formation d'une durée de huit jours ouvrables par an, pour mettre à jour leurs connaissances. Les droits à congé au titre de deux années peuvent être cumulés. Un arrêté du ministre chargé de la santé précise les conditions d'exercice du droit à congé de formation.
 
 Au cours de leurs congés de formation, les praticiens associés, en position d'activité, continuent à percevoir la totalité de leurs émoluments, à la charge de l'établissement de santé dont ils relèvent.
+
+NOTA:
+Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

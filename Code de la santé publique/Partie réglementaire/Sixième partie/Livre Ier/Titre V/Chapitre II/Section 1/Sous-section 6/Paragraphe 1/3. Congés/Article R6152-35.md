@@ -24,23 +24,7 @@ Le directeur de l'établissement arrête le tableau des congés et jours de réc
 
 6° A un congé parental dans les conditions prévues à l'article R. 6152-45 ;
 
-7° A des congés de formation dans les conditions prévues à l'article R. 6152-49 ;
-
-8° A des autorisations spéciales d'absence dans les cas et conditions ci-après :
-
-a) Cinq jours ouvrables pour le mariage du praticien ou lors de la conclusion par celui-ci d'un pacte civil de solidarité ;
-
-b) Un jour ouvrable pour le mariage d'un enfant ;
-
-c) (Abrogé) ;
-
-d) Trois jours ouvrables en cas de décès ou de maladie très grave du conjoint, des père, mère et enfants du praticien ou d'une personne avec laquelle ce dernier est lié par un pacte civil de solidarité.
+7° A des congés de formation dans les conditions prévues à l'article R. 6152-49.
 
 NOTA:
-Conformément à l’article 31 du décret n°2026-427 du 30 mars 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux demandes de congé supplémentaire de naissance présentées à compter du 1<sup>er</sup> juin 2026 et avec prise d'effet du congé à compter du 1<sup>er</sup> juillet 2026.
-
-Par dérogation aux dispositions de l'alinéa précédent, l'agent public civil ou militaire, parent d'un enfant né ou adopté entre le 1<sup>er</sup> janvier 2026 et le 30 juin 2026 ou d'un enfant dont la naissance était supposée intervenir durant cette période, bénéficie du congé supplémentaire de naissance à condition d'en faire la demande à l'autorité dont il relève un mois avant le début souhaité du congé.
-
-La ou les périodes de congé débutent dans un délai de neuf mois à compter du 1<sup>er</sup> juillet 2026.
-
-Lorsque la durée du congé de maternité, de paternité et d'accueil de l'enfant et d'adoption est augmentée en application des dispositions de l'article L. 4138-4 du code de la défense ou des articles L. 631-3 et L. 631-5 du code général de la fonction publique, le délai de neuf mois mentionné au troisième alinéa est augmenté de la même durée.
+Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

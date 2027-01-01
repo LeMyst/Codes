@@ -22,7 +22,7 @@ a) Elles contribuent à évaluer et à promouvoir les formations des professionn
 
 b) Elles autorisent la création et les activités des établissements de santé et des installations mentionnées aux articles L. 6322-1 à L. 6322-3 ainsi que des établissements et services médico-sociaux au b de l'article L. 313-3 du code de l'action sociale et des familles ; elles contrôlent leur fonctionnement et leur allouent les ressources qui relèvent de leur compétence ; elles attribuent également les financements aux groupes d'entraide mutuelle mentionnés aux articles L. 114-1-1 et L. 114-3 du même code et s'assurent du respect du cahier des charges mentionné au I de l'article L. 14-10-5 du même code ;
 
-c) Elles veillent à ce que la répartition territoriale de l'offre de prévention, de promotion de la santé, de soins et médico-sociale permette de satisfaire les besoins de santé de la population, elles contribuent à la constitution de communautés professionnelles territoriales de santé mentionnées à l'article L. 1434-12 et assurent la mise en place du projet territorial de santé mentale mentionné à l'article L. 3221-2. A ce titre, elles mettent en œuvre les mesures mentionnées à l'article L. 1434-2 et en évaluent l'efficacité ;
+c) Elles veillent à ce que la répartition territoriale de l'offre de prévention, de promotion de la santé, de soins et médico-sociale permette de satisfaire les besoins de santé de la population, elles organisent l'activité de vaccination, elles contribuent à la constitution de communautés professionnelles territoriales de santé mentionnées à l'article L. 1434-12 et assurent la mise en place du projet territorial de santé mentale mentionné à l'article L. 3221-2. A ce titre, elles mettent en œuvre les mesures mentionnées à l'article L. 1434-2 et en évaluent l'efficacité ;
 
 d) Elles contribuent à mettre en œuvre un service unique d'aide à l'installation des professionnels de santé ;
 
@@ -45,3 +45,6 @@ l) Elles participent, en lien avec les universités et les collectivités territ
 m) Elles s'associent avec l'ensemble des acteurs de santé, les universités, les établissements publics à caractère scientifique et technologique ou tout autre organisme de recherche pour participer à l'organisation territoriale de la recherche en santé ;
 
 n) Dans le respect des engagements internationaux de la France et en accord avec les autorités compétentes de l'Etat, elles sont autorisées à développer des actions de coopération internationale en vue de promouvoir les échanges de bonnes pratiques avec leurs partenaires étrangers.
+
+NOTA:
+Conformément au IV de l'article 55 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction issue du 1° du I de l'article 55 précité, entrent en vigueur le 1er janvier 2027.

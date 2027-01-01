@@ -4,7 +4,9 @@ I.-En cas de non-respect des limites de qualité définies par l'arrêté mentio
 
 1° Les mesures correctives nécessaires afin de rétablir la conformité de l'eau de piscine ;
 
-2° Les dispositions nécessaires afin de protéger les baigneurs pendant la période nécessaire au retour à la conformité de l'eau.
+2° Les dispositions nécessaires afin de protéger les baigneurs pendant la période nécessaire au retour à la conformité de l'eau ;
+
+3° Toute disposition pour informer le directeur général de l'agence régionale de santé des incidents pouvant avoir des conséquences pour la santé des baigneurs.
 
 II.-En cas de non-respect des références de qualité définies par l'arrêté mentionné à l'article D. 1332-2 lors de la surveillance des installations mentionnée au I de l'article D. 1332-10 ou à l'occasion du contrôle sanitaire mentionné au II de l'article D. 1332-10, la personne responsable de la piscine prend, après en avoir recherché la cause, les mesures correctives nécessaires afin de rétablir la qualité de l'eau de piscine.
 
@@ -13,4 +15,4 @@ III.-Lorsqu'il estime que l'eau de piscine ou l'hygiène de l'établissement pr�
 IV.-La personne responsable de la piscine définit une procédure interne de gestion des situations de non-respect des limites de qualité, de non-satisfaction des références de qualité et de gestion des situations exceptionnelles, notamment la présence de matières fécales ou de vomissures dans un bassin. Ces procédures sont tenues à la disposition des agents chargés du contrôle sanitaire mentionné à l'article L. 1332-8, sur le lieu de l'établissement.
 
 NOTA:
-Conformément à l’article 3 du décret n° 2021-656 du 26 mai 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
+Conformément au II de l'article 2 du décret n° 2026-118 du 20 février 2026, ces dispositions, dans leur rédaction issue du I de l'article 2 du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027, à l'exception des départements et régions d'outre-mer dans lesquels elles entrent en vigueur le 1<sup>er</sup> janvier 2030.

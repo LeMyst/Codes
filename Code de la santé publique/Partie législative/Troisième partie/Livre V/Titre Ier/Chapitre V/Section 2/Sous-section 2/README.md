@@ -1,4 +1,4 @@
-# Sous-section 2 : Dispositions propres au régime des contributions douanières
+# Sous-section 2 : Dispositions propres aux procédures des contributions indirectes
 
 - [Article L3515-6-1](Article%20L3515-6-1.md)
 - [Article L3515-6-2](Article%20L3515-6-2.md)

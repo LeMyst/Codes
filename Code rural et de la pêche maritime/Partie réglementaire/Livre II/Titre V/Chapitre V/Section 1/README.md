@@ -1,4 +1,4 @@
-# Section 1 : Délivrance, modification, renouvellement et retrait des autorisations de mise sur le marché et des permis d'introduction ou d'expérimentation
+# Section 1 : Mise sur le marché et utilisation des matières fertilisantes et supports de culture
 
 - [Sous-section 1 : Dispositions communes](Sous-section%201/README.md)
 - [Sous-section 2 : Dispositions particulières à l'autorisation de mise sur le marché](Sous-section%202/README.md)

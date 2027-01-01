@@ -2,7 +2,7 @@
 
 Ne sont pas applicables à Mayotte :
 
-1° L'article D. 511-4 ;
+1° (Abrogé) ;
 
 2° A l'article R. 511-11, l'avant-dernière phrase du troisième alinéa et les quatrième et cinquième alinéas ;
 

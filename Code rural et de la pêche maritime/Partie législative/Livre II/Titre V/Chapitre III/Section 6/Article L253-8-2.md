@@ -20,8 +20,11 @@ VII.-La taxe est déclarée et liquidée par le redevable aux dates déterminée
 
 En cas de cessation d'activité du redevable, le montant dû au titre de l'année de cessation d'activité est établi immédiatement. La taxe est déclarée, acquittée et, le cas échéant, régularisée selon les modalités prévues pour la taxe sur la valeur ajoutée dont il est redevable ou, à défaut, dans les soixante jours suivant la cessation d'activité.
 
-VIII.-La taxe est recouvrée et contrôlée selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que les taxes sur le chiffre d'affaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ces mêmes taxes.
+VIII.-L'article L. 180-1 du code des impositions sur les biens et services est applicable à cette redevance.
 
-IX.-Lorsque le redevable n'est pas établi dans l'un des Etats membres de l'Union européenne ou dans l'un des Etats mentionnés au 1° du I de l'article 289 A du code général des impôts il fait accréditer auprès du service des impôts compétent, dans les conditions prévues au IV du même article, un représentant assujetti à la taxe sur la valeur ajoutée établi en France, qui s'engage, le cas échéant, à remplir les formalités au nom et pour le compte du représenté et à acquitter la taxe à sa place.
+IX.-Le redevable est soumis à obligation de représentation fiscale dans les conditions par les dispositions du chapitre II du titre V du livre I er du code des impositions sur les biens et services.
 
 X.-Le I de l'article 1647 du code général des impôts n'est pas applicable à la taxe prévue au présent article.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

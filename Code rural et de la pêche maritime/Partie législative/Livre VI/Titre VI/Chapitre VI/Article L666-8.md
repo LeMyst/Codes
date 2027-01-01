@@ -12,4 +12,7 @@ Toutes les amendes infligées en vertu de la présente section sont perçues au 
 
 Les infractions mentionnées au présent article sont recherchées, constatées et poursuivies par les agents de la direction générale des douanes et droits indirects ou par les contrôleurs agréés à cet effet par le ministre de l'agriculture qui ont, dans l'exercice de leur mandat, les mêmes pouvoirs que ces agents.
 
-Les poursuites sont exercées devant les tribunaux correctionnels suivant la procédure propre à la direction générale des douanes et droits indirects en matière de contributions indirectes, au vu des procès-verbaux dressés par les agents précités, à la requête du directeur général des douanes et droits indirects, qui a le pouvoir de transaction.
+Les poursuites sont exercées devant les tribunaux correctionnels suivant les dispositions du code des douanes applicables aux contributions indirectes, au vu des procès-verbaux dressés par les agents précités, à la requête du directeur général des douanes et droits indirects, qui a le pouvoir de transaction.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

@@ -34,7 +34,7 @@
 
 -certificat de fin de cycle de préparation au troisième concours d'entrée à l'Ecole nationale d'administration, conformément au décret n° 90-8 du 2 janvier 1990 ;
 
--diplôme d'administration publique ou attestation de classement sur la liste de sortie d'un institut régional d'administration, conformément aux dispositions du décret n° 70-403 du 13 mai 1970 modifié ;
+-diplôme d'administration publique ou attestation de classement sur la liste de sortie d'un institut du service public, conformément aux dispositions du décret n° 70-403 du 13 mai 1970 modifié ;
 
 -titres ou diplômes sanctionnant une formation d'au moins trois années dans les conservatoires nationaux supérieurs de musique, conformément à l'article 2, deuxième alinéa, de la loi n° 88-20 du 6 janvier 1988 relative aux enseignements artistiques.
 
@@ -67,3 +67,6 @@ Titres, diplômes ou qualifications français ou étrangers jugés équivalents 
 -admissibilité à l'Institut national agronomique Paris-Grignon ou aux autres écoles nationales supérieures agronomiques ou à l'Ecole nationale supérieure des industries agricoles et alimentaires ou aux écoles nationales d'ingénieurs des travaux relevant du ministère de l'agriculture.
 
 Titres, diplômes ou qualification français ou étrangers jugés équivalents et dont la liste est arrêtée après avis d'une commission dont la composition est fixée par arrêté.
+
+NOTA:
+Conformément à l'article 12 du décret n° 2026-1007 du 27 octobre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le le 1<sup>er</sup> janvier 2027.

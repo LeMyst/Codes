@@ -28,7 +28,7 @@ b) Salariés des filiales créées après le 31 décembre 2019, par les filiales
 
 9° Présidents et dirigeants des sociétés par actions simplifiées lorsque ces sociétés relèvent des 1° à 4° de l'article L. 722-1 ;
 
-10° Dirigeants des associations ayant un objet agricole, remplissant les conditions prévues au deuxième alinéa du d du 1° du 7 de l'article 261 du code général des impôts ;
+10° Dirigeants des associations ayant un objet agricolequi les gèrent et administrent à titre bénévole sans avoir eux-mêmes, ou par personne interposée, aucun intérêt direct ou indirect dans les résultats de l'exploitation ;
 
 11° Administrateurs des groupements mutualistes relevant du 6° du présent article, dès lors qu'ils perçoivent une indemnité de fonction et ne relèvent pas, à titre obligatoire, d'un régime de sécurité sociale ;
 
@@ -45,3 +45,6 @@ b) Salariés des filiales créées après le 31 décembre 2019, par les filiales
 16° Par dérogation au 31° de l'article L. 311-3 du code de la sécurité sociale, les salariés définis au présent article au titre des sommes ou avantages mentionnés au premier alinéa de l'article L. 242-1-4 du code de la sécurité sociale et attribués en contrepartie d'une activité accomplie dans l'intérêt d'une tierce personne n'ayant pas à leur égard la qualité d'employeur et dont les salariés sont affiliés au régime mentionné au premier alinéa du présent article.
 
 Les salariés et assimilés définis au présent article sont désignés dans les titres II à VI du présent livre par les termes salariés agricoles.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

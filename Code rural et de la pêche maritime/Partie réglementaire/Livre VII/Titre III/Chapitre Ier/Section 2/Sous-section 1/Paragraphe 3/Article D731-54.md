@@ -1,8 +1,8 @@
 # Article D731-54
 
-Le bénéfice des exonérations prévues aux articles D. 731-51 et D. 731-52 ne peut être accordé qu'une seule fois.
+Le bénéfice de l'exonération prévue à l'article L. 731-13 ne peut être accordé qu'une seule fois, soit au titre du I, soit au titre du II de cet article.
 
-La durée de la cessation temporaire d'activité mentionnée au deuxième alinéa de l'article L. 731-13 ne peut excéder trente-six mois, quel que soit le motif de cette cessation temporaire d'activité.
+La durée de la cessation temporaire d'activité mentionnée au deuxième alinéa du I de l'article L. 731-13 ne peut excéder trente-six mois, quel que soit le motif de cette cessation temporaire d'activité. Cette durée est également applicable aux personnes mentionnées au II de l'article L. 731-13 bénéficiant de l'exonération.
 
 NOTA:
-Conformément au premier alinéa de l'article 3 du décret n° 2025-411 du 9 mai 2025, ces dispositions s'appliquent au calcul des cotisations et contributions sociales dues par les travailleurs indépendants agricoles au titre des périodes courant à compter du 1er janvier 2025.
+Conformément à l'article 2 du décret n° 2026-757 du 8 août 2026, ces dispositions, dans leur rédaction résultant du 4° de l'article 1<sup>er</sup> du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027 et s'appliquent au calcul des cotisations sociales dues au titre des périodes courant à compter du 1<sup>er</sup> janvier 2027.

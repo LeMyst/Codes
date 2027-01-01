@@ -16,6 +16,11 @@ VI.-Le cas échéant, une redevance forfaitaire équivalente à 45 € est due a
 
 VII.-La redevance est due par l'opérateur en charge des végétaux, produits végétaux et autres objets mis en circulation ou exportés. Elle est solidairement due par son représentant lorsque celui-ci agit dans le cadre d'un mandat de représentation indirecte.
 
-VIII.-La redevance est constatée, recouvrée et contrôlée suivant les mêmes règles, sous les mêmes garanties, privilèges et sanctions qu'en matière de taxe sur la valeur ajoutée. Les réclamations sont présentées, instruites et jugées selon les règles applicables à cette même taxe.
+VIII.-La redevance est constatée dans les conditions prévues à l'article L. 161-1 du code des impositions sur les biens et services.
+
+L'article L. 180-1 du même code est applicable à la redevance.
 
 IX.-Un décret fixe les conditions d'acquittement de la redevance.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

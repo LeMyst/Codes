@@ -30,4 +30,7 @@ Les quantités sur lesquelles ces droits sont perçus sont établies sur la base
 
 Pour les produits bénéficiant d'une indication géographique protégée, le droit est exigible sur les quantités produites à partir de la date de publication du règlement de la Commission européenne enregistrant la dénomination dans le registre des appellations d'origine protégée et des indications géographiques protégées prévu par le règlement (UE) n° 1151/2012 du Parlement européen et du Conseil du 21 novembre 2012 relatif aux systèmes de qualité applicables aux produits agricoles et aux denrées alimentaires, ou dès publication de l'arrêté prévu à l'article L. 641-11 homologuant le cahier des charges de l'indication géographique protégée si ce cahier des charges comprend des dispositions organisant la protection transitoire de cette dénomination dans les conditions prévues par le règlement (UE) n° 1151/2012 du Parlement européen et du Conseil du 21 novembre 2012, précité.
 
-Les droits sont liquidés et recouvrés auprès des opérateurs habilités par l'institut selon les règles et sous les garanties, privilèges et sanctions prévus en matière de contributions indirectes.
+Les droits sont, pour le contrôle, le recouvrement et le contentieux, régi par les dispositions prévues par le code des douanes pour les contributions indirectes.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

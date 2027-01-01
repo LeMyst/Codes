@@ -6,7 +6,7 @@ Des autorisations spéciales d'absence, n'entrant pas en compte dans le calcul d
 
 2° Aux représentants dûment mandatés des syndicats à l'occasion de la convocation des congrès professionnels, syndicaux, fédéraux, confédéraux et internationaux ainsi que des organismes directeurs dont ils sont membres élus ;
 
-3° A l'occasion de certains événements de famille ;
+3° (Abrogé) ;
 
 4° Aux fonctionnaires participant aux congrès nationaux ou internationaux de leur spécialité ;
 
@@ -15,3 +15,6 @@ Des autorisations spéciales d'absence, n'entrant pas en compte dans le calcul d
 En outre, des avantages spéciaux peuvent être accordés aux personnels des services de radiologie et de radiothérapie.
 
 Le conseil de Paris fixe par des délibérations les modalités d'application du présent article.
+
+NOTA:
+Conformément à l'article 24 du décret n° 2026-604 du 6 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

@@ -1,6 +1,6 @@
 # Article R250-1
 
-Le président et les membres du Bureau central de tarification institué par les articles L. 125-6, L. 212-1, L. 215-1, L. 215-2, L. 220-5, L. 243-4 et L. 252-1 ainsi que leurs suppléants, sont nommés pour une période de trois ans renouvelable, par arrêté du ministre chargé de l'économie, sous réserve des dispositions de la dernière phrase des 4° et 5° du quatrième alinéa du présent article.
+Le président et les membres du Bureau central de tarification institué par les articles L. 125-6, L. 212-1, L. 215-1, L. 215-2, L. 220-5, L. 243-4, L. 252-1 et L. 12-11-4 ainsi que leurs suppléants, sont nommés pour une période de trois ans renouvelable, par arrêté du ministre chargé de l'économie, sous réserve des dispositions de la dernière phrase des 4° et 5° du quatrième alinéa du présent article.
 
 Le président et son suppléant sont choisis parmi les conseillers d'Etat, les conseillers à la Cour de cassation, les conseillers maîtres à la Cour des comptes ou les professeurs des disciplines juridiques des universités, en activité ou honoraires.
 
@@ -24,7 +24,9 @@ c) Au moins un membre sur proposition des organismes professionnels représentat
 
 5° Lorsqu'il statue en vertu des articles L. 215-1 et L. 215-2 en matière d'assurance de responsabilité civile locative ou de responsabilité civile des copropriétaires ou des syndicats de copropriétaires, un à six membres représentant les entreprises d'assurance opérant sur le territoire de la République française, sur proposition des organismes professionnels, et un à six membres représentant les assujettis aux obligations d'assurance mentionnées à ces articles. Les représentants des assujettis sont nommés par arrêté du ministre chargé du logement sur proposition des organisations représentatives des locataires ou des organisations représentatives des propriétaires, copropriétaires et syndicats de copropriété.
 
+6° Lorsqu'il statue en vertu de l'article L. 12-11-4 en matière d'assurance des effets des émeutes, un à trois membres représentant les entreprises d'assurances opérant sur le territoire de la République française et nommés sur proposition des organismes professionnels, un représentant de la caisse centrale de réassurance ou de sa filiale chargée de la gestion du fonds institué à l'article L. 427-1, un représentant des collectivités territoriales nommé sur proposition de l'Association des maires de France, un représentant des entreprises nommé sur proposition du collège d'organisations professionnelles du commerce du Conseil national du commerce et un représentant des assurés nommé sur proposition du collège des consommateurs du Conseil national de la consommation.
+
 Pour chacune des formations mentionnées aux 1° à 5° du présent article, le Bureau central de tarification comprend, outre son président, un nombre égal de représentants des assureurs et de représentants des assujettis.
 
 NOTA:
-Conformément à l'article 5 du décret n° 2015-518 du 11 mai 2015, les présentes dispositions entrent en vigueur à la date de la première réunion de chacune des formations mentionnées au 1° à 5° de l'article R. 250-1 du code des assurances dans leur composition résultant de l'article 1er dudit décret.
+Conformément au deuxième alinéa de l'article 7 du décret n° 2026-1224 du 21 décembre 2026, ces dispositions, dans leur rédaction issue de l'article 3 du décret précité, entrent en vigueur le 1er janvier 2027.

@@ -8,6 +8,7 @@
 - [Article L322-26-2-2](Article%20L322-26-2-2.md)
 - [Article L322-26-2-3](Article%20L322-26-2-3.md)
 - [Article L322-26-2-4](Article%20L322-26-2-4.md)
+- [Article L322-26-2-5](Article%20L322-26-2-5.md)
 - [Article L322-26-3](Article%20L322-26-3.md)
 - [Article L322-26-4](Article%20L322-26-4.md)
 - [Article L322-26-4-1](Article%20L322-26-4-1.md)

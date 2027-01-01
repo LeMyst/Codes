@@ -7,3 +7,4 @@
 - [Chapitre V : L'assurance des risques de catastrophes naturelles.](Chapitre%20V/README.md)
 - [Chapitre VI : L'assurance contre les actes de terrorisme.](Chapitre%20VI/README.md)
 - [Chapitre VII : L'assurance de protection juridique.](Chapitre%20VII/README.md)
+- [Chapitre XI : L'assurance des dommages résultant d'émeutes](Chapitre%20XI/README.md)

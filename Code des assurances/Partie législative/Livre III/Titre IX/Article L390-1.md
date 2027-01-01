@@ -12,6 +12,8 @@ Les articles L. 310-2-3 et L. 310-27 sont applicables dans leur rédaction résu
 
 Les articles L. 321-1, L. 321-1-1, L. 321-11-2 et L. 321-11-3 sont applicables dans leur rédaction résultant de la loi n° 2021-1308 du 8 octobre 2021 portant diverses dispositions d'adaptation au droit de l'Union européenne dans le domaine des transports, de l'environnement, de l'économie et des finances.
 
+L'article L. 321-7 est applicable dans sa rédaction résultant de la loi n° 94-5 du 4 janvier 1994 modifiant le code des assurances (partie législative), en vue notamment de la transposition des directives n° 92-49 et n° 92-96 des 18 juin et 10 novembre 1992 du Conseil des communautés européennes.
+
 L'article L. 322-26-2-4 est applicable dans sa rédaction résultant de l'ordonnance n° 2017-1180 du 19 juillet 2017.
 
 L'article L. 322-26-7 est applicable dans sa rédaction résultant de l'ordonnance n° 2020-1142 du 16 septembre 2020.
@@ -21,4 +23,6 @@ L'article L. 324-1 est applicable dans sa rédaction résultant de la loi n° 20
 L'article L. 324-2 est applicable dans sa rédaction résultant de l'ordonnance n° 2023-393 du 24 mai 2023 portant réforme du régime des fusions, scissions apports partiels d'actifs et opérations transfrontalières des sociétés commerciales.
 
 NOTA:
-Conformément à l'article 32 de l'ordonnance n° 2023-1142 du 6 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
+Conformément au III de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur à une date fixée par décret, qui ne peut être postérieure de plus de douze mois à la date de la décision de la Commission européenne permettant de regarder le I lui ayant été notifié comme conforme au droit de l'Union européenne en matière d'aides d'Etat.
+
+Conformément à l'article 7 du décret n° 2026-1224 du 21 décembre 2026, le présent article, dans sa rédaction résultant de l'article 171 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026, entre en vigueur le 1<sup>er</sup> janvier 2027.

@@ -10,3 +10,4 @@
 - [Chapitre VIII : L'assurance des risques de catastrophes technologiques](Chapitre%20VIII/README.md)
 - [Chapitre IX : Assurances collectives de dommages](Chapitre%20IX/README.md)
 - [Chapitre X : L'assurance des risques de cyberattaques](Chapitre%20X/README.md)
+- [Chapitre XI : L'assurance des dommages résultant d'émeutes](Chapitre%20XI/README.md)

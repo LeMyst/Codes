@@ -12,7 +12,7 @@ b) Inexactitude ou omission en cas de manquement délibéré ou de manœuvres fr
 
 Ces amendes sont recouvrées selon les mêmes procédures et sous les mêmes sanctions, garanties, sûretés et privilèges que la taxe sur les salaires. Les réclamations sont présentées, instruites et jugées selon les règles applicables à cette même taxe.
 
-Les services chargés de la réception de l'information prévue à l'article L. 302-16-1 du présent code communiquent à l'administration fiscale tout élément utile pour le contrôle de l'application des articles 279-0 bis A et 1384-0 A du code général des impôts.
+Les services chargés de la réception de l'information prévue à l'article L. 302-16-1 du présent code communiquent à l'administration fiscale tout élément utile pour le contrôle de l'application de l'article L. 231-74 du code des impositions sur les biens et services ou de l'article 1384-0 A du code général des impôts.
 
 NOTA:
-Conformément au III de l'article 50 de la loi n° 2020-1721 du 29 décembre 2020, ces dispositions s'appliquent aux livraisons de logements réalisées à compter du 1er janvier 2021 intervenant dans le cadre d'opérations de construction ou de transformation n'ayant pas fait l'objet d'un agrément conformément à l'article 279-0 bis A du code général des impôts, dans sa rédaction antérieure au 1er janvier 2021.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

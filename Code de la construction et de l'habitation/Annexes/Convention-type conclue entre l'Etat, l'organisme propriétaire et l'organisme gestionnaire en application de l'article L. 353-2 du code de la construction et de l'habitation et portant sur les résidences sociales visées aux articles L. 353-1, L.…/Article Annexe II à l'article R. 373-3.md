@@ -32,7 +32,7 @@ Si la présente convention est signée par un établissement public de coopérat
 
 Les personnes accueillies dans la résidence sociale sont dénommées résidents et entrent dans le champ d'application des articles L. 633-1 à L. 633-5 du code de la construction et de l'habitation.
 
-L'agrément prévu à l'article R. 353-156 du code de la construction et de l'habitation a été délivré par le préfet du département de ... en date du ...
+L'agrément prévu à l'article R. 353-165 du code de la construction et de l'habitation a été délivré par le préfet du département de ... en date du ...
 
 Article 2
 
@@ -447,3 +447,8 @@ Actions à caractère social :
 Action spécifique pour l'insertion par le logement :
 
 Projet de relogement [s'il y a lieu] :
+
+NOTA:
+Conformément à l'article 5 du décret n° 2026-84 du du 12 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, est applicable à compter du 1<sup>er</sup> janvier 2027 aux situations d'impayés de dépense de logement signalées à cette date.
+
+Se reporter aux modalités d'application prévues par ce même article.

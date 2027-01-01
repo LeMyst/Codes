@@ -1,3 +1,6 @@
-# Chapitre IV : BÂTIMENTS À USAGE PROFESSIONNEL
+# Chapitre IV : Bâtiments à usage professionnel
 
-- [Article R144-1](Article%20R144-1.md)
+- [Section 1 : Dispositions générales](Section%201/README.md)
+- [Section 2 : Protection des occupants](Section%202/README.md)
+- [Section 3 : Registre de sécurité et contrôle](Section%203/README.md)
+- [Section 4 : Dispense de l'autorité administrative](Section%204/README.md)

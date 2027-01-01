@@ -6,7 +6,7 @@ Il se réunit au moins deux fois par an.
 
 Il comprend :
 
-1° Le directeur interministériel de la transformation publique ou son représentant ;
+1° Le délégué interministériel à la transformation et aux services publics ou son représentant ;
 
 2° Le directeur de la sécurité sociale ou son représentant ;
 
@@ -25,3 +25,6 @@ Il comprend :
 En cas d'empêchement ou d'absence, un membre du comité de pilotage peut donner délégation à un autre membre.
 
 Le comité peut auditionner toute personne susceptible de l'éclairer.
+
+NOTA:
+Conformément à l'article 9 du décret n° 2026-1096 du 26 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 7 du décret précité, entrent en vigueur le 1er janvier 2027.

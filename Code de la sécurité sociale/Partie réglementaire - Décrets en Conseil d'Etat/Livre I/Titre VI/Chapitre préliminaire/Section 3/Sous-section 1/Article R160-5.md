@@ -8,19 +8,19 @@ La participation de l'assuré prévue au I de l'article L. 160-13 est fixée par
 
 3° De 25 à 35 % pour les frais d'honoraires des praticiens, sauf pour ceux qui sont mentionnés au 1° ci-dessus et au 3° bis ci-dessous ;
 
-3° bis De 35 à 45 % pour les frais d'honoraires des chirurgiens-dentistes et les actes de soins dentaires, à l'exception des actes susceptibles d'être réalisés principalement par des médecins et définis par arrêté du ministre chargé de la sécurité sociale ;
+3° bis De 50 à 60 % pour les frais d'honoraires des chirurgiens-dentistes et les actes de soins dentaires, à l'exception des actes susceptibles d'être réalisés principalement par des médecins et définis par arrêté du ministre chargé de la sécurité sociale ;
 
 4° De 35 à 45 % pour les frais d'honoraires des auxiliaires médicaux, sauf pour ceux qui sont mentionnés au 1° ci-dessus ;
 
 5° De 35 à 45 % pour les frais d'examens de biologie médicale, sauf pour ceux qui sont mentionnés au 1° ci-dessus, et pour les frais de vaccination au sein d'un laboratoire de biologie médicale dans les conditions définies à l'article R. 6212-2 du code la santé publique ;
 
-6° De 70 à 75 % pour les médicaments principalement destinés au traitement des troubles ou affections sans caractère habituel de gravité et pour les médicaments dont le service médical rendu, tel que défini au I de l'article R. 163-3, a été classé comme modéré en application du 6° de l'article R. 163-18, ainsi que pour l'honoraire de dispensation prévu au 7° de l'article L. 162-16-1 et y afférent ;
+6° De 85 à 95 % pour les médicaments principalement destinés au traitement des troubles ou affections sans caractère habituel de gravité et pour les médicaments dont le service médical rendu, tel que défini au I de l'article R. 163-3, a été classé comme modéré en application du 6° de l'article R. 163-18, ainsi que pour l'honoraire de dispensation prévu au 7° de l'article L. 162-16-1 et y afférent ;
 
-7° De 85 à 90 % pour les spécialités homéopathiques, dès lors qu'elles sont inscrites sur la liste établie en application du premier alinéa de l'article L. 162-17 et pour les préparations homéopathiques répondant aux conditions définies au 11° de l'article L. 5121-1 du code de la santé publique prises en charge par l'assurance maladie, ainsi que pour l'honoraire de dispensation prévu au 7° de l'article L. 162-16-1 et y afférent ;
+7° De 93 à 97 % pour les spécialités homéopathiques, dès lors qu'elles sont inscrites sur la liste établie en application du premier alinéa de l'article L. 162-17 et pour les préparations homéopathiques répondant aux conditions définies au 11° de l'article L. 5121-1 du code de la santé publique prises en charge par l'assurance maladie, ainsi que pour l'honoraire de dispensation prévu au 7° de l'article L. 162-16-1 et y afférent ;
 
-8° de 40 à 50 % pour les frais de produits et prestations figurant sur la liste mentionnée à l'article L. 165-1 ;
+8° de 50 à 60 % pour les frais de produits et prestations figurant sur la liste mentionnée à l'article L. 165-1 ;
 
-9° de 45 à 55 % pour les frais de transport prévus au 2° de l'article L. 160-8 ;
+9° de 50 à 60 % pour les frais de transport prévus au 2° de l'article L. 160-8 ;
 
 10° de 30 à 40 % pour les frais de soins thermaux dispensés dans un établissement thermal ;
 
@@ -30,9 +30,9 @@ La participation de l'assuré prévue au I de l'article L. 160-13 est fixée par
 
 13° De 15 à 25 % pour les consultations et les actes facturés en sus des forfaits mentionnés au 12° ;
 
-14° De 80 à 90 % pour les médicaments dont le service médical rendu, tel que défini au I de l'article R. 163-3, a été classé comme faible, dans toutes les indications thérapeutiques, en application du 6° de l'article R. 163-18, ainsi que pour l'honoraire de dispensation prévu au 7° de l'article L. 162-16-1 et y afférent ;
+14° De 93 à 97 % pour les médicaments dont le service médical rendu, tel que défini au I de l'article R. 163-3, a été classé comme faible, dans toutes les indications thérapeutiques, en application du 6° de l'article R. 163-18, ainsi que pour l'honoraire de dispensation prévu au 7° de l'article L. 162-16-1 et y afférent ;
 
-15° De 70 à 75 % pour les allergènes préparés spécialement pour un seul individu définis à l'article L. 4211-6 du code de la santé publique ;
+15° De 85 à 95 % pour les allergènes préparés spécialement pour un seul individu définis à l'article L. 4211-6 du code de la santé publique ;
 
 16° De 35 à 45 % pour les honoraires de dispensation prévus au 7° de l'article L. 162-16-1, à l'exception de ceux visés aux 6°, 7° et 14° du présent article, de celui visé à l'article R. 160-7 et de ceux afférents à la dispensation des médicaments dont le service médical rendu a été classé comme important en application du 6° de l'article R. 163-18 ;
 
@@ -40,13 +40,19 @@ La participation de l'assuré prévue au I de l'article L. 160-13 est fixée par
 
 18° De 35 % à 45 % pour les frais de séances d'accompagnement psychologique mentionnées à l'article L. 162-58 ;
 
-19° De 35 à 45 % pour les frais relatifs aux activités de télésurveillance médicale mentionnées à l'article L. 162-48 ;
+19° De 50 à 60 % pour les frais relatifs aux activités de télésurveillance médicale mentionnées à l'article L. 162-48 ;
 
-20° De 35 à 45 % pour les frais relatifs aux dispositifs médicaux numériques à visée thérapeutique et aux activités de télésurveillance médicale pris en charge au titre de l'article L. 162-1-23 ;
+20° De 50 à 60 % pour les frais relatifs aux dispositifs médicaux numériques à visée thérapeutique et aux activités de télésurveillance médicale pris en charge au titre de l'article L. 162-1-23 ;
 
 21° De 35 à 45 % pour les frais relatifs aux protections périodiques réutilisables mentionnées à l'article L. 162-59.
 
 Dans le cas des préparations magistrales incluant une ou plusieurs spécialités pharmaceutiques déconditionnées, et dès lors que ce déconditionnement est autorisé conformément aux dispositions de l'article R. 5132-8 du code de la santé publique, le taux de participation de l'assuré est égal au plus faible de ceux applicables à ces spécialités.
 
 NOTA:
-Conformément à l'article 2 du décret n° 2026-288 du 17 avril 2026, à titre transitoire, jusqu'à une date fixée par arrêté des ministres chargés de la santé et de la sécurité sociale et au plus tard au 31 décembre 2028, la prise en charge ou le remboursement des produits de protection périodique réutilisables en application de l'article 1er dudit décret sont subordonnés à leur distribution par le réseau des pharmacies d'officine.
+Conformément à l'article 2 du décret n° 2026-809 du 21 août 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur le 1<sup>er</sup> janvier 2027.
+
+Conformément à l'article 2 du décret n° 2026-810 du 21 août 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur le 1<sup>er</sup> janvier 2027.
+
+Conformément à l'article 2 du décret n° 2026-811 du 21 août 2026, ces dispositions, dans leur rédaction résultant dudit décret, entrent en vigueur le 1<sup>er</sup> janvier 2027.
+
+Conformément à l'article 2 du décret n° 2026-812 du 21 août 2026, ces dispositions, dans leur rédaction résultant du 1° de l'article 1<sup>er</sup> dudit décret, entre en vigueur le 1<sup>er</sup> janvier 2027.

@@ -8,6 +8,4 @@
 - [Article R653-6](Article%20R653-6.md)
 - [Article R653-7](Article%20R653-7.md)
 - [Article R653-8](Article%20R653-8.md)
-- [Article R653-9](Article%20R653-9.md)
-- [Article R653-10](Article%20R653-10.md)
 - [Article R653-11](Article%20R653-11.md)

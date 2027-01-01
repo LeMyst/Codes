@@ -2,6 +2,7 @@
 
 - [Article R162-1-7](Article%20R162-1-7.md)
 - [Article R162-1-7-1](Article%20R162-1-7-1.md)
+- [Article R162-1-7-2](Article%20R162-1-7-2.md)
 - [Article R162-1-8](Article%20R162-1-8.md)
 - [Article R162-1-9](Article%20R162-1-9.md)
 - [Article R162-1-9-1](Article%20R162-1-9-1.md)

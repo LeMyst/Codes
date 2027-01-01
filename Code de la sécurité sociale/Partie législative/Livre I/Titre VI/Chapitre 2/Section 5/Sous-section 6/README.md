@@ -10,8 +10,6 @@
 - [Article L162-29](Article%20L162-29.md)
 - [Article L162-30](Article%20L162-30.md)
 - [Article L162-30-1](Article%20L162-30-1.md)
-- [Article L162-30-2](Article%20L162-30-2.md)
 - [Article L162-30-3](Article%20L162-30-3.md)
-- [Article L162-30-4](Article%20L162-30-4.md)
 - [Article L162-30-4-1](Article%20L162-30-4-1.md)
 - [Article L162-30-5](Article%20L162-30-5.md)

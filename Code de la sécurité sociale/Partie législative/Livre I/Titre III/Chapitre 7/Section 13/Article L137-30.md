@@ -10,7 +10,7 @@ Il est institué une contribution sociale de solidarité à la charge :
 
 4°) Des personnes morales de droit public dans les limites de leur activité concurrentielle ;
 
-4° bis) Des groupements d'intérêt public assujettis à la taxe sur la valeur ajoutée en application de dispositions du chapitre Ier du titre II de la première partie du livre Ier du code général des impôts autres que celles de l'article 256 B ;
+4° bis) Des groupements d'intérêt public assujettis à la taxe sur la valeur ajoutée en application de dispositions de la section 2 du chapitre I er du titre I er du livre II du code des impositions sur les biens et services, à l'exception des articles L. 211-18 à L. 211-20 du même code ;
 
 5°) Des personnes morales dont le siège est situé hors du territoire de la France métropolitaine ou des départements d'outre-mer, à raison des affaires réalisées sur ce territoire et le rendant passibles de l'impôt sur les sociétés ;
 
@@ -29,3 +29,6 @@ Il est institué une contribution sociale de solidarité à la charge :
 10°) Des sociétés ou organismes non visés aux 1° à 9° bis qui sont régis par la loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération, à l'exception de ceux visés à l'article L. 521-1 du code rural et de la pêche maritime, au titre Ier de la loi n° 83-657 du 20 juillet 1983 relative au développement de certaines activités d'économie sociale, aux articles L. 3441-2 et L. 4431-2 du code des transports et aux articles L. 931-5, L. 931-24 et L. 931-28 du code rural et de la pêche maritime ;
 
 11°) Des sociétés européennes au sens de l'article L. 229-1 du code de commerce et des sociétés coopératives européennes, au sens du règlement (CE) 1435/2003 du Conseil du 22 juillet 2003 relatif au statut de la société coopérative européenne.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

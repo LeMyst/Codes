@@ -50,7 +50,7 @@ Un décret précise les sommes, les activités et les employeurs entrant dans le
 
 Il fixe également les conditions dans lesquelles les deux premiers alinéas du présent 21° ne sont pas applicables, sur leur demande, aux travailleurs indépendants participant à la mission de service public. Dans ce cas, les sommes versées en rétribution de l'activité occasionnelle sont assujetties dans les mêmes conditions, selon les mêmes modalités et sous les mêmes garanties que le revenu d'activité non salarié, défini à l'article L. 131-6 du présent code, ou les revenus professionnels, définis à l'article L. 731-14 du code rural et de la pêche maritime, que ces personnes tirent de leur profession.
 
-22° Les dirigeants des associations remplissant les conditions prévues au deuxième alinéa du d du 1° du 7 de l'article 261 du code général des impôts ;
+22° Les dirigeants des associations qui les gèrent et administrent à titre bénévole sans avoir elles-mêmes, ou par personne interposée, aucun intérêt direct ou indirect dans les résultats de l'exploitation ;
 
 23° Les présidents et dirigeants des sociétés par actions simplifiées et des sociétés d'exercice libéral par actions simplifiées ;
 
@@ -89,4 +89,4 @@ Il fixe également les conditions dans lesquelles les deux premiers alinéas du 
 Un décret fixe les modalités d'application du présent article.
 
 NOTA:
-Conformément au II de l'article 4 de la loi n° 2025-199 du 28 février 2025, ces dispositions sont applicables aux contrats prenant effet à compter du 1er janvier 2025.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

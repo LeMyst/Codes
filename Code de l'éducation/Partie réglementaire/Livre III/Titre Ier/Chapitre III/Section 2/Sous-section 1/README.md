@@ -10,4 +10,3 @@
 - [Article D313-20](Article%20D313-20.md)
 - [Article D313-21](Article%20D313-21.md)
 - [Article R313-22](Article%20R313-22.md)
-- [Article D313-24](Article%20D313-24.md)

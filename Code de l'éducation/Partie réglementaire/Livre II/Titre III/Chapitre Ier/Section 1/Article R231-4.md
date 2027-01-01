@@ -1,6 +1,6 @@
 # Article R231-4
 
-Le Conseil supérieur de l'éducation comprend une section permanente, composée de quarante-neuf membres du conseil, ainsi répartis :
+Le Conseil supérieur de l'éducation comprend une section permanente, composée de cinquante-trois membres du conseil, ainsi répartis :
 
 1° Vingt-quatre membres représentant les enseignants, les enseignants-chercheurs et les autres personnels de l'enseignement public ainsi que les établissements d'enseignement privés et leurs personnels, à savoir :
 
@@ -8,7 +8,7 @@ a) Vingt et un membres représentant le personnel des établissements d'enseigne
 
 b) Trois membres représentant les établissements d'enseignement privés et leurs personnels, élus par les membres mentionnés au 1° (g) de l'article R. 231-2 ;
 
-2° Dix membres représentant les usagers, élus par les membres mentionnés au 2° de l'article R. 231-2 ;
+2° Quatorze membres représentant les usagers, élus par les membres mentionnés au 2° de l'article R. 231-2 ;
 
 3° Quinze membres représentant les collectivités territoriales, les associations périscolaires et les grands intérêts culturels, éducatifs, sociaux et économiques, à savoir :
 
@@ -23,4 +23,4 @@ Le ministre chargé de l'éducation ou son représentant préside la section per
 En dehors des sessions plénières, la section permanente exerce l'ensemble des attributions dévolues au Conseil supérieur de l'éducation.
 
 NOTA:
-Conformément à l'article 5 du décret n° 2023-595 du 13 juillet 2023, ces dispositions entrent en vigueur en vue du prochain renouvellement du Conseil supérieur de l'éducation.
+Conformément au premier alinéa de l'article 5 du décret n° 2026-1166 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du l'article 2 du décret précité, entrent en vigueur à compter du prochain renouvellement général du Conseil supérieur de l'éducation.

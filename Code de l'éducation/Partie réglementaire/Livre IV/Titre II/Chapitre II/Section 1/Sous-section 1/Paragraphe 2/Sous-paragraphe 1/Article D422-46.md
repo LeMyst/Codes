@@ -22,8 +22,6 @@ Au titre du service général, elle individualise :
 
 Au titre des services spéciaux, elle individualise notamment :
 
--les dépenses de bourses nationales effectuées par l'établissement pour le compte de l'Etat ;
-
 -les missions de restauration et d'hébergement ;
 
 -les groupements de service créés en application de l'article L. 421-10.
@@ -33,3 +31,6 @@ Le budget des établissements comporte en annexe un état récapitulatif faisant
 IV.-L'établissement peut se doter d'un budget annexe pour tout service spécial comportant des dépenses d'investissement.
 
 Lorsqu'un centre de formation des apprentis au sens de l'article R. 431-1 est créé au sein de l'établissement, les recettes et les dépenses de ce centre sont retracées dans un budget annexe.
+
+NOTA:
+Conformément à l’article 2 du décret n° 2023-1217 du 19 décembre 2023, ces dispositions sont applicables aux établissements d'enseignement relevant du ministère de l'éducation nationale dont la responsabilité et la charge incombent entièrement à l'Etat, au plus tard au 1er janvier 2027, selon un échéancier fixé par arrêté conjoint des ministres chargés de l'éducation nationale et du budget.

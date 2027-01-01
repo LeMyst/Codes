@@ -18,7 +18,7 @@ Les dispositions relatives aux établissements publics administratifs autres que
 
 8° Bibliothèque nationale et universitaire de Strasbourg : décret n° 92-45 du 15 janvier 1992 portant organisation de la Bibliothèque nationale et universitaire de Strasbourg ;
 
-9° Agence bibliographique de l'enseignement supérieur : décret n° 94-921 du 24 octobre 1994 portant création de l'Agence bibliographique de l'enseignement supérieur ;
+9° Agence de mutualisation pour les bibliothèques, la recherche et l'enseignement supérieur : décret n° 2026-1246 du 22 décembre 2026 portant création de l'Agence de mutualisation pour les bibliothèques, la recherche et l'enseignement supérieur ;
 
 10° Centre technique du livre de l'enseignement supérieur : décret n° 94-922 du 24 octobre 1994 portant création du Centre technique du livre de l'enseignement supérieur ;
 
@@ -35,3 +35,6 @@ Les dispositions relatives aux établissements publics administratifs autres que
 16° (Abrogé)
 
 17° Etablissement public Campus Condorcet : chapitre V du titre IV du livre III du code de la recherche.
+
+NOTA:
+Conformément à l'article 29 du décret n° 2026-1246 du 22 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

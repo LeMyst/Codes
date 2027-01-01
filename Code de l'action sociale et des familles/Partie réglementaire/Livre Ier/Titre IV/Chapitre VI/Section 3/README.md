@@ -9,3 +9,4 @@
 - [Sous-section 7 : Conciliation](Sous-section%207/README.md)
 - [Sous-section 8 : Recueil des données sur les suites réservées par les établissements et services aux orientations prononcées par la commission des droits et de l'autonomie.](Sous-section%208/README.md)
 - [Sous-section 9 : Traitement automatisé de données à caractère personnel](Sous-section%209/README.md)
+- [Sous-section 10 : Conventions relatives à l'orientation des personnes handicapées vers les établissements ou les services d'accompagnement par le travail et les établissements ou les services de réadaptation professionnelle](Sous-section%2010/README.md)

@@ -196,11 +196,7 @@ Les emplois de direction des établissements publics de l'Etat soumis à l'oblig
 | Institut national du patrimoine | Directeur | Culture |
 | Institut national du service public | Directeur | Premier ministre |
 | Institut national du travail, de l'emploi et de la formation professionnelle | Directeur général | Travail |
-| Institut régional d'administration de Bastia | Directeur | Fonction publique |
-| Institut régional d'administration de Lille | Directeur | Fonction publique |
-| Institut régional d'administration de Lyon | Directeur | Fonction publique |
-| Institut régional d'administration de Metz | Directeur | Fonction publique |
-| Institut régional d'administration de Nantes | Directeur | Fonction publique |
+| Groupe des instituts du service public | Directeur | Fonction publique |
 | Laboratoire national d'essais | Directeur général | Economie-Finances |
 | Masse des douanes | Directeur | Economie-Finances |
 | Météo France | Président du conseil d'administration | Transition écologique et cohésion des territoires |
@@ -231,3 +227,6 @@ Les emplois de direction des établissements publics de l'Etat soumis à l'oblig
 | Théâtre national de Strasbourg | Directeur | Culture |
 | Villa Arson | Directeur | Culture |
 | Voies navigables de France | Directeur général | Transition écologique et cohésion des territoires |
+
+NOTA:
+Conformément à l'article 12 du décret n° 2026-1007 du 27 octobre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le le 1<sup>er</sup> janvier 2027.

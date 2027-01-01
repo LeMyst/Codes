@@ -1,8 +1,6 @@
-# Section 6 : Dispositions pénales
+# Section 6 : Sanctions administratives, mesures conservatoires et autres conséquences
 
-- [Article L232-25](Article%20L232-25.md)
-- [Article L232-26](Article%20L232-26.md)
-- [Article L232-27](Article%20L232-27.md)
-- [Article L232-28](Article%20L232-28.md)
-- [Article L232-30](Article%20L232-30.md)
-- [Article L232-31](Article%20L232-31.md)
+- [Sous-section 1 : Sanctions administratives](Sous-section%201/README.md)
+- [Sous-section 2 : Mesures conservatoires](Sous-section%202/README.md)
+- [Sous-section 3 : Autres conséquences](Sous-section%203/README.md)
+- [Article L232-21](Article%20L232-21.md)

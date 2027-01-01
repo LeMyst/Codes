@@ -1,14 +1,12 @@
 # Article L232-1
 
-Des antennes médicales de prévention du dopage sont agréées par l'autorité administrative. Elles organisent des consultations ouvertes aux personnes ayant eu recours à des pratiques de dopage ou susceptibles d'y recourir. Ces consultations sont anonymes à la demande des intéressés.
+Les fédérations sportives coopèrent en matière de lutte contre le dopage avec les organisations antidopage signataires du code mondial antidopage. A ce titre, spontanément ou à la demande de l'Agence française de lutte contre le dopage, elles lui communiquent toute information nécessaire à l'exercice de ses missions.
 
-Elles leur proposent, si nécessaire, la mise en place d'un suivi médical.
+Par les règlements qu'elles édictent, elles assurent l'effectivité des décisions prises par l'Agence française de lutte contre le dopage en application de la section 6 du chapitre II du présent titre et des interdictions prévues au second alinéa de l'article L. 232-15-1 et au premier alinéa de l'article L. 232-10-3.
 
-Les personnes mentionnées à l'article L. 231-8 doivent bénéficier d'au moins un entretien avec un médecin dans l'une de ces antennes. Cet entretien est validé par la délivrance d'une attestation.
+Elles engagent des actions de prévention et d'éducation en lien avec le ministère chargé des sports ou dans le cadre du programme d'éducation défini par l'Agence française de lutte contre le dopage.
 
-Les conditions d'agrément et de fonctionnement des antennes médicales de prévention contre le dopage sont fixées par décret.
-
-Chaque antenne est dirigée par un médecin, qui en est le responsable.
+Les programmes de formation destinés aux cadres professionnels et bénévoles qui interviennent dans les fédérations sportives, les clubs, les établissements d'activités physiques et sportives et les écoles de sport comprennent des actions de prévention et d'éducation antidopage.
 
 NOTA:
-Ordonnance 2006-596 du 23 mai 2006 art. 11 : Les dispositions des titres III et IV du livre II de la partie législative du code du sport entrent en vigueur à la date définie au I de l'article 25 de la loi n° 2006-405 du 5 avril 2006. Cette date est le 1er février 2006.
+Conformément au I de l'article 83 de l'ordonnance n° 2026-1206 du 17 décembre 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2027.

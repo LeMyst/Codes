@@ -1,6 +1,6 @@
 # Article L232-9-2
 
-A l'occasion des opérations de contrôle prévues aux articles L. 232-12 à L. 232-16, il est interdit :
+A l'occasion des opérations de contrôle prévues aux articles L. 232-11 à L. 232-16, il est interdit :
 
 1° De se soustraire au prélèvement d'un échantillon ;
 
@@ -9,4 +9,4 @@ A l'occasion des opérations de contrôle prévues aux articles L. 232-12 à L. 
 3° De ne pas se soumettre, intentionnellement ou par négligence, sans justification valable après s'être vu notifier le contrôle, au prélèvement d'un échantillon.
 
 NOTA:
-Conformément au I de l’article 63 de l’ordonnance n° 2021-488 du 21 avril 2021, ces dispositions entrent en vigueur le jour suivant la publication au Journal officiel du décret en Conseil d'Etat prévu par l'article L. 232-31 du code du sport et, au plus tard, le 31 mai 2021.
+Conformément au I de l'article 83 de l'ordonnance n° 2026-1206 du 17 décembre 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.

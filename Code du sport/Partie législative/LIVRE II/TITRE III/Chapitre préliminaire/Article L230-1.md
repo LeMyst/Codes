@@ -1,10 +1,8 @@
 # Article L230-1
 
-Le ministre chargé des sports, en liaison avec les autres ministres et organismes intéressés, engage et coordonne les actions de prévention, de surveillance médicale, de recherche et d'éducation mises en œuvre avec le concours, notamment, de l'Agence nationale du sport, des fédérations sportives agréées dans les conditions définies à l'article L. 131-8 et des ligues professionnelles, pour assurer la protection de la santé des sportifs et lutter contre le dopage.
+Le ministre chargé des sports, en liaison avec les autres ministres et organismes intéressés, engage et coordonne les actions de prévention, de surveillance médicale, de recherche et d'éducation mises en œuvre avec le concours, notamment, de l'Agence nationale du sport, des fédérations sportives agréées dans les conditions définies à l'article L. 232-1 et des ligues professionnelles, pour assurer la protection de la santé des sportifs et lutter contre le dopage.
 
-L'Agence française de lutte contre le dopage coordonne les actions engagées dans le cadre du programme d'éducation mentionné au 12° du I de l'article L. 232-5.
-
-Une formation à la prévention du dopage est dispensée aux médecins du sport, aux enseignants et aux membres des professions définies au premier alinéa de l'article L. 212-1.
+L'Agence française de lutte contre le dopage coordonne les actions engagées dans le cadre du programme d'éducation mentionné au 4° de l'article L. 232-5.
 
 NOTA:
-Conformément au I de l’article 63 de l’ordonnance n° 2021-488 du 21 avril 2021, ces dispositions entrent en vigueur le jour suivant la publication au Journal officiel du décret en Conseil d'Etat prévu par l'article L. 232-31 du code du sport et, au plus tard, le 31 mai 2021.
+Conformément au I de l'article 83 de l'ordonnance n° 2026-1206 du 17 décembre 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2027.

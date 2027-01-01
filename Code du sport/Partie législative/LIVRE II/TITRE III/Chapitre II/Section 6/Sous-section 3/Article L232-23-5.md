@@ -1,0 +1,32 @@
+# Article L232-23-5
+
+I. - Afin de rétablir l'équité sportive, lorsqu'une violation des règles antidopage est retenue en relation avec un contrôle en compétition dans les sports individuels ou lorsqu'un manquement à l'article L. 232-10-3 est retenu en raison de la participation d'un sportif à une compétition, la fédération compétente ou l'organisateur annule les résultats individuels obtenus lors de la compétition par le sportif auteur de la violation avec toutes les conséquences en résultant, y compris le retrait de médailles, points, prix et gains. Pour les sports d'équipe, toute récompense reçue par un joueur individuel est annulée.
+
+II. - La décision de la commission des sanctions ou l'accord validé par le collège prévoit en outre, avec toutes les conséquences en résultant y compris le retrait de médailles, points, prix et gains, l'annulation des résultats individuels :
+
+1° Du sportif à l'égard duquel une violation des règles antidopage est retenue et dont les résultats ont été obtenus au cours de manifestations auxquelles il a participé entre la date des faits motivant la sanction ou l'accord et la date à laquelle la sanction ou la suspension provisoire lui a été notifiée, à moins qu'un autre traitement ne se justifie pour des raisons d'équité ;
+
+2° Remontant à la première violation dans les cas prévus à l'avant-dernier alinéa du I de l'article L. 232-23-3-8 ;
+
+3° éventuellement obtenus en méconnaissance de la suspension ou de la suspension provisoire dans les cas prévus au IV de l'article L. 232-23-3-8 ;
+
+4° Obtenus au cours de manifestations auxquelles le sportif a participé durant la période d'interdiction lorsqu'il est fait application du troisième alinéa de l'article L. 232-23-3-11.
+
+Les fédérations sportives et les organisateurs de manifestations sportives assurent l'effectivité des annulations de résultats prévues au présent article.
+
+III. - Lorsqu'un sportif fait l'objet d'une sanction administrative prévue à l'article L. 232-23 en raison de faits commis à l'occasion d'une manifestation sportive constituée d'une série d'épreuves ou de compétitions individuelles, la fédération compétente ou l'organisateur peut décider d'annuler l'ensemble des résultats individuels obtenus par le sportif dans le cadre de cette manifestation, avec toutes les conséquences en résultant, y compris le retrait de médailles, points, prix et gains accordés aux sportifs ou à son équipe, dans des conditions déterminées par les règlements qu'ils édictent.
+
+Pour l'application du précédent alinéa, peuvent notamment être pris en considération la gravité de la violation ainsi que les résultats des contrôles auxquels le sportif s'est éventuellement soumis à l'occasion des autres épreuves ou compétitions auxquelles il a participé au cours de la manifestation. Lorsque le sportif démontre son absence de faute ou de négligence, les résultats individuels obtenus lors d'autres épreuves ou compétitions dans le cadre de la manifestation ne sont pas annulés, à moins que ses résultats obtenus lors de ces autres épreuves ou compétitions n'aient été influencés par la commission de la violation.
+
+Dans les sports qui ne sont pas des sports d'équipe mais où des prix sont remis aux équipes, l'annulation des résultats ou le déclassement de l'équipe, lorsqu'un ou plusieurs des membres de l'équipe ont commis une violation des règles antidopage, est prononcé conformément aux règles de la fédération compétente ou de l'organisation responsable de la manifestation. Lorsque le retrait de points d'équipe gagnés par un sportif qui a commis une violation des règles antidopage pendant une compétition par équipe entraîne le déclassement de l'équipe, ce déclassement n'est pas considéré comme une sanction ou une mesure disciplinaire à l'encontre de l'équipe ou des autres sportifs participant à la compétition par équipe qui n'ont pas commis de violation des règles antidopage.
+
+IV. - Si plus de deux membres d'une équipe dans un sport d'équipe ont commis une violation des règles antidopage ou un manquement à l'article L. 232-10-3 pendant la durée d'une manifestation sportive donnant lieu à remise de prix en argent ou en nature ou organisée par une fédération agréée ou autorisée par la fédération délégataire compétente, la fédération compétente ou l'organisation responsable de la manifestation impose une sanction appropriée à l'équipe à laquelle ils appartiennent, dans des conditions déterminées par les règlements qu'elles édictent, en plus des conséquences imposées aux sportifs individuels ayant commis la violation des règles antidopage ou un manquement à l'article L. 232-10-3. La fédération compétente ou l'organisation responsable de la manifestation peut décider d'imposer une sanction appropriée, dans des conditions déterminées par les règlements qu'elles édictent, dès lors qu'au moins un membre de l'équipe a commis une violation des règles antidopage ou un manquement à l'article L. 232-10-3.
+
+V. - La fédération ou l'organisateur d'une manifestation sportive qui s'est vu restituer des prix et gains en application des dispositions des I et II du présent article doit prendre toute mesure raisonnablement envisageable pour réaffecter et distribuer ces prix et gains aux sportifs qui y auraient eu droit si le sportif sanctionné n'avait pas pris part à la compétition concernée, dans des conditions déterminées par les règlements qu'ils édictent.
+
+VI. - La fédération ou l'organisateur d'une manifestation sportive annule également les résultats du sportif à l'encontre duquel une violation des règles antidopage ou un manquement à l'article L. 232-10-3 est retenu par toute organisation antidopage signataire du code mondial antidopage, leurs instances disciplinaires, toute instance compétente pour connaître de l'appel de ces décisions ou le Tribunal arbitral du sport, pendant la période spécifiée dans la décision rendue par ces organisations ou instances.
+
+VII. - Après avoir mis l'intéressé en mesure de présenter des observations écrites et, le cas échéant, sur sa demande, des observations orales, l'Agence annule les résultats obtenus en violation du second alinéa de l'article L. 232-15-1, à moins que l'intéressé ne puisse établir son ignorance du caractère national ou international de la manifestation.
+
+NOTA:
+Conformément au I de l'article 83 de l'ordonnance n° 2026-1206 du 17 décembre 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2027.

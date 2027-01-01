@@ -8,7 +8,7 @@ Le propriétaire, l'entraîneur et le cas échéant le sportif qui ont enfreint 
 
 3° Lorsqu'ils sont licenciés d'une fédération sportive agréée, une interdiction temporaire ou définitive d'exercer les fonctions définies à l'article L. 212-1.
 
-Ces sanctions sont prononcées dans les conditions prévues à la section 4 du chapitre II du titre III du présent livre par l'Agence française de lutte contre le dopage.
+Ces sanctions sont prononcées dans les conditions prévues à la section 6 du chapitre II du titre III du présent livre par l'Agence française de lutte contre le dopage.
 
 NOTA:
-Conformément à l'article 37 de l'ordonnance n° 2018-1178 du 19 décembre 2018, ces dispositions entrent en vigueur le jour suivant la publication au Journal officiel du décret en Conseil d'Etat prévu par l'article L. 232-31 du code du sport et, au plus tard, le 1er mars 2019.
+Conformément au I de l'article 83 de l'ordonnance n° 2026-1206 du 17 décembre 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2027.

@@ -1,6 +1,6 @@
-# Sous-section 1 : Composition administrative
+# Sous-section 1 : Opérations de contrôle
 
-- [Article R232-88](Article%20R232-88.md)
-- [Article R232-88-1](Article%20R232-88-1.md)
-- [Article R232-89](Article%20R232-89.md)
-- [Article R232-89-1](Article%20R232-89-1.md)
+- [Sous-section 5 : Etablissement du profil biologique des sportifs entrant dans le champ de l'article L. 230-3](Sous-section%205/README.md)
+- [Sous-section 7 : Comparaison d'empreintes génétiques et examen de caractéristiques génétiques](Sous-section%207/README.md)
+- [Sous-section 8 : Agrément et assermentation des personnes chargées des contrôles](Sous-section%208/README.md)
+- [Sous-section 9 : Agrément des organismes chargés des contrôles](Sous-section%209/README.md)

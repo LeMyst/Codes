@@ -14,9 +14,9 @@ II. - Il est interdit à tout sportif :
 
 La violation de l'interdiction mentionnée à l'alinéa précédent est établie sans qu'il y ait lieu de faire la preuve que l'usage ou la tentative d'usage de ces substances ou méthodes a revêtu un caractère intentionnel ou a résulté d'une faute ou d'une négligence du sportif.
 
-Les interdictions prévues au présent article ne s'appliquent pas aux substances et méthodes pour lesquelles le sportif dispose d'une autorisation d'usage à des fins thérapeutiques.
+Les violations des règles antidopage prévues au présent article ne sont pas constituées lorsque les faits sont compatibles avec une autorisation d'usage à des fins thérapeutiques.
 
-La liste des interdictions mentionnées au présent article est la liste énumérant les substances et méthodes interdites élaborée en application de la convention internationale mentionnée à l'article L. 230-2 ou de tout autre accord ultérieur qui aurait le même objet et qui s'y substituerait. Elle est publiée au Journal officiel de la République française.
+La liste des interdictions mentionnées au présent article est la liste énumérant les substances et méthodes spécifiées, les substances et méthodes non spécifiées et les substances d'abus interdites, en compétition ou en permanence, élaborée en application de la convention internationale mentionnée à l'article L. 230-2 ou de tout autre accord ultérieur qui aurait le même objet et qui s'y substituerait. Elle est publiée au Journal officiel de la République française.
 
 NOTA:
-Conformément au I de l’article 63 de l’ordonnance n° 2021-488 du 21 avril 2021, ces dispositions entrent en vigueur le jour suivant la publication au Journal officiel du décret en Conseil d'Etat prévu par l'article L. 232-31 du code du sport et, au plus tard, le 31 mai 2021.
+Conformément au I de l'article 83 de l'ordonnance n° 2026-1206 du 17 décembre 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1er janvier 2027.

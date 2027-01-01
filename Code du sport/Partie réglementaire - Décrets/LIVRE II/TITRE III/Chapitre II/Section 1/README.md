@@ -1,4 +1,5 @@
-# Section 1 : Prévention
+# Section 1 : Rôle des acteurs du sports
 
-- [Sous-section 1 : Rôle des antennes médicales de prévention du dopage](Sous-section%201/README.md)
-- [Sous-section 2 : Agrément des antennes médicales de prévention du dopage](Sous-section%202/README.md)
+- [Article R232-7](Article%20R232-7.md)
+- [Article R232-8](Article%20R232-8.md)
+- [Article R232-9](Article%20R232-9.md)

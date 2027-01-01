@@ -1,8 +1,6 @@
 # Article R232-18
 
-Sans préjudice des dispositions du premier alinéa de l'article R. 232-11, le président de l'agence peut donner délégation au secrétaire général et au directeur du département des contrôles, dans le respect de leurs attributions, pour signer tous actes relatifs au fonctionnement de l'agence et à l'exercice de ses missions dans les limites qu'il détermine.
-
-Dans les matières relevant de sa compétence, le directeur du département des contrôles peut déléguer sa signature aux agents placés sous son autorité hiérarchique, dans les limites qu'il détermine, et désigner les agents habilités à le représenter.
+Le président de l'agence peut donner délégation au secrétaire général, au directeur général des opérations et à des agents de l'agence, dans le respect de leurs attributions, pour signer tous actes relatifs au fonctionnement de l'agence et à l'exercice de ses missions dans les limites qu'il détermine.
 
 NOTA:
-Conformément au I de l'article 79 du décret n° 2021-1028 du 2 août 2021, ces dispositions entrent en vigueur à la date prévue par la délibération mentionnée au I de l'article 63 de l'ordonnance n° 2021-488 du 21 avril 2021 et au plus tard le 1er janvier 2022.
+Conformément à l'article 149 du décret n° 2026-1207 du 17 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

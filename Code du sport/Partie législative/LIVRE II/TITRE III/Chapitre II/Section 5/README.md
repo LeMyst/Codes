@@ -1,5 +1,16 @@
-# Section 5 : Voies de recours et prescription
+# Section 5 : Enquêtes
 
-- [Article L232-24](Article%20L232-24.md)
-- [Article L232-24-1](Article%20L232-24-1.md)
-- [Article L232-24-2](Article%20L232-24-2.md)
+- [Article L232-18-1](Article%20L232-18-1.md)
+- [Article L232-18-2](Article%20L232-18-2.md)
+- [Article L232-18-3](Article%20L232-18-3.md)
+- [Article L232-18-4](Article%20L232-18-4.md)
+- [Article L232-18-5](Article%20L232-18-5.md)
+- [Article L232-18-6](Article%20L232-18-6.md)
+- [Article L232-18-7](Article%20L232-18-7.md)
+- [Article L232-18-8](Article%20L232-18-8.md)
+- [Article L232-18-9](Article%20L232-18-9.md)
+- [Article L232-19](Article%20L232-19.md)
+- [Article L232-20](Article%20L232-20.md)
+- [Article L232-20-1](Article%20L232-20-1.md)
+- [Article L232-20-2](Article%20L232-20-2.md)
+- [Article L232-20-3](Article%20L232-20-3.md)

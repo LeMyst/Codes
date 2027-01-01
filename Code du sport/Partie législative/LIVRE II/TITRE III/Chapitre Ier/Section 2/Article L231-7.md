@@ -2,7 +2,7 @@
 
 Un livret individuel est délivré à chaque sportif mentionné à l'article L. 231-6 ou à son représentant légal, par la fédération sportive dont il relève. Ce livret ne contient que des informations à caractère sportif et des informations médicales en rapport avec les activités sportives.
 
-Seuls les médecins agréés en application de l'article L. 232-11 sont habilités à se faire présenter ce livret lors des contrôles prévus à l'article L. 232-12.
+Seuls les médecins agréés en application de l'article L. 232-11-3 sont habilités à se faire présenter ce livret lors des contrôles prévus à l'article L. 232-12.
 
 NOTA:
-Ordonnance 2006-596 du 23 mai 2006 art. 11 : Les dispositions des titres III et IV du livre II de la partie législative du code du sport entrent en vigueur à la date définie au I de l'article 25 de la loi n° 2006-405 du 5 avril 2006. Cette date est le 1er février 2006.
+Conformément au I de l'article 83 de l'ordonnance n° 2026-1206 du 17 décembre 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2027.

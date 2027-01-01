@@ -20,11 +20,13 @@ c) Le président de la Fédération française des clubs alpins et de montagne ;
 
 d) Le président de l'Union nationale des centres sportifs de plein air ;
 
-3° Deux représentants des professionnels des sports de montagne :
+3° Trois représentants des professionnels des sports de montagne :
 
 a) Le président de l'organisation professionnelle la plus représentative des moniteurs de ski ;
 
 b) Le président de l'organisation professionnelle la plus représentative des guides de haute montagne ;
+
+c) Le président de l'organisation professionnelle la plus représentative des accompagnateurs en moyenne montagne ;
 
 4° Cinq représentants des collectivités territoriales :
 
@@ -73,4 +75,4 @@ Les membres suppléants ne peuvent siéger qu'en l'absence des membres titulaire
 Un arrêté du ministre chargé des sports publié au Bulletin officiel du ministère chargé des sports constate la composition du conseil d'administration telle qu'elle résulte du présent article. Le directeur général, le directeur adjoint de l'Ecole nationale de ski et d'alpinisme, le directeur du Centre national de ski nordique et de moyenne montagne, l'agent comptable et le contrôleur budgétaire assistent avec voix consultative aux séances du conseil, ainsi que toute personne dont il paraîtrait utile au président de recueillir l'avis. Le directeur général peut se faire accompagner par toute personne de son choix appartenant à l'établissement.
 
 NOTA:
-Conformément à l’article 20 du décret 2020-1542 du 9 décembre 2020, ces dispositions entrent en vigueur le 1er janvier 2021.
+Conformément à l’article 2 du décret n° 2026-957 du 13 octobre 2026, ces dispositions, dans leur version issue de l'article 1er dudit décret, entrent en vigueur le 1<sup>er</sup> janvier 2027.

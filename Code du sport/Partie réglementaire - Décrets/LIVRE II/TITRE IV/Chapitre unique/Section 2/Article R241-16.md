@@ -1,6 +1,6 @@
 # Article R241-16
 
-Lorsque l'Agence française de lutte contre le dopage dispose d'éléments permettant de présumer une infraction aux dispositions des articles L. 241-2 et L. 241-3, le secrétaire général de l'agence informe l'intéressé par lettre recommandée avec demande d'avis de réception ou par lettre remise contre récépissé. Cette notification précise :
+Lorsque l'Agence française de lutte contre le dopage dispose d'éléments permettant de présumer une infraction aux dispositions des articles L. 241-2 et L. 241-3, le président de l'agence informe l'intéressé par lettre recommandée avec demande d'avis de réception ou par lettre remise contre récépissé. Cette notification précise :
 
 1° Le fondement sur lequel l'agence est saisie ;
 
@@ -18,10 +18,13 @@ Lorsque l'Agence française de lutte contre le dopage dispose d'éléments perme
 
 8° (Abrogé) ;
 
-9° La possibilité d'apporter des éléments constitutifs d'une aide substantielle au sens de l'article L. 230-4 et, le cas échéant, de voir la sanction d'interdiction prononcée assortie d'un sursis à exécution partiel dans les conditions prévues à l'article L. 232-23-3-2 ;
+9° La possibilité d'apporter des éléments constitutifs d'une aide substantielle au sens de l'article L. 230-7 et, le cas échéant, de voir la sanction d'interdiction prononcée assortie d'un sursis à exécution partiel dans les conditions prévues aux articles L. 232-23-2 à L. 232-23-2-2 ;
 
 10° Le cas échéant, la possibilité de demander la suspension provisoire prévue à l'article L. 241-6 ;
 
-11° Qu'il lui sera proposé d'entrer en voie de composition administrative conformément aux dispositions du troisième alinéa de l'article L. 232-22.
+11° Qu'il lui sera proposé d'entrer en voie de composition administrative conformément aux dispositions du deuxième alinéa de l'article L. 232-22.
 
-Le secrétaire général transmet également ces documents, par tout moyen, à la fédération internationale concernée. La fédération sportive est informée de ce que l'intéressé a reçu la notification prévue au présent article.
+Le président transmet également ces documents, par tout moyen, à la fédération internationale concernée. La fédération sportive est informée de ce que l'intéressé a reçu la notification prévue au présent article.
+
+NOTA:
+Conformément à l'article 149 du décret n° 2026-1207 du 17 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

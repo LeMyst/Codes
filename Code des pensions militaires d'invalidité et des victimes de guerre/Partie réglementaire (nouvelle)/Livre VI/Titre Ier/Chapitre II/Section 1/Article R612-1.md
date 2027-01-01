@@ -12,7 +12,7 @@ a) Le chef d'état-major des armées ou son représentant ;
 
 b) Le secrétaire général pour l'administration ou son représentant ;
 
-c) Le directeur de la mémoire, de la culture et des archives ou son représentant ;
+c) Le délégué au monde combattant, à la mémoire et à la culture ou son représentant ;
 
 d) Le directeur du budget ou son représentant ;
 
@@ -37,4 +37,4 @@ En cas de décès ou de démission des membres du conseil appartenant aux deuxi�
 III.- Des experts nommés par le ministre chargé des anciens combattants et victimes de guerre sur proposition du directeur général de l'office, au nombre de cinq maximum, siègent, avec voix consultative, en séance plénière du conseil d'administration.
 
 NOTA:
-Conformément à l'article 12 du décret n° 2020-52 du 28 janvier 2020 ces dispositions s'appliquent au prochain renouvellement du conseil d'administration de l'Office national des anciens combattants et victimes de guerre. Cette élection a eu lieu le 4 février 2020.
+Conformément à l'article 5 du décret n° 2026-1161 du 11 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 4 du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

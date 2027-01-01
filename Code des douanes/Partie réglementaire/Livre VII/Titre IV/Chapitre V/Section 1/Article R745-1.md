@@ -1,6 +1,6 @@
 # Article R745-1
 
-I. - Les dispositions du titre I<sup>er</sup> du livre V sont applicables de plein droit à Saint-Pierre-et-Miquelon, à l'exception de l'article R. 515-8, qui n'est pas applicable.
+I. - Les dispositions du titre Ier du livre V sont applicables de plein droit à Saint-Pierre-et-Miquelon, à l'exception de l'article R. 515-8, qui n'est pas applicable.
 
 II. -- Pour l'application du I :
 
@@ -20,7 +20,9 @@ d) Le 8° est supprimé ;
 
 a) La référence aux articles 210, 233 et 240 du code des douanes de l'Union est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
 
-b) Au 5°, la référence aux droits de ports prévus par le titre II du livre III de la cinquième partie de la partie règlementaire du code des transports est remplacée par la référence à une imposition ayant le même objet applicable localement ;
+b) Au 5°, la référence à l'article L. 312-2 du code des impositions sur les biens et services est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+c) Au 6°, la référence aux droits de ports prévus par le titre II du livre III de la cinquième partie de la partie règlementaire du code des transports est remplacée par la référence à une imposition ayant le même objet applicable localement ;
 
 4° A l'article R. 515-7 :
 
@@ -39,3 +41,6 @@ b) Au 3°, les mots : "prévues aux articles 127, 130 à 132, 145, 158, 263, 265
 c) Les 6° et 7° sont supprimés ;
 
 d) Au 9°, les mots : “l'accise sur les énergies en application de l'article L. 312-2 du code des impositions sur les biens et services” sont remplacés par les mots : “une imposition ayant le même objet que l'accise sur les énergies applicable localement.”
+
+NOTA:
+Conformément à l'article 12 du décret n° 2026-266 du 8 avril 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur à la date mentionnée au C du IX de l'article 80 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, soit le 1er janvier 2027.

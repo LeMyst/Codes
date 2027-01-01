@@ -27,7 +27,7 @@ II. - Pour l'application du I :
 
 a) La référence aux articles 203 à 205, 259 à 262, 243 et 245 à 249 du code des douanes de l'Union et L. 123-2 du présent code est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
 
-b) Les mots : "de l'accise sur les énergies" sont remplacés par les mots : "d'une imposition ayant le même objet que l'accise sur les énergies applicable localemen" ;
+b) Les mots : "de l'accise sur les énergies" sont remplacés par les mots : "d'une imposition ayant le même objet que l'accise sur les énergies applicable localement" ;
 
 6° A l'article L. 512-6 :
 
@@ -37,7 +37,9 @@ b) Au 4°, la référence aux articles 135, 137 et 139 du code des douanes de l'
 
 c) Au 5°, la référence aux obligations prévues par le code des douanes de l'Union en matière de débarquement est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
 
-d) Au 9°, les mots : "l'accise sur les énergies mentionnée à l'article L. 312-1 du code des impositions sur les biens et services" sont remplacés par les mots : "l'imposition ayant le même objet que l'accise sur les énergies applicable localement " ;
+d) Au 9°, les mots : “l'accise sur les énergies” sont remplacés par les mots : “l'imposition ayant le même objet que l'accise sur les énergies applicable localement” et la référence aux mesures de mesures de suivi et de gestion mentionnées à l'article L. 311-42 du code des impositions sur les biens et services est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
+
+e) Les mots : “l'accise sur les énergies” sont remplacés par les mots : “l'imposition ayant le même objet que l'accise sur les énergies applicable localement” et la référence à l'article L. 311-36 du code des impositions sur les biens et services est remplacée par la référence aux dispositions ayant le même objet applicables localement.
 
 7° A l'article L. 512-7, la référence aux articles 158, 263, 270, 271, 267, 214 et 215 du code des douanes de l'Union est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
 
@@ -59,4 +61,7 @@ b) Les références aux articles L. 232-6 et L. 232-7 sont supprimées ;
 
 12° A l'article L. 513-20, la référence à l'article 1770 undecies du code général des impôts et à l'article L. 531-8 du présent code est remplacée par la référence aux dispositions ayant le même objet applicables localement ;
 
-13° A l'article L. 514-4, la référence à l'article L. 513-11 est remplacée par la référence à l'article L. 513-20.
+13° A l'article L. 514-4, la référence à l'article L. 513-11" est remplacée par la référence à l'article L. 513-20.
+
+NOTA:
+Conformément au IV de l’article 8 de l’ordonnance n° 2026-265 du 8 avril 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur à la date mentionnée au C du IX de l'article 80 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, soit le 1er janvier 2027.

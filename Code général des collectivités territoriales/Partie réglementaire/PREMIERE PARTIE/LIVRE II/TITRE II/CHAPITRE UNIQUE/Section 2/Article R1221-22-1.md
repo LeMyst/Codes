@@ -1,6 +1,6 @@
 # Article R1221-22-1
 
-I.-Chaque année, avant le 30 juin, le titulaire d'un agrément transmet au préfet du département où est situé son principal établissement et au conseil national un rapport d'activité couvrant l'ensemble de l'année civile précédente. Ce rapport comprend la liste des formations liées à l'exercice du mandat d'élu local qu'il a organisées, ainsi que, pour chacune d'elles :
+I.-Chaque année, avant le 30 juin, le titulaire d'un agrément transmet au ministre chargé des collectivités territoriales et au Conseil national de la formation des élus locaux un rapport d'activité couvrant l'ensemble de l'année civile précédente. Ce rapport comprend la liste des formations liées à l'exercice du mandat d'élu local qu'il a organisées, ainsi que, pour chacune d'elles :
 
 1° Le lieu, la date, la durée en heures, le prix et l'intitulé de la formation ;
 
@@ -15,4 +15,4 @@ Ce rapport présente en outre une synthèse globale de l'activité annuelle de l
 II.-Le ministre chargé des collectivités territoriales peut se faire communiquer tout document permettant de s'assurer du respect des obligations liées à l'agrément par son titulaire, de la réalité ou de la qualité de ses prestations.
 
 NOTA:
-Conformément à l'article 21 du décret n° 2021-596 du 14 mai 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
+Conformément au VIII de l'article 5 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du IV de l'article 8 dudit décret, entrent en vigueur le 1<sup>er</sup> janvier 2027.

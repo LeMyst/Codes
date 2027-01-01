@@ -88,7 +88,7 @@ V. – Sont prises en compte dans le calcul du crédit d'impôt les recettes sui
 
 VI. – Le montant du crédit d'impôt est imputé sur les prélèvements mentionnés aux articles L. 2333-54 et L. 2333-56, dus au titre de la saison des jeux échue au cours de laquelle se sont déroulées les manifestations artistiques de qualité.
 
-VII. – Le montant du crédit d'impôt donne lieu à un remboursement dont la demande est présentée, instruite et jugée selon les règles applicables aux taxes sur le chiffre d'affaires.
+VII. – Le montant du crédit d'impôt donne lieu à un remboursement dont la demande est présentée, instruite et jugée selon dispositions du livre des procédures fiscales applicables aux taxes sur les biens et services..
 
 VIII. – Un décret en Conseil d'Etat précise les conditions d'application du présent article, notamment les obligations déclaratives.
 
@@ -99,4 +99,4 @@ IX. – Le crédit d'impôt est supporté par :
 2° La collectivité bénéficiaire des prélèvements mentionnés aux mêmes articles L. 2333-54 et L. 2333-56, à hauteur du solde.
 
 NOTA:
-Conformément à l'article 6 de l'ordonnance n° 2019-700 du 3 juillet 2019, les demandes de licence et de renouvellement de licence, déposées avant la date d'entrée en vigueur de la présente ordonnance, demeurent régies par les dispositions du code du travail relatives à la licence d'entrepreneur de spectacles vivants dans leur rédaction antérieure au présent texte.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

@@ -15,7 +15,7 @@ I. - Les dispositions du chapitre III, du titre II, du livre Ier de la deuxième
 | R. 2123-10 | Décret n° 2003-836 du 1er septembre 2003 |
 | R. 2123-11 | Décret n° 2026-800 du 17 août 2026 |
 | R. 2123-11-1 | Décret n° 2003-943 du 2 octobre 2003 |
-| R. 2123-11-2 | Décret n° 2021-1708 du 17 décembre 2021 |
+| R. 2123-11-2 | Décret n° 2026-380 du 15 mai 2026 |
 | R. 2123-11-3 | Décret n° 2003-943 du 2 octobre 2003 |
 | R. 2123-11-4 et R. 2123-11-5 | Décret n° 2026-380 du 15 mai 2026 |
 | R. 2123-11-6 | Décret n° 2003-943 du 2 octobre 2003 |
@@ -115,3 +115,6 @@ XV. - (Abrogé).
 XVI : L'article D. 2123-22-6 est ainsi rédigé :
 
 Art. D. 2123-22-6. - Le montant maximum de cette aide, par année civile et par bénéficiaire, est fixé par arrêté du haut-commissaire de la République en Polynésie française. Ce montant ne peut excéder ni le coût des services supportés par le bénéficiaire ni le montant de l'aide financière en faveur des salariés, du chef d'entreprise ou des dirigeants sociaux pour des activités de services à la personne, prévu le cas échéant par la règlementation applicable localement en matière de droit du travail.
+
+NOTA:
+Conformément à l'article 14 du décret n° 2026-1324 du 26 décembre 2026, ces dispositions, dans leur rédaction résultant du 3° du I de l'article 9 du décret précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

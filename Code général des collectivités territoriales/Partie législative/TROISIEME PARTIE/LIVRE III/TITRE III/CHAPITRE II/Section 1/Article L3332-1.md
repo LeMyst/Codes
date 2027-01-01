@@ -2,7 +2,7 @@
 
 Les recettes fiscales de la section de fonctionnement comprennent :
 
-a) Le produit des impôts et taxes dont l'assiette est établie et le recouvrement a lieu dans les formes prévues par le code général des impôts et le code de l'urbanisme, à savoir :
+a) Le produit des impôts et taxes dont l'assiette est établie et le recouvrement a lieu dans les formes prévues par le code général des impôts, le code des impositions sur les biens et services et le code de l'urbanisme, à savoir :
 
 1° L'imposition forfaitaire sur les entreprises de réseaux ;
 
@@ -51,4 +51,4 @@ b) Le produit des autres contributions et taxes prévues par la législation en 
 10° Le produit du tarif de stockage de la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives prévu au 2° de l'article L. 433-15 du code des impositions sur les biens et services, dans les conditions prévues à l'article L. 542-10-2 du code de l'environnement.
 
 NOTA:
-Conformément au A du XII de l'article 81 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant de l'article précité, entrent en vigueur le 1<sup>er</sup> mars 2026.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

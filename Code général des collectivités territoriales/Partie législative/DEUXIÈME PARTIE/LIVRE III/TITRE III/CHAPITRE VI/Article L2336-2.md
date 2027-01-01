@@ -18,7 +18,7 @@ b) Et des produits des impositions forfaitaires sur les entreprises de réseaux,
 
 3° La somme des montants positifs ou négatifs résultant de l'application des 1.1 et 2.1 de l'article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, y compris les montants prévus au VIII du même 2.1, perçus ou supportés par le groupement et ses communes membres l'année précédente ;
 
-4° La somme des produits perçus par le groupement et ses communes membres au titre des prélèvements sur le produit brut des jeux mentionnés aux articles L. 2333-54 à L. 2333-56 du présent code, et des produits perçus par les communes au titre de la contribution sur les eaux minérales prévue à l'article 1582 du code général des impôts, de la majoration prévue à l'article 1407 ter du même code, de l'imposition forfaitaire prévue à l'article 1519 A dudit code et de la taxe additionnelle à la taxe sur les installations nucléaires de base prévue au VI de l'article 43 de la loi de finances pour 2000 (n° 99-1172 du 30 décembre 1999) ;
+4° La somme des produits perçus par le groupement et ses communes membres au titre des prélèvements sur le produit brut des jeux mentionnés aux articles L. 2333-54 à L. 2333-56 du présent code, et des produits perçus par les communes au titre de la contribution sur les eaux minérales prévue à l'article 1582 du code général des impôts, de la majoration prévue à l'article 1407 ter du même code, de l'imposition forfaitaire prévue à l'article 1519 A dudit code et du tarif de stockage de la taxe sur les installations nucléaires de base concourant à la gestion des substances radioactives prévu au 2° de l'article L. 433-15 du code des impositions sur les biens et services ;
 
 4° bis La somme des produits, constatés dans le compte financier unique afférent à l'avant-dernier exercice, perçus par les communes membres au titre de la redevance des mines mentionnée à l'article 1519 du code général des impôts et de la taxe locale sur la publicité extérieure prévue à l'article L. 2333-6 du présent code ;
 
@@ -67,6 +67,4 @@ Les autres critères utilisés pour la répartition du fonds applicables aux ens
 Les quatre premiers alinéas du présent VII sont applicables tant qu'il n'existe pas de données relatives au périmètre des nouvelles communes ou des nouveaux établissements publics de coopération intercommunale à fiscalité propre disponibles dans les conditions légales et réglementaires prévues pour la prise en compte de chacune de ces données.
 
 NOTA:
-Conformément au B du VII de l'article 110 de la loi n° 2025-127 du 14 février 2025, les dispositions issues du I de l'article précité, à l'exception du b du 8°, et des II à VI s'appliquent à compter des impositions établies au titre de l'année 2025.
-
-Conformément à l'article 12 de l'ordonnance n° 2025-526 du 12 juin 2025, les dispositions de ladite ordonnance s'appliquent à compter de l'exercice budgétaire 2026.
+Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1*er* janvier 2027.

@@ -4,6 +4,9 @@ Le département peut, après avis du conseil municipal de la commune où est sit
 
 Des subventions peuvent également être attribuées à ces mêmes entreprises pour la création d'un nouvel établissement répondant aux critères mentionnés au premier alinéa. Les conditions d'attribution de ces subventions sont fixées par décret en Conseil d'Etat.
 
-Ces aides ne peuvent bénéficier aux entreprises spécialisées dans la projection de films visés à l'article 279 bis du code général des impôts.
+Ces aides ne peuvent bénéficier aux entreprises spécialisées dans la projection de films mentionnés à l'article L. 213-242 du code des impositions sur les biens et services.
 
 Ces aides sont attribuées conformément aux stipulations d'une convention conclue entre l'exploitant et le département.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

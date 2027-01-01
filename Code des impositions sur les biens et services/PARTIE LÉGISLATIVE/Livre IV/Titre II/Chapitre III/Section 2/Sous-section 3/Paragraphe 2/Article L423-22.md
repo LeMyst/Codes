@@ -4,11 +4,7 @@ Pour les navires taxables au sens de l'article L. 423-6, le tarif annuel de la t
 
 1° Un terme déterminé en fonction de la longueur de coque dans les conditions prévues à l'article L. 423-23 ;
 
-2° Un terme égal au produit des facteurs suivants, sous réserve, le cas échéant, des adaptations prévues à l'article L. 423-24-1 :
-
-a) Le tarif unitaire déterminé en fonction de la puissance administrative dans les conditions prévues à l'article L. 423-24 ;
-
-b) La puissance administrative, diminuée de 5 CV lorsqu'elle est inférieure à 100 CV.
+2° Un terme déterminé au moyen du barème figurant à l'article L. 423-24 associant un tarif marginal à chaque fraction de la puissance propulsive au sens de l'article L. 423-8. Ce terme est égal à la somme des produits de chaque fraction par le tarif marginal associé.
 
 NOTA:
-Conformément au premier alinéa du A du XIII de l’article 9 de la loi n° 2022-1157 du 16 août 2022, ces dispositions s'appliquent à compter du 1er janvier 2022.
+Conformément au II de l'article 66 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du I de l'article précité, entrent en vigueur le 1<sup>er</sup> janvier 2027.

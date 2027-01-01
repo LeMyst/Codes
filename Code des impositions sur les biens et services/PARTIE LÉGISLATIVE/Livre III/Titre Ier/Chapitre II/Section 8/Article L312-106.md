@@ -1,8 +1,12 @@
 # Article L312-106
 
-Sauf s'agissant des charbons, des gaz naturels et de l'électricité, l'accise sur les énergies est, pour les éléments mentionnés à l'article L. 180-1, régie par les dispositions du code des douanes.
+Par dérogation à l'article L. 180-1, sont régis par le code des douanes :
+
+1° Le contrôle des mesures de suivi et de gestion déterminées en application de la sous-section 3 de la section 6 du chapitre Ier du présent titre ;
+
+2° La répression de l'inobservation des mesures mentionnées au 1° du présent article.
+
+Le présent article n'est pas applicable aux charbons, aux gaz naturels ni à l'électricité
 
 NOTA:
-Conformément au a du 5° de l'article 37 de l'ordonnance n° 2021-1843 du 22 décembre 2021, l'article L. 312-106 est abrogé à compter du 1er janvier 2024.
-
-Conformément au 2° du VII de l'article 80 de la loi n° 2022-1726 du 30 décembre 2022, le a du 5° de l'article 37 de l'ordonnance n° 2021-1843 du 22 décembre 2021 est abrogé.
+Conformément au C du IX de l’article 80 de la loi n° 2022-1726 du 30 décembre 2022, dans sa rédaction résultant du 2° du X de l'article 75 de la LOI n° 2025-127 du 14 février 2025, ces dispositions entrent en vigueur le 1er janvier 2025.

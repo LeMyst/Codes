@@ -6,7 +6,7 @@ L'unité de taxation de l'accise s'entend :
 
 2° Pour les produits relevant des catégories fiscales des tabacs fine coupe destinés à rouler les cigarettes, des autres tabacs à chauffer, des autres tabacs à fumer ou à inhaler après avoir été chauffés, des tabacs à mâcher et des tabacs à priser, de la masse de tabac et des substances à fumer exprimée en milliers de grammes ;
 
-3° Pour les produits relevant des catégories fiscales des tabacs à chauffer commercialisés en bâtonnets, du millier de bâtonnets répondant aux critères mentionnés au 3° de l'article L. 314-15-1.
+3° Pour les produits relevant des catégories fiscales des tabacs à chauffer commercialisés en bâtonnets, du millier de bâtonnets qui satisfont aux critères mentionnés au 3° de l'article L. 314-15-1.
 
 NOTA:
-Conformément au A du III de l'article 15 de la loi n° 2022-1616 du 23 décembre 2022, ces dispositions entrent en vigueur le 1er mars 2023.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

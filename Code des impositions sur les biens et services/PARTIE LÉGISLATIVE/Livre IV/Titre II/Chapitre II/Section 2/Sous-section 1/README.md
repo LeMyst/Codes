@@ -1,4 +1,4 @@
-# Sous-section 1 : Eléments taxables et territoires
+# Sous-section 1 : Champ d'application
 
 - [Article L422-13](Article%20L422-13.md)
 - [Article L422-14](Article%20L422-14.md)

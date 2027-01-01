@@ -1,4 +1,4 @@
-# Sous-section 1 : Eléments taxables et territoires
+# Sous-section 1 : Champ d'application
 
 - [Paragraphe 1 : Poids lourds](Paragraphe%201/README.md)
 - [Paragraphe 2 : Réseau](Paragraphe%202/README.md)

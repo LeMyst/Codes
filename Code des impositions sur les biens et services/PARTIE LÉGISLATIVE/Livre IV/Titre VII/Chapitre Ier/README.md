@@ -1,6 +1,6 @@
 # Chapitre Ier : TAXES SUR LES PRODUITS DE L'INDUSTRIE ET DE L'ARTISANAT
 
-- [Section 1 : Eléments taxables et territoires](Section%201/README.md)
+- [Section 1 : Champ d'application](Section%201/README.md)
 - [Section 2 : Fait générateur](Section%202/README.md)
 - [Section 3 : Montant](Section%203/README.md)
 - [Section 4 : Exigibilité](Section%204/README.md)

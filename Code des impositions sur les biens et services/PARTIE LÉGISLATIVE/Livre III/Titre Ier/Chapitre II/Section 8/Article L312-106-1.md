@@ -1,16 +1,16 @@
 # Article L312-106-1
 
-Par dérogation à l'article L. 312-106, l'accise sur les énergies exigible en application du 3° de l'article L. 311-12 est régie par les dispositions suivantes :
+Sans préjudice de l'article L. 180-1, sont applicables au contrôle de l'accise sur les énergies les dispositions suivantes du code des douanes :
 
-1° S'agissant de l'accise exigible en cas de consommation de produits relevant de la catégorie fiscale des gazoles ou des essences pour des usages relevant des tarifs réduits mentionnés aux articles L. 312-51, L. 312-52 ou L. 312-53, l'article L. 180-1 ;
+1° Celles des chapitres II et III du titre II du livre IV, à l'exception :
 
-2° S'agissant de l'accise exigible en cas de consommation de produits relevant des tarifs réduits mentionnés à l'article L. 312-61 :
+a) Des articles L. 422-17 et L. 422-18 ;
 
-a) Les dispositions du livre II du code général des impôts et du livre des procédures fiscales qui lui sont propres ou qui sont applicables aux impôts directs ;
+b) De la sous-section 2 de la section 2 du chapitre III ;
 
-b) Le B du III de l'article 55 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 ;
+2° L'article L. 425-2.
 
-3° S'agissant de l'accise exigible en cas de consommation de gazole suivi en application du 1° de l'article L. 311-42 par les personnes qui l'utilisent à la fois pour les travaux agricoles et forestiers mentionnés à l'article L. 312-61 et pour d'autres usages, l'article L. 180-1.
+Le présent article n'est pas applicable aux charbons, aux gaz naturels ni à l'électricité.
 
 NOTA:
-Conformément au 12° du I de l’article 75 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2025.
+Conformément au 13° du A du I de l'article 75 de la loi n° 2025-127 du 14 février 2026, dans sa rédaction résultant du 1° du VI de l'article 69 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du 13° précité, entrent en vigueur au 1<sup>er</sup> janvier 2027.

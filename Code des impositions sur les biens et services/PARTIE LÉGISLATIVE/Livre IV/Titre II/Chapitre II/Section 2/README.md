@@ -1,6 +1,6 @@
 # Section 2 : Taxe sur le transport aérien de passagers
 
-- [Sous-section 1 : Eléments taxables et territoires](Sous-section%201/README.md)
+- [Sous-section 1 : Champ d'application](Sous-section%201/README.md)
 - [Sous-section 2 : Fait générateur](Sous-section%202/README.md)
 - [Sous-section 3 : Montant de la taxe](Sous-section%203/README.md)
 - [Sous-section 4 : Exigibilité](Sous-section%204/README.md)

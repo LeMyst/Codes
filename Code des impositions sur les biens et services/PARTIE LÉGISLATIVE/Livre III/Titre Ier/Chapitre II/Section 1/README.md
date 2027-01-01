@@ -1,4 +1,4 @@
-# Section 1 : Eléments taxables et territoires
+# Section 1 : Champ d'application
 
 - [Sous-section 1 : Produits taxables](Sous-section%201/README.md)
 - [Sous-section 2 : Territoires de taxation](Sous-section%202/README.md)

@@ -4,9 +4,7 @@ Pour les produits de la catégorie fiscale des essences vendus en Corse à la pe
 
 Pour les produits de la catégorie fiscale des gazoles vendus en Corse à la personne qui les consomme, le tarif normal est minoré de 1,35 € par mégawattheure.
 
-Le présent article est applicable jusqu'à la première des échéances mentionnées à l'article 2 de la décision d'exécution (UE) 2025/644 du Conseil du 24 mars 2025autorisant la France à appliquer un taux d'imposition réduit à l'essence sans plomb utilisée comme carburant et mise à la consommation dans les départements de Corse, conformément à la directive 2003/96/CE, dans sa rédaction en vigueur.
+Le présent article est applicable jusqu'à la première des échéances mentionnées à l'article 2 de la décision d'exécution (UE) 2025/644 du Conseil du 24 mars 2025 autorisant la France à appliquer un taux d'imposition réduit à l'essence sans plomb utilisée comme carburant et mise à la consommation dans les départements de Corse, conformément à la directive 2003/96/CE.
 
 NOTA:
-Conformément au A du XI de l’article 20 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er août 2025.
-
-Se reporter aux modalités prévues par ledit article.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.

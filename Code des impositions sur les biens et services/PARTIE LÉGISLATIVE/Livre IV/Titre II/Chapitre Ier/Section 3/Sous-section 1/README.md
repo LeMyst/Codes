@@ -1,4 +1,4 @@
-# Sous-section 1 : Eléments taxables et territoires
+# Sous-section 1 : Champ d'application
 
 - [Paragraphe 1 : Affectation des véhicules à des fins économiques sur le territoire de taxation](Paragraphe%201/README.md)
 - [Paragraphe 2 : Entreprises affectataires des véhicules](Paragraphe%202/README.md)

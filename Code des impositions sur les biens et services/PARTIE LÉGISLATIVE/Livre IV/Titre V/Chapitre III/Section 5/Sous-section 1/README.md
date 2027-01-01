@@ -1,4 +1,4 @@
-# Sous-section 1 : Eléments taxables et territoire de taxation
+# Sous-section 1 : Champ d'application
 
 - [Paragraphe 1 : Principes](Paragraphe%201/README.md)
 - [Paragraphe 2 : Interfaces numériques et personnes utilisant ou exploitant ces interfaces](Paragraphe%202/README.md)

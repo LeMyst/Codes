@@ -1,4 +1,4 @@
-# Sous-section unique : Eléments taxables et territoires
+# Sous-section unique : Champ d'application
 
 - [Paragraphe 1 : Véhicules et catégories de véhicules](Paragraphe%201/README.md)
 - [Paragraphe 2 : Réception et immatriculation des véhicules](Paragraphe%202/README.md)

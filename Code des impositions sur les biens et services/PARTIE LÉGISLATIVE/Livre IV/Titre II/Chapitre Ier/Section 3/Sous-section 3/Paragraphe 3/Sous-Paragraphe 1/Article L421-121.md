@@ -5,15 +5,14 @@ Le barème NEDC associant un tarif marginal à chaque fraction des émissions de
 | BARÈME NEDC |  |
 | -- | -- |
 | Fraction des émissions de CO2 (en g/ km) | Tarif marginal (en €) |
-| Jusqu'à 3 | 0 |
-| De 4 à 37 | 1 |
-| De 38 à 44 | 2 |
-| De 45 à 70 | 3 |
-| De 71 à 87 | 4 |
-| De 88 à 103 | 10 |
-| De 104 à 120 | 50 |
-| De 121 à 136 | 60 |
-| A partir de 137 | 65 |
+| Jusqu'à 33 | 1 |
+| De 34 à 40 | 2 |
+| De 41 à 66 | 3 |
+| De 67 à 83 | 4 |
+| De 84 à 99 | 10 |
+| De 100 à 116 | 50 |
+| De 117 à 132 | 60 |
+| A partir de 133 | 65 |
 
 NOTA:
-Conformément au 20° de l’article 97 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions entrent en vigueur le 1<sup>er</sup> janvier 2026.
+Conformément au 21° de l’article 97 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions entrent en vigueur le 1<sup>er</sup> janvier 2027.

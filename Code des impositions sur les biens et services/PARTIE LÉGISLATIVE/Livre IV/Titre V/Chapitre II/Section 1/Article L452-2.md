@@ -1,6 +1,6 @@
 # Article L452-2
 
-Est soumise à la taxe la séance au cours de laquelle sont données une ou plusieurs représentations cinématographiques et qui répond aux conditions cumulatives suivantes :
+Est soumise à la taxe la séance au cours de laquelle sont données une ou plusieurs représentations cinématographiques et qui remplit l'ensemble des conditions suivantes :
 
 1° Elle est organisée par un exploitant d'établissement de spectacles cinématographiques soumis à autorisation en application de l'article L. 212-2 du code du cinéma et de l'image animée ;
 
@@ -11,4 +11,4 @@ Est soumise à la taxe la séance au cours de laquelle sont données une ou plus
 4° L'établissement mentionné au 3° est situé sur le territoire de taxation mentionné à l'article L. 452-3 du présent code.
 
 NOTA:
-Conformément au XVII de l’article 75 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er mars 2025.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

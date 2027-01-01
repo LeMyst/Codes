@@ -1,6 +1,6 @@
 # Article L313-34
 
-Sont exonérés de l'accise, dans la limite, appréciée par ménage, de 50 litres d'alcool pur fabriqués par le bouilleur de cru pendant la campagne de distillation, les produits de cette catégorie fiscale qui répondent aux conditions suivantes :
+Sont exonérés de l'accise, dans la limite, appréciée par ménage, de 50 litres d'alcool pur fabriqués par le bouilleur de cru pendant la campagne de distillation, les produits de cette catégorie fiscale qui remplissent l'ensemble des conditions suivantes :
 
 1° Ils sont fabriqués à partir de fruits détenus par le bouilleur de cru et récoltés sur un terrain qu'il a le droit de cultiver ;
 
@@ -11,4 +11,4 @@ La cession des produits par un métayer au propriétaire du terrain sur lequel l
 Pour l'application du présent article, la campagne de distillation s'entend de la période débutant le 1er septembre et s'achevant le 31 août de l'année civile suivante.
 
 NOTA:
-Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

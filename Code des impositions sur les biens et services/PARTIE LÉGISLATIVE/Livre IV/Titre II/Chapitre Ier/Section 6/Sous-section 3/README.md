@@ -1,4 +1,4 @@
-# Sous-section 3 : Montant des taxes
+# Sous-section 3 : Montant de la taxe
 
 - [Paragraphe 1 : Base d'imposition](Paragraphe%201/README.md)
 - [Paragraphe 2 : Dispositions communes à l'ensemble des tarifs](Paragraphe%202/README.md)

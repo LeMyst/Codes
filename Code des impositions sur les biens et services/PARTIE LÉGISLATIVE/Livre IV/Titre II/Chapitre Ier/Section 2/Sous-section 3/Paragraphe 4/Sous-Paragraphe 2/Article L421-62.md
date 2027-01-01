@@ -353,7 +353,7 @@ Les barèmes en émissions de dioxyde de carbone (CO<sub>2</sub>), exprimées en
 | 193 | 55 023 |
 | Supérieures à 193 | 60 000 |
 
-| BARÈME CO<sub>2</sub>, MÉTHODE DITE WLTP,<br>POUR LES ANNÉES À COMPTER DE 2023 |  |  |  |  |  |
+| BARÈME CO<sub>2</sub>, MÉTHODE DITE WLTP,<br>POUR L'ANNÉE 2023 |  |  |  |  |  |
 | -- | -- | -- | -- | -- | -- |
 | Émissions de CO<sub>2</sub> (g/km) | Tarif<br>(€) | Émissions de CO<sub>2</sub> (g/km) | Tarif<br>(€) | Émissions de CO<sub>2</sub> (g/km) | Tarif<br>(€) |
 | Inférieures à 123 | 0 | 157 | 2 544 | 192 | 16 149 |
@@ -494,4 +494,4 @@ Les barèmes en émissions de dioxyde de carbone (CO<sub>2</sub>), exprimées en
 | 162 | 1 172 | 188 | 6 724 |  |  |
 
 NOTA:
-Conformément au II de l'article 27 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur au 1er mars 2025.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

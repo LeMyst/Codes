@@ -1,4 +1,4 @@
-# Sous-section 1 : Eléments taxables et territoires
+# Sous-section 1 : Champ d'application
 
 - [Article L454-39](Article%20L454-39.md)
 - [Article L454-40](Article%20L454-40.md)

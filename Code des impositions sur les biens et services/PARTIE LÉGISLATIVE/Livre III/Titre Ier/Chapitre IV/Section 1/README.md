@@ -1,4 +1,4 @@
-# Section 1 : Eléments taxables et territoires
+# Section 1 : Champ d'application
 
 - [Article L314-1](Article%20L314-1.md)
 - [Article L314-2](Article%20L314-2.md)

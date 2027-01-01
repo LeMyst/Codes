@@ -1,8 +1,8 @@
 # Article L421-7-2
 
-Le coefficient forfaitaire de décote d'un véhicule s'entend du taux suivant, déterminé en fonction de l'ancienneté du véhicule, elle-même déterminée à partir de sa date de première immatriculation au sens de l'article L. 421-5, arrondie à l'unité supérieure :
+Le coefficient d'ancienneté d'un véhicule s'entend du taux suivant, déterminé en fonction de l'ancienneté du véhicule, elle-même déterminée à partir de sa date de première immatriculation au sens de l'article L. 421-5, arrondie à l'unité supérieure :
 
-| Ancienneté du véhicule (en mois) | Coefficient forfaitaire de décote (en %) |
+| Ancienneté du véhicule (en mois) | Coefficient d'ancienneté (en %) |
 | -- | -- |
 | De 1 à 3 | 3 |
 | De 4 à 6 | 6 |
@@ -26,4 +26,4 @@ Le coefficient forfaitaire de décote d'un véhicule s'entend du taux suivant, d
 | A partir de 181 | 100 |
 
 NOTA:
-Conformément au II de l'article 29 de la loi n° 2025-127 du 14 février 2025, le a du 1° du I de l'article précité entre en vigueur le 1er mars 2025.
+Conformément au II de l'article 29 de la loi n° 2025-127 du 14 février 2025, le b du 1° du I de l'article précité entre en vigueur le 1er janvier 2027.

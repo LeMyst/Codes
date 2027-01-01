@@ -1,6 +1,6 @@
 # Article L111-8
 
-Le prix ou la contrepartie d'une opération s'entend de tout ce qui est obtenu ou à obtenir au titre de cette opération par la personne qui la réalise, y compris les sommes représentatives des impôts dont cette personne est redevable à ce titre et qu'elle répercute à l'acquéreur, à l'exception, le cas échéant, de la taxe sur la valeur ajoutée.
+La contrepartie ou le prix d'un bien ou service s'entend de la contrepartie au sens de l'article L. 211-12 obtenue ou à obtenir pour la fourniture de ce bien ou service, y compris les sommes représentatives des impôts dont cette personne est redevable à ce titre et qu'elle répercute au destinataire, à l'exception, le cas échéant, de la taxe sur la valeur ajoutée.
 
 NOTA:
-Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.

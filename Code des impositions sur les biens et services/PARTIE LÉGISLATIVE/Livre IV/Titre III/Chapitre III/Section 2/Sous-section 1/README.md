@@ -1,4 +1,4 @@
-# Sous-section 1 : Eléments taxables et territoires
+# Sous-section 1 : Champ d'application
 
 - [Article L433-7](Article%20L433-7.md)
 - [Article L433-8](Article%20L433-8.md)

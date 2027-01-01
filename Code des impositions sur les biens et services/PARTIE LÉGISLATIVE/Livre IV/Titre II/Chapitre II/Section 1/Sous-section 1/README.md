@@ -1,4 +1,4 @@
-# Sous-section 1 : Eléments taxables et territoires
+# Sous-section 1 : Champ d'application
 
 - [Paragraphe 1 : Aéronefs et aérodromes](Paragraphe%201/README.md)
 - [Paragraphe 2 : Personnes et marchandises à bord des aéronefs](Paragraphe%202/README.md)

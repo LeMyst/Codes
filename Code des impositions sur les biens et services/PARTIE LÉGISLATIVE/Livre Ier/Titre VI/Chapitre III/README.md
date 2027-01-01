@@ -1,3 +1,0 @@
-# Chapitre III : RÉGIMES DE MUTUALISATION DES DÉCLARATIONS
-
-- [Article L163-1](Article%20L163-1.md)

@@ -5,11 +5,11 @@ Le barème en puissance administrative associant un tarif marginal à chaque fra
 | BARÈME EN PUISSANCE ADMINISTRATIVE |  |
 | -- | -- |
 | Fraction de la puissance administrative (en CV) | Tarif marginal (en €) |
-| Jusqu'à 3 | 2 000 |
-| De 4 à 6 | 3 000 |
-| De 7 à 10 | 4 500 |
-| De 11 à 15 | 5 250 |
-| A partir de 16 | 6 500 |
+| Jusqu'à 3 | 2 250 |
+| De 4 à 6 | 3 250 |
+| De 7 à 10 | 4 750 |
+| De 11 à 15 | 5 500 |
+| A partir de 16 | 6 750 |
 
 NOTA:
-Conformément au 20° de l’article 97 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions entrent en vigueur le 1<sup>er</sup> janvier 2026.
+Conformément au 21° de l’article 97 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions entrent en vigueur le 1<sup>er</sup> janvier 2027.

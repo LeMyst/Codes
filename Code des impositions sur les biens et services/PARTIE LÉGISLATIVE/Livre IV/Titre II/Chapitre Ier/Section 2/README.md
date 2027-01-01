@@ -1,6 +1,6 @@
 # Section 2 : Taxes sur l'immatriculation des véhicules
 
-- [Sous-section 1 : Eléments taxables et territoires](Sous-section%201/README.md)
+- [Sous-section 1 : Champ d'application](Sous-section%201/README.md)
 - [Sous-section 2 : Fait générateur](Sous-section%202/README.md)
 - [Sous-section 3 : Montant des taxes](Sous-section%203/README.md)
 - [Sous-section 4 : Exigibilité](Sous-section%204/README.md)

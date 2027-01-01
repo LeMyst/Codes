@@ -1,6 +1,6 @@
 # Article L471-58
 
-L'affectation du produit des taxes sur les produits de l'industrie et de l'artisanat est déterminée par les dispositions suivantes :
+L'affectation du produit des taxes sur les produits de l'industrie et de l'artisanat aux personnes morales autres que l'Etat est déterminée par les dispositions suivantes :
 
 1° Les articles 5-1 et 5-5 de la loi n° 78-654 du 22 juin 1978 concernant les comités professionnels de développement économique pour les biens suivants :
 
@@ -43,3 +43,6 @@ l) Les biens des industries mécaniques au sens de l'article L. 471-18 ;
 m) Les biens des industries des corps gras au sens de l'article L. 471-19 ;
 
 n) Les biens des industries de l'habillement au sens de l'article L. 471-6.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.

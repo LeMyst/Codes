@@ -1,4 +1,4 @@
-# Sous-section 1 : Eléments taxables et territoires
+# Sous-section 1 : Champ d'application
 
 - [Article L421-29](Article%20L421-29.md)
 - [Article L421-30](Article%20L421-30.md)

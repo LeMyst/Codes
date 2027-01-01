@@ -1,4 +1,4 @@
-# Section 1 : Eléments taxables et territoires
+# Section 1 : Champ d'application
 
 - [Sous-section 1 : Biens taxables](Sous-section%201/README.md)
 - [Sous-section 2 : Territoire de taxation et territoires tiers](Sous-section%202/README.md)

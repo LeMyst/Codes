@@ -1,4 +1,3 @@
-# Chapitre II : RÉGIME SIMPLIFIÉ DE DÉCLARATION
+# Chapitre II : RÉGIMES DE MUTUALISATION DES DÉCLARATIONS
 
-- [Section 1 : Effets du régime](Section%201/README.md)
-- [Section 2 : Conditions du régime](Section%202/README.md)
+- [Article L162-1](Article%20L162-1.md)

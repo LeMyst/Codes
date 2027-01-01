@@ -1,4 +1,6 @@
 # Article L152-3
 
-Le redevable dispose d'un représentant fiscal unique pour l'ensemble des impositions relevant du présent code et des obligations qui en résultent.\
-Le cas échéant, ce représentant est le même que celui désigné par le redevable en application de l'article 302 decies du code général des impôts.
+Le redevable dispose d'un représentant fiscal unique pour l'ensemble des impositions relevant du présent code et des obligations qui en résultent.
+
+NOTA:
+Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1<sup>er</sup> janvier 2027.
